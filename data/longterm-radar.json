@@ -1,0 +1,1242 @@
+{
+  "updated": 1797026819,
+  "totalAssets": 46,
+  "activeCount": 37,
+  "failed": [
+    {
+      "coin": "AKT",
+      "reason": "HTTP Error 400: Bad Request / HTTP Error 400: Bad Request"
+    },
+    {
+      "coin": "GRASS",
+      "reason": "HTTP Error 400: Bad Request / HTTP Error 400: Bad Request"
+    },
+    {
+      "coin": "AIOZ",
+      "reason": "HTTP Error 400: Bad Request / HTTP Error 400: Bad Request"
+    },
+    {
+      "coin": "ATH",
+      "reason": "HTTP Error 400: Bad Request / HTTP Error 400: Bad Request"
+    },
+    {
+      "coin": "KAS",
+      "reason": "HTTP Error 400: Bad Request / HTTP Error 400: Bad Request"
+    },
+    {
+      "coin": "ZETA",
+      "reason": "HTTP Error 400: Bad Request / HTTP Error 400: Bad Request"
+    },
+    {
+      "coin": "CPOOL",
+      "reason": "HTTP Error 400: Bad Request / HTTP Error 400: Bad Request"
+    },
+    {
+      "coin": "DIMO",
+      "reason": "HTTP Error 400: Bad Request / HTTP Error 400: Bad Request"
+    },
+    {
+      "coin": "HONEY",
+      "reason": "HTTP Error 400: Bad Request / HTTP Error 400: Bad Request"
+    }
+  ],
+  "top": [
+    {
+      "coin": "NEAR",
+      "group": "Research",
+      "price": 2.563,
+      "dailySupport": {
+        "low": 2.55,
+        "high": 2.55
+      },
+      "dailyResistance": {
+        "low": 2.728,
+        "high": 2.728
+      },
+      "weeklySupport": {
+        "low": 2.279,
+        "high": 2.301
+      },
+      "weeklyResistance": {
+        "low": 3.06,
+        "high": 3.093
+      },
+      "distancePct": 0.5072181037846407,
+      "dailyVolumeRatio": 0.6975628864198099,
+      "trend": "MIXED",
+      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
+      "broken": false,
+      "near": true,
+      "respected": false,
+      "score": 47,
+      "updated": 1797026814,
+      "source": "Binance/MEXC fallback",
+      "rank": 1
+    },
+    {
+      "coin": "FET",
+      "group": "Owned",
+      "price": 0.087,
+      "dailySupport": {
+        "low": 0.0867,
+        "high": 0.0867
+      },
+      "dailyResistance": {
+        "low": 0.1316,
+        "high": 0.1316
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.1845,
+        "high": 0.1845
+      },
+      "distancePct": 0.3448275862068905,
+      "dailyVolumeRatio": 1.273996585078441,
+      "trend": "DOWNTREND",
+      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
+      "broken": false,
+      "near": true,
+      "respected": false,
+      "score": 46,
+      "updated": 1797026813,
+      "source": "Binance/MEXC fallback",
+      "rank": 2
+    },
+    {
+      "coin": "SEI",
+      "group": "Research",
+      "price": 0.02933,
+      "dailySupport": {
+        "low": 0.02617,
+        "high": 0.02617
+      },
+      "dailyResistance": {
+        "low": 0.04035,
+        "high": 0.04035
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.05098,
+        "high": 0.05098
+      },
+      "distancePct": 10.773951585407431,
+      "dailyVolumeRatio": 2.031887181830697,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 36,
+      "updated": 1797026815,
+      "source": "Binance/MEXC fallback",
+      "rank": 3
+    }
+  ],
+  "coins": [
+    {
+      "coin": "NEAR",
+      "group": "Research",
+      "price": 2.563,
+      "dailySupport": {
+        "low": 2.55,
+        "high": 2.55
+      },
+      "dailyResistance": {
+        "low": 2.728,
+        "high": 2.728
+      },
+      "weeklySupport": {
+        "low": 2.279,
+        "high": 2.301
+      },
+      "weeklyResistance": {
+        "low": 3.06,
+        "high": 3.093
+      },
+      "distancePct": 0.5072181037846407,
+      "dailyVolumeRatio": 0.6975628864198099,
+      "trend": "MIXED",
+      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
+      "broken": false,
+      "near": true,
+      "respected": false,
+      "score": 47,
+      "updated": 1797026814,
+      "source": "Binance/MEXC fallback",
+      "rank": 1
+    },
+    {
+      "coin": "FET",
+      "group": "Owned",
+      "price": 0.087,
+      "dailySupport": {
+        "low": 0.0867,
+        "high": 0.0867
+      },
+      "dailyResistance": {
+        "low": 0.1316,
+        "high": 0.1316
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.1845,
+        "high": 0.1845
+      },
+      "distancePct": 0.3448275862068905,
+      "dailyVolumeRatio": 1.273996585078441,
+      "trend": "DOWNTREND",
+      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
+      "broken": false,
+      "near": true,
+      "respected": false,
+      "score": 46,
+      "updated": 1797026813,
+      "source": "Binance/MEXC fallback",
+      "rank": 2
+    },
+    {
+      "coin": "SEI",
+      "group": "Research",
+      "price": 0.02933,
+      "dailySupport": {
+        "low": 0.02617,
+        "high": 0.02617
+      },
+      "dailyResistance": {
+        "low": 0.04035,
+        "high": 0.04035
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.05098,
+        "high": 0.05098
+      },
+      "distancePct": 10.773951585407431,
+      "dailyVolumeRatio": 2.031887181830697,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 36,
+      "updated": 1797026815,
+      "source": "Binance/MEXC fallback",
+      "rank": 3
+    },
+    {
+      "coin": "BIO",
+      "group": "Low-cap research",
+      "price": 0.01238,
+      "dailySupport": {
+        "low": 0.0102,
+        "high": 0.0102
+      },
+      "dailyResistance": {
+        "low": 0.01541,
+        "high": 0.01541
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.0243,
+        "high": 0.0243
+      },
+      "distancePct": 17.60904684975767,
+      "dailyVolumeRatio": 3.1089695541816917,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 36,
+      "updated": 1797026817,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "LINK",
+      "group": "Owned/watch",
+      "price": 7.187,
+      "dailySupport": {
+        "low": 6.858,
+        "high": 6.858
+      },
+      "dailyResistance": {
+        "low": 9.462,
+        "high": 9.558
+      },
+      "weeklySupport": {
+        "low": 7.15,
+        "high": 7.15
+      },
+      "weeklyResistance": {
+        "low": 9.87,
+        "high": 9.87
+      },
+      "distancePct": 0.5148184221511051,
+      "dailyVolumeRatio": 0.5874849778049055,
+      "trend": "DOWNTREND",
+      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
+      "broken": false,
+      "near": true,
+      "respected": false,
+      "score": 29,
+      "updated": 1797026811,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "INJ",
+      "group": "Research",
+      "price": 4.902,
+      "dailySupport": {
+        "low": 4.654,
+        "high": 4.654
+      },
+      "dailyResistance": {
+        "low": 6.057,
+        "high": 6.057
+      },
+      "weeklySupport": {
+        "low": 4.16,
+        "high": 4.16
+      },
+      "weeklyResistance": {
+        "low": 5.49,
+        "high": 5.49
+      },
+      "distancePct": 5.059159526723791,
+      "dailyVolumeRatio": 0.49157271100286376,
+      "trend": "MIXED",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 26,
+      "updated": 1797026814,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "JUP",
+      "group": "Research",
+      "price": 0.1926,
+      "dailySupport": {
+        "low": 0.1681,
+        "high": 0.1681
+      },
+      "dailyResistance": {
+        "low": 0.2457,
+        "high": 0.2457
+      },
+      "weeklySupport": {
+        "low": 0.1695,
+        "high": 0.1695
+      },
+      "weeklyResistance": {
+        "low": 0.2002,
+        "high": 0.2002
+      },
+      "distancePct": 11.993769470404974,
+      "dailyVolumeRatio": 0.5436360261065454,
+      "trend": "MIXED",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 26,
+      "updated": 1797026815,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "TON",
+      "group": "Research",
+      "price": 1.6,
+      "dailySupport": {
+        "low": 1.538,
+        "high": 1.538
+      },
+      "dailyResistance": {
+        "low": 1.751,
+        "high": 1.751
+      },
+      "weeklySupport": {
+        "low": 1.443,
+        "high": 1.443
+      },
+      "weeklyResistance": {
+        "low": 1.705,
+        "high": 1.705
+      },
+      "distancePct": 3.8750000000000036,
+      "dailyVolumeRatio": 0.40319034163066825,
+      "trend": "MIXED",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 26,
+      "updated": 1797026815,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "CELR",
+      "group": "Low-cap research",
+      "price": 0.001623,
+      "dailySupport": {
+        "low": 0.001377,
+        "high": 0.001377
+      },
+      "dailyResistance": {
+        "low": 0.001947,
+        "high": 0.001947
+      },
+      "weeklySupport": {
+        "low": 0.001446,
+        "high": 0.001446
+      },
+      "weeklyResistance": {
+        "low": 0.002548,
+        "high": 0.002548
+      },
+      "distancePct": 10.905730129390022,
+      "dailyVolumeRatio": 1.2643463946213862,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 24,
+      "updated": 1797026817,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "LTC",
+      "group": "Research",
+      "price": 39.04,
+      "dailySupport": {
+        "low": 37.42,
+        "high": 37.42
+      },
+      "dailyResistance": {
+        "low": 45.68,
+        "high": 45.68
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 48.28,
+        "high": 48.28
+      },
+      "distancePct": 4.14959016393442,
+      "dailyVolumeRatio": 1.3463154522183791,
+      "trend": "DOWNTREND",
+      "signal": "NO BUY · SUPPORT BROKEN",
+      "broken": true,
+      "near": false,
+      "respected": false,
+      "score": 17,
+      "updated": 1797026815,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "BTC",
+      "group": "Core",
+      "price": 46688.04,
+      "dailySupport": {
+        "low": 40832.87,
+        "high": 40832.87
+      },
+      "dailyResistance": {
+        "low": 61500.0,
+        "high": 61500.0
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 66956.15,
+        "high": 66956.15
+      },
+      "distancePct": 12.541049056674897,
+      "dailyVolumeRatio": 1.0,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026811,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "SOL",
+      "group": "Owned",
+      "price": 56.94,
+      "dailySupport": {
+        "low": 52.0,
+        "high": 52.0
+      },
+      "dailyResistance": {
+        "low": 73.93,
+        "high": 74.25
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 83.98,
+        "high": 83.98
+      },
+      "distancePct": 8.675799086757987,
+      "dailyVolumeRatio": 0.9928406736844364,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026811,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "TIA",
+      "group": "Owned/watch",
+      "price": 0.2387,
+      "dailySupport": {
+        "low": 0.201,
+        "high": 0.201
+      },
+      "dailyResistance": {
+        "low": 0.3599,
+        "high": 0.3599
+      },
+      "weeklySupport": {
+        "low": 0.233,
+        "high": 0.233
+      },
+      "weeklyResistance": {
+        "low": 0.3876,
+        "high": 0.3876
+      },
+      "distancePct": 2.387934645999155,
+      "dailyVolumeRatio": 0.9904752625743266,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026813,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "RENDER",
+      "group": "Watch",
+      "price": 1.053,
+      "dailySupport": {
+        "low": 0.945,
+        "high": 0.945
+      },
+      "dailyResistance": {
+        "low": 1.284,
+        "high": 1.284
+      },
+      "weeklySupport": {
+        "low": 0.426,
+        "high": 0.426
+      },
+      "weeklyResistance": {
+        "low": 1.637,
+        "high": 1.637
+      },
+      "distancePct": 10.256410256410255,
+      "dailyVolumeRatio": 0.9347896773378308,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026813,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "DOT",
+      "group": "Watch",
+      "price": 0.538,
+      "dailySupport": {
+        "low": 0.46,
+        "high": 0.46
+      },
+      "dailyResistance": {
+        "low": 0.684,
+        "high": 0.684
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 1.032,
+        "high": 1.032
+      },
+      "distancePct": 14.498141263940523,
+      "dailyVolumeRatio": 0.9501503553095861,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026813,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "OP",
+      "group": "Watch",
+      "price": 0.0613,
+      "dailySupport": {
+        "low": 0.0549,
+        "high": 0.0549
+      },
+      "dailyResistance": {
+        "low": 0.0752,
+        "high": 0.0759
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.1235,
+        "high": 0.1235
+      },
+      "distancePct": 10.440456769983692,
+      "dailyVolumeRatio": 0.8327683068973609,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026814,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "POL",
+      "group": "Watch",
+      "price": 0.06245,
+      "dailySupport": {
+        "low": 0.05532,
+        "high": 0.05532
+      },
+      "dailyResistance": {
+        "low": 0.07864,
+        "high": 0.07897
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.08547,
+        "high": 0.08547
+      },
+      "distancePct": 11.417133706965569,
+      "dailyVolumeRatio": 1.004155081877239,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026814,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "AAVE",
+      "group": "Research",
+      "price": 88.52,
+      "dailySupport": {
+        "low": 87.19,
+        "high": 87.19
+      },
+      "dailyResistance": {
+        "low": 92.88,
+        "high": 92.88
+      },
+      "weeklySupport": {
+        "low": 85.05,
+        "high": 85.12
+      },
+      "weeklyResistance": {
+        "low": 102.22,
+        "high": 102.54
+      },
+      "distancePct": 1.5024853140533194,
+      "dailyVolumeRatio": 0.8140131023924064,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026814,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "TRX",
+      "group": "Research",
+      "price": 0.2682,
+      "dailySupport": {
+        "low": 0.2539,
+        "high": 0.2539
+      },
+      "dailyResistance": {
+        "low": 0.3125,
+        "high": 0.3137
+      },
+      "weeklySupport": {
+        "low": 0.2589,
+        "high": 0.2589
+      },
+      "weeklyResistance": {
+        "low": 0.2912,
+        "high": 0.2912
+      },
+      "distancePct": 3.467561521252787,
+      "dailyVolumeRatio": 1.0,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026815,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "AR",
+      "group": "Low-cap research",
+      "price": 1.922,
+      "dailySupport": {
+        "low": 1.772,
+        "high": 1.772
+      },
+      "dailyResistance": {
+        "low": 2.348,
+        "high": 2.348
+      },
+      "weeklySupport": {
+        "low": 1.748,
+        "high": 1.748
+      },
+      "weeklyResistance": {
+        "low": 1.99,
+        "high": 1.99
+      },
+      "distancePct": 7.804370447450568,
+      "dailyVolumeRatio": 1.0,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 16,
+      "updated": 1797026815,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "ETH",
+      "group": "Core",
+      "price": 1442.99,
+      "dailySupport": {
+        "low": 1243.2,
+        "high": 1243.2
+      },
+      "dailyResistance": {
+        "low": 1726.0,
+        "high": 1726.0
+      },
+      "weeklySupport": {
+        "low": 1385.05,
+        "high": 1385.05
+      },
+      "weeklyResistance": {
+        "low": 1981.24,
+        "high": 1981.24
+      },
+      "distancePct": 4.015273841121564,
+      "dailyVolumeRatio": 0.7335200872360065,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026811,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "BNB",
+      "group": "Core",
+      "price": 442.95,
+      "dailySupport": {
+        "low": 398.65,
+        "high": 398.65
+      },
+      "dailyResistance": {
+        "low": 568.3,
+        "high": 574.35
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 644.88,
+        "high": 644.88
+      },
+      "distancePct": 10.001128795575125,
+      "dailyVolumeRatio": 0.6343814160015439,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026811,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "XRP",
+      "group": "Owned",
+      "price": 0.7735,
+      "dailySupport": {
+        "low": 0.6461,
+        "high": 0.6461
+      },
+      "dailyResistance": {
+        "low": 0.9642,
+        "high": 0.9642
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 1.51,
+        "high": 1.51
+      },
+      "distancePct": 16.470588235294112,
+      "dailyVolumeRatio": 0.7697557090572484,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026811,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "ADA",
+      "group": "Owned",
+      "price": 0.1251,
+      "dailySupport": {
+        "low": 0.1104,
+        "high": 0.1104
+      },
+      "dailyResistance": {
+        "low": 0.1525,
+        "high": 0.1539
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.2,
+        "high": 0.2
+      },
+      "distancePct": 11.750599520383687,
+      "dailyVolumeRatio": 0.5816389473358777,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026811,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "TAO",
+      "group": "Owned",
+      "price": 145.8,
+      "dailySupport": {
+        "low": 131.4,
+        "high": 131.4
+      },
+      "dailyResistance": {
+        "low": 200.8,
+        "high": 200.8
+      },
+      "weeklySupport": {
+        "low": 142.8,
+        "high": 142.8
+      },
+      "weeklyResistance": {
+        "low": 215.6,
+        "high": 215.6
+      },
+      "distancePct": 2.05761316872428,
+      "dailyVolumeRatio": 0.6578509227991035,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026811,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "SUI",
+      "group": "Owned",
+      "price": 0.5766,
+      "dailySupport": {
+        "low": 0.498,
+        "high": 0.498
+      },
+      "dailyResistance": {
+        "low": 0.6903,
+        "high": 0.6931
+      },
+      "weeklySupport": {
+        "low": 0.5597,
+        "high": 0.5597
+      },
+      "weeklyResistance": {
+        "low": 0.7796,
+        "high": 0.7796
+      },
+      "distancePct": 2.930974679153664,
+      "dailyVolumeRatio": 0.6201539348188128,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026813,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "HBAR",
+      "group": "Watch",
+      "price": 0.04648,
+      "dailySupport": {
+        "low": 0.03958,
+        "high": 0.03958
+      },
+      "dailyResistance": {
+        "low": 0.05537,
+        "high": 0.05596
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.08687,
+        "high": 0.08687
+      },
+      "distancePct": 14.84509466437178,
+      "dailyVolumeRatio": 0.7828901969673197,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026813,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "ARB",
+      "group": "Watch",
+      "price": 0.0972,
+      "dailySupport": {
+        "low": 0.0892,
+        "high": 0.0892
+      },
+      "dailyResistance": {
+        "low": 0.1096,
+        "high": 0.1096
+      },
+      "weeklySupport": {
+        "low": 0.0883,
+        "high": 0.0883
+      },
+      "weeklyResistance": {
+        "low": 0.1013,
+        "high": 0.1013
+      },
+      "distancePct": 8.230452674897112,
+      "dailyVolumeRatio": 0.5498277952413202,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026813,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "CGPT",
+      "group": "Watch",
+      "price": 0.01034,
+      "dailySupport": {
+        "low": 0.00894,
+        "high": 0.00894
+      },
+      "dailyResistance": {
+        "low": 0.01294,
+        "high": 0.01294
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.02445,
+        "high": 0.02445
+      },
+      "distancePct": 13.53965183752418,
+      "dailyVolumeRatio": 0.7290861677259911,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026814,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "AVAX",
+      "group": "Research",
+      "price": 5.663,
+      "dailySupport": {
+        "low": 5.0,
+        "high": 5.0
+      },
+      "dailyResistance": {
+        "low": 6.715,
+        "high": 6.715
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 7.115,
+        "high": 7.115
+      },
+      "distancePct": 11.707575490022961,
+      "dailyVolumeRatio": 0.6452415464665658,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026814,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "UNI",
+      "group": "Research",
+      "price": 3.749,
+      "dailySupport": {
+        "low": 3.374,
+        "high": 3.374
+      },
+      "dailyResistance": {
+        "low": 4.7,
+        "high": 4.7
+      },
+      "weeklySupport": {
+        "low": 3.171,
+        "high": 3.171
+      },
+      "weeklyResistance": {
+        "low": 4.17,
+        "high": 4.17
+      },
+      "distancePct": 10.002667377967457,
+      "dailyVolumeRatio": 0.4770497137923718,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026814,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "ATOM",
+      "group": "Research",
+      "price": 1.004,
+      "dailySupport": {
+        "low": 0.875,
+        "high": 0.875
+      },
+      "dailyResistance": {
+        "low": 1.329,
+        "high": 1.329
+      },
+      "weeklySupport": {
+        "low": 0.001,
+        "high": 0.001
+      },
+      "weeklyResistance": {
+        "low": 1.721,
+        "high": 1.721
+      },
+      "distancePct": 12.848605577689243,
+      "dailyVolumeRatio": 0.7229430579275191,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026815,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "FIL",
+      "group": "Low-cap research",
+      "price": 0.3947,
+      "dailySupport": {
+        "low": 0.3597,
+        "high": 0.3597
+      },
+      "dailyResistance": {
+        "low": 0.5436,
+        "high": 0.5436
+      },
+      "weeklySupport": {
+        "low": 0.32,
+        "high": 0.32
+      },
+      "weeklyResistance": {
+        "low": 0.8595,
+        "high": 0.8595
+      },
+      "distancePct": 8.867494299467944,
+      "dailyVolumeRatio": 0.6848805952027439,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026815,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "HNT",
+      "group": "Low-cap research",
+      "price": 4.67,
+      "dailySupport": {
+        "low": 4.39,
+        "high": 4.39
+      },
+      "dailyResistance": {
+        "low": 5.16,
+        "high": 5.16
+      },
+      "weeklySupport": {
+        "low": 3.18,
+        "high": 3.18
+      },
+      "weeklyResistance": {
+        "low": 5.18,
+        "high": 5.18
+      },
+      "distancePct": 5.995717344753753,
+      "dailyVolumeRatio": 0.48117251427716357,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026816,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "PHA",
+      "group": "Low-cap research",
+      "price": 0.0249,
+      "dailySupport": {
+        "low": 0.0236,
+        "high": 0.0236
+      },
+      "dailyResistance": {
+        "low": 0.0269,
+        "high": 0.027
+      },
+      "weeklySupport": {
+        "low": 0.0236,
+        "high": 0.0236
+      },
+      "weeklyResistance": {
+        "low": 0.027,
+        "high": 0.027
+      },
+      "distancePct": 5.220883534136543,
+      "dailyVolumeRatio": 0.3572125076435284,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 7,
+      "updated": 1797026817,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "PARTI",
+      "group": "Owned/watch",
+      "price": 0.0284,
+      "dailySupport": {
+        "low": 0.0282,
+        "high": 0.0282
+      },
+      "dailyResistance": {
+        "low": 0.0286,
+        "high": 0.0286
+      },
+      "weeklySupport": {
+        "low": 0.025,
+        "high": 0.025
+      },
+      "weeklyResistance": {
+        "low": 0.0644,
+        "high": 0.0644
+      },
+      "distancePct": 0.704225352112684,
+      "dailyVolumeRatio": 0.2910356466280935,
+      "trend": "DOWNTREND",
+      "signal": "NO BUY · SUPPORT BROKEN",
+      "broken": true,
+      "near": true,
+      "respected": false,
+      "score": 0,
+      "updated": 1797026813,
+      "source": "Binance/MEXC fallback"
+    },
+    {
+      "coin": "DUSK",
+      "group": "Low-cap research",
+      "price": 0.0545,
+      "dailySupport": {
+        "low": 0.0533,
+        "high": 0.0533
+      },
+      "dailyResistance": {
+        "low": 0.0638,
+        "high": 0.0638
+      },
+      "weeklySupport": {
+        "low": 0.0427,
+        "high": 0.0427
+      },
+      "weeklyResistance": {
+        "low": 0.0703,
+        "high": 0.0703
+      },
+      "distancePct": 2.2018348623853203,
+      "dailyVolumeRatio": 0.6031756157911837,
+      "trend": "DOWNTREND",
+      "signal": "NO BUY · SUPPORT BROKEN",
+      "broken": true,
+      "near": false,
+      "respected": false,
+      "score": 0,
+      "updated": 1797026816,
+      "source": "Binance/MEXC fallback"
+    }
+  ]
+}
