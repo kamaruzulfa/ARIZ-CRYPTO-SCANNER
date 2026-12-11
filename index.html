@@ -90,19 +90,37 @@ const longAssets=[
 function ltPivots(c,span,field){let a=[];for(let i=span;i<c.length-span;i++){let p=+c[i][field],ok=true;for(let j=i-span;j<=i+span;j++){if(j===i)continue;if(field===3&&+c[j][3]<p){ok=false;break;}if(field===2&&+c[j][2]>p){ok=false;break;}}if(ok)a.push(p);}return a;}
 function ltZone(a,p,below){let v=a.filter(x=>below?x<p:x>p).sort((x,y)=>below?y-x:x-y);if(!v.length)return null;let seed=v[0],g=v.filter(x=>Math.abs(x-seed)/seed<.012);return {low:Math.min(...g),high:Math.max(...g),touches:g.length};}
 async function getLongTermAnalysis(){
- const tokenomicsOK=await getTokenomics();
+ await getTokenomics();
  const out=await Promise.all(longAssets.map(async ([base,symbol,group])=>{try{
-  const u='https://data-api.binance.vision/api/v3/klines?symbol='+symbol;
-  const [rd,rw]=await Promise.all([fetchTimed(u+'&interval=1d&limit=220'),fetchTimed(u+'&interval=1w&limit=160')]);
-  if(!rd.ok||!rw.ok)throw Error('Pair tidak tersedia / API gagal');
-  const [d,w]=await Promise.all([rd.json(),rw.json()]);
-  if(!Array.isArray(d)||d.length<205||!Array.isArray(w)||w.length<55)throw Error('Data sejarah tak cukup');
-  const dc=d.slice(0,-1),wc=w.slice(0,-1),price=+d[d.length-1][4],last=dc[dc.length-1];
+  async function getCandles(interval,limit){
+   const urls=[
+    'https://data-api.binance.vision/api/v3/klines?symbol='+symbol+'&interval='+interval+'&limit='+limit,
+    'https://api.mexc.com/api/v3/klines?symbol='+symbol+'&interval='+interval+'&limit='+limit
+   ];
+   let lastError='Tiada sumber candle';
+   for(let ix=0;ix<urls.length;ix++){
+    try{
+     const r=await fetchTimed(urls[ix],14000);
+     if(!r.ok){lastError=(ix===0?'Binance':'MEXC')+' HTTP '+r.status;continue;}
+     const data=await r.json();
+     if(Array.isArray(data)&&data.length>=30&&Array.isArray(data[data.length-1]))return {data,source:ix===0?'Binance':'MEXC'};
+     lastError=(ix===0?'Binance':'MEXC')+' sejarah tak cukup';
+    }catch(e){lastError=(ix===0?'Binance':'MEXC')+' '+(e.name==='AbortError'?'timeout':e.message||'Load failed');}
+   }
+   throw Error(lastError);
+  }
+  const [day,week]=await Promise.all([getCandles('1d',260),getCandles('1w',180)]);
+  const d=day.data,w=week.data;
+  if(d.length<101||w.length<26)throw Error('Sejarah belum cukup (perlu sekurang-kurangnya 100 Daily & 25 Weekly)');
+  const dc=d.slice(0,-1),wc=w.slice(0,-1);
+  if(dc.length<100||wc.length<25)throw Error('Candle belum lengkap untuk analisis');
+  const price=+d[d.length-1][4],last=dc[dc.length-1];
   const dailySupport=ltZone(ltPivots(dc.slice(-130),3,3),price,true),dailyResistance=ltZone(ltPivots(dc.slice(-130),3,2),price,false);
   const weeklySupport=ltZone(ltPivots(wc,2,3),price,true),weeklyResistance=ltZone(ltPivots(wc,2,2),price,false);
-  const cl=dc.map(x=>+x[4]),e50=emaSeries(cl,50),e200=emaSeries(cl,200),ma50=e50[e50.length-1],ma200=e200[e200.length-1];
+  const cl=dc.map(x=>+x[4]),fastPeriod=Math.min(50,Math.max(20,cl.length-2)),slowPeriod=Math.min(200,Math.max(fastPeriod+1,cl.length-1));
+  const eFast=emaSeries(cl,fastPeriod),eSlow=emaSeries(cl,slowPeriod),ma50=eFast[eFast.length-1],ma200=eSlow[eSlow.length-1];
   const vv=dc.slice(-30).map(x=>+x[7]).sort((a,b)=>a-b),median=vv[Math.floor(vv.length/2)]||0;
-  const market=rows.find(x=>x.exchange==='Binance'&&x.symbol===symbol),volRatio=market&&median?market.quote/median:0;
+  const market=rows.find(x=>x.symbol===symbol),volRatio=market&&median?market.quote/median:0;
   const nearest=[dailySupport,weeklySupport].filter(Boolean).sort((a,b)=>Math.abs(price-a.high)-Math.abs(price-b.high))[0]||null;
   const distance=nearest?(price-nearest.high)/price*100:null;
   const near=distance!==null&&distance>=0&&distance<=+$('nearPct').value;
@@ -122,12 +140,11 @@ async function getLongTermAnalysis(){
   const trendScore=trend==='UPTREND'?25:trend==='MIXED'?13:0;
   const supportScore=broken?0:respected?25:near?20:price>ma50?12:5;
   const volumeScore=dailyVolRatio>=2?20:dailyVolRatio>=1.5?16:dailyVolRatio>=1.15?12:dailyVolRatio>=0.8?6:0;
-  const availableWeight=(tokenScore===null?0:30)+70;
-  const rawScore=(tokenScore||0)+trendScore+supportScore+volumeScore;
+  const availableWeight=(tokenScore===null?0:30)+70,rawScore=(tokenScore||0)+trendScore+supportScore+volumeScore;
   const arizScore=Math.round(rawScore/availableWeight*100);
   const scoreLabel=broken?'SUPPORT PECAH':availableWeight<100?'SKOR SEPARA DATA':arizScore>=75?'CALON KUAT':arizScore>=60?'WATCHLIST':arizScore>=45?'NEUTRAL':'RENDAH KEUTAMAAN';
-    return {base,symbol,group,price,dailySupport,dailyResistance,weeklySupport,weeklyResistance,ma50,ma200,volRatio,dailyVolRatio,change:market?.change||0,near,broken,respected,signal,distance,trend,mcap,fdv,circ,total,max,fdvRatio,circPct,riskScore,riskLabel,arizScore,scoreLabel,scoreComplete:availableWeight===100,unlock:tok?'Schedule khusus tidak dipaparkan':'Data tokenomics tiada'};
- }catch(e){return {base,symbol,group,error:e.message};}}));
+  return {base,symbol,group,price,dailySupport,dailyResistance,weeklySupport,weeklyResistance,ma50,ma200,trendPeriod:slowPeriod, candleSource:day.source+'/'+week.source,volRatio,dailyVolRatio,change:market?.change||0,near,broken,respected,signal,distance,trend,mcap,fdv,circ,total,max,fdvRatio,circPct,riskScore,riskLabel,arizScore,scoreLabel,scoreComplete:availableWeight===100,unlock:tok?'Schedule khusus tidak dipaparkan':'Data tokenomics tiada'};
+ }catch(e){return {base,symbol,group,error:e.message||'Load failed'};}}));
  longTermResults=out;
 }
 function ltFmt(z){return z?pf(z.low)+' – '+pf(z.high):'—';}
