@@ -20,7 +20,15 @@
 <div class="fine">ARIZ Scanner MVP v2 · Public market data only · Tiada auto-buy / leverage. Semak spread, liquidity, tokenomics, unlock dan risiko sebelum trade.</div>
 </main>
 <script>
-const $=id=>document.getElementById(id);let rows=[],watch=new Set(JSON.parse(localStorage.getItem('cr2-watch')||'[]')),lastAlert={},earlyBusy=false;
+(function(){
+ const show=function(msg){const s=document.getElementById('status'),d=document.getElementById('dot');if(s)s.textContent='Ralat JavaScript: '+msg;if(d)d.className='dot err';};
+ window.addEventListener('error',function(e){show(e.message||'skrip gagal dimuat');});
+ window.addEventListener('unhandledrejection',function(e){show('API/Promise: '+(e.reason&&e.reason.message||e.reason||'ralat tidak diketahui'));});
+ document.addEventListener('DOMContentLoaded',function(){const s=document.getElementById('status');if(s&&s.textContent==='Menunggu scan…')s.textContent='JavaScript dimuat · memulakan scanner…';});
+})();
+</script>
+<script>
+const $=id=>document.getElementById(id);let rows=[],watch=new Set((()=>{try{return JSON.parse(localStorage.getItem('cr2-watch')||'[]')}catch(e){return []}})()),lastAlert={},earlyBusy=false;
 const endpoints={
  Binance:async()=>{let r=await fetchTimed('https://data-api.binance.vision/api/v3/ticker/24hr');if(!r.ok)throw Error('HTTP '+r.status);let d=await r.json();return d.filter(x=>x.symbol.endsWith('USDT')).map(x=>({exchange:'Binance',symbol:x.symbol,base:x.symbol.slice(0,-4),price:+x.lastPrice,change:+x.priceChangePercent,quote:+x.quoteVolume}));},
  MEXC:async()=>{let r=await fetchTimed('https://api.mexc.com/api/v3/ticker/24hr');if(!r.ok)throw Error('HTTP '+r.status);let d=await r.json();return d.filter(x=>x.symbol.endsWith('USDT')).map(x=>({exchange:'MEXC',symbol:x.symbol,base:x.symbol.slice(0,-4),price:+x.lastPrice,change:+x.priceChangePercent,quote:+x.quoteVolume}));},
@@ -58,7 +66,7 @@ async function getTechnicalAnalysis(){
   const e20=emaSeries(cl,20),e50=emaSeries(cl,50),e200=emaSeries(cl,200);
   const fast=emaSeries(cl,12),slow=emaSeries(cl,26),macdLine=cl.map((_,i)=>fast[i]!==undefined&&slow[i]!==undefined?fast[i]-slow[i]:undefined);
   const macdVals=macdLine.filter(Number.isFinite),sig=emaSeries(macdVals,9),hist=macdVals[macdVals.length-1]-sig[sig.length-1];
-  const up=last>e20.at(-1)&&e20.at(-1)>e50.at(-1)&&e50.at(-1)>e200.at(-1);
+  const up=last>e20[e20.length-1]&&e20.at(-1)>e50[e50.length-1]&&e50.at(-1)>e200[e200.length-1];
   const down=last<e20.at(-1)&&e20.at(-1)<e50.at(-1)&&e50.at(-1)<e200.at(-1);
   let score=50+(up?20:down?-20:0)+(hist>0?15:-15)+(rsi>=50&&rsi<=70?15:rsi>70?-5:rsi<30?5:0);score=Math.max(0,Math.min(100,score));
   const recent=closed.slice(-20),support=Math.min(...recent.map(x=>+x[3])),resistance=Math.max(...recent.map(x=>+x[2]));
