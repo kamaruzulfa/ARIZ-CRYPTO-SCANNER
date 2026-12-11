@@ -22,7 +22,7 @@ if (!data || !data.top) {
   w.addSpacer(5);
   for (let i=0;i<Math.min(3,data.top.length);i++) {
     const x=data.top[i], row=w.addStack(); row.centerAlignContent();
-    const coin=row.addText((i+1)+". "+x.coin); coin.font=Font.boldSystemFont(12); coin.textColor=Color.white;
+    const coin=row.addText((i+1)+". "+x.coin); coin.font=Font.boldSystemFont(12); coin.textColor=new Color("#f2f6ff");
     row.addSpacer();
     const score=row.addText(x.score+"/100"); score.font=Font.boldSystemFont(11); score.textColor=new Color("#a9c9ff");
     w.addSpacer(3);
