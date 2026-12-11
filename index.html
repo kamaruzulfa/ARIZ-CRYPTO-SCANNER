@@ -19,7 +19,7 @@
 <section class="panel"><div class="head"><h3>Scanner results</h3><div class="filters"><input id="find" placeholder="Cari coin / pair"><select id="sort"><option value="volume">Volume tertinggi</option><option value="change">Perubahan 24j</option><option value="gainers">Gainers dahulu</option><option value="early">Early signals dahulu</option></select><select id="limit"><option value="100">100 rows</option><option value="250">250 rows</option><option value="500">500 rows</option></select></div></div><div class="tablewrap"><table><thead><tr><th>COIN / PAIR</th><th>EXCHANGE</th><th>LAST PRICE</th><th>24H CHANGE</th><th>24H VOLUME (USDT)</th><th>RADAR STATUS</th><th>EARLY 5M / 15M</th><th>★</th></tr></thead><tbody id="rows"><tr><td colspan="8" class="empty">Tekan Scan sekarang untuk ambil data awam.</td></tr></tbody></table></div></section>
 <section class="panel"><div class="head"><h3>Technical Analysis · 1H</h3><span class="sub">Top 25 Binance USDT · candle 15 minit + 1 jam</span></div><div class="note" id="taStatus">Analisis teknikal akan dikemas kini setiap kali scan.</div><div class="tablewrap"><table style="min-width:900px"><thead><tr><th>PAIR</th><th>RANK SCORE</th><th>RSI 1H</th><th>MACD</th><th>EMA TREND</th><th>SUPPORT</th><th>RESISTANCE</th><th>NEWS</th></tr></thead><tbody id="taRows"><tr><td colspan="8" class="empty">Menunggu analisis 1H…</td></tr></tbody></table></div><p class="note">TA Score ialah skor heuristik berasaskan RSI, MACD dan EMA, bukan kebarangkalian harga naik. Support/resistance ialah anggaran daripada 20 candle tertutup terakhir. Pautan News membuka carian berita Google News.</p></section>
 
-<section class="panel" id="longTermPanel"><div class="head"><h3>🏦 Long-Term Support Radar</h3><span class="sub">Daily + Weekly · BTC, ETH, SOL, XRP</span></div><p class="note">Support dikira daripada swing low harian/mingguan dan dibandingkan dengan EMA 50/200 hari. Volume 24H dibandingkan dengan median 30 hari bagi coin yang sama.</p><div class="ltgrid" id="longTermRows"><div class="empty">Menunggu analisis long-term…</div></div><div class="row"><label class="note">Alert hampir support (%)</label><input id="nearPct" type="number" min="0.2" max="5" step="0.1" value="1.5"></div><div class="row"><label class="note">Lonjakan volume 24H (x median)</label><input id="volAlert" type="number" min="1" max="5" step="0.1" value="1.5"></div><div class="row"><label class="note">Perubahan harga 24H (%)</label><input id="moveAlert" type="number" min="0.5" max="20" step="0.5" value="3"></div><p class="note" id="ltAlertStatus">Benarkan browser notification dalam Alert Rules. Alert hanya berjalan semasa halaman terbuka.</p></section>
+<section class="panel" id="longTermPanel"><div class="head"><h3>🏦 Long-Term Support Radar</h3><span class="sub">30 projek · Daily + Weekly · spot USDT</span></div><p class="note">Senarai 30 projek termasuk pegangan/watchlist kau. Jadual bernombor: harga, support/resistance Daily & Weekly, jarak support, volume relatif dan status. Support mesti disahkan candle tutup + volume; jika pecah, status NO BUY.</p><div class="tablewrap"><table style="min-width:1120px"><thead><tr><th># / COIN</th><th>HARGA</th><th>DAILY SUPPORT</th><th>DAILY RESISTANCE</th><th>WEEKLY SUPPORT</th><th>WEEKLY RESISTANCE</th><th>JARAK SUPPORT</th><th>VOLUME 24H</th><th>STATUS / SIGNAL</th></tr></thead><tbody id="longTermRows"><tr><td colspan="9" class="empty">Menunggu analisis long-term…</td></tr></tbody></table></div><div class="row"><label class="note">Alert hampir support (%)</label><input id="nearPct" type="number" min="0.2" max="5" step="0.1" value="1.5"></div><div class="row"><label class="note">Lonjakan volume 24H (x median)</label><input id="volAlert" type="number" min="1" max="5" step="0.1" value="1.5"></div><div class="row"><label class="note">Perubahan harga 24H (%)</label><input id="moveAlert" type="number" min="0.5" max="20" step="0.5" value="3"></div><p class="note" id="ltAlertStatus">Benarkan browser notification dalam Alert Rules. Alert hanya berjalan semasa halaman terbuka.</p></section>
 
 <div class="lower"><section class="panel"><div class="head"><h3>Watchlist</h3><span class="sub">Local browser storage</span></div><div id="watchlist" class="note">Belum ada coin.</div></section><section class="panel"><div class="head"><h3>Alert rules</h3><span class="pill">Semasa tab aktif</span></div><div class="row"><label class="note">Alert bila perubahan 24j capai</label><div><input id="threshold" type="number" min=".1" step=".1" value="5" style="width:80px"> %</div></div><div class="row"><label class="note">Minimum volume 24j (USDT)</label><select id="minvol"><option value="100000">100K</option><option value="500000">500K</option><option value="1000000" selected>1M</option><option value="5000000">5M</option></select></div><button class="btn" id="notify" style="margin-top:10px">Benarkan browser notification</button><p class="note" id="alertinfo">Notifikasi hanya boleh dipaparkan semasa halaman dibuka dan scan berjalan. Push ketika app ditutup perlukan backend + push service.</p></section></div>
 <section class="panel"><h3 style="margin:0 0 8px;font-size:14px">Nota data & keselamatan</h3><p class="note">Early Pump Detection menggunakan candle 5 minit Binance untuk sehingga 40 pair USDT Binance yang paling aktif. Ia mengukur perubahan candle 5m dan 15m serta volume candle terkini berbanding purata 12 candle sebelumnya. Isyarat awal ialah saringan momentum sahaja—bukan bukti whale, bukan ramalan dan bukan arahan beli. Pair exchange lain masih dipaparkan tetapi mungkin tiada data early signal. Data awam sahaja; tiada API key atau auto-trade. Sesetengah rangkaian/browser mungkin menyekat request cross-origin (CORS).</p></section>
@@ -114,37 +114,55 @@ function renderBest(){
 }
 
 
+// 30-asset long-term support/resistance radar
 let longTermResults=[];
-const longAssets=['BTCUSDT','ETHUSDT','SOLUSDT','XRPUSDT'];
-function ltPivots(c,span){let a=[];for(let i=span;i<c.length-span;i++){let p=+c[i][3],ok=true;for(let j=i-span;j<=i+span;j++)if(j!==i&&+c[j][3]<p){ok=false;break;}if(ok)a.push(p);}return a;}
-function ltZone(a,p){let v=a.filter(x=>x<p).sort((x,y)=>y-x);if(!v.length)return null;let z=v[0],g=v.filter(x=>Math.abs(x-z)/z<.015);return {low:Math.min(...g),high:Math.max(...g),touches:g.length};}
+const longAssets=[
+ ['BTC','BTCUSDT','Core'],['ETH','ETHUSDT','Core'],['BNB','BNBUSDT','Core'],['SOL','SOLUSDT','Owned'],['XRP','XRPUSDT','Owned'],
+ ['ADA','ADAUSDT','Owned'],['LINK','LINKUSDT','Owned/watch'],['TAO','TAOUSDT','Owned'],['SUI','SUIUSDT','Owned'],['FET','FETUSDT','Owned'],
+ ['TIA','TIAUSDT','Owned/watch'],['PARTI','PARTIUSDT','Owned/watch'],['RENDER','RENDERUSDT','Watch'],['DOT','DOTUSDT','Watch'],['HBAR','HBARUSDT','Watch'],
+ ['ARB','ARBUSDT','Watch'],['OP','OPUSDT','Watch'],['POL','POLUSDT','Watch'],['CGPT','CGPTUSDT','Watch'],['AVAX','AVAXUSDT','Research'],
+ ['NEAR','NEARUSDT','Research'],['AAVE','AAVEUSDT','Research'],['UNI','UNIUSDT','Research'],['INJ','INJUSDT','Research'],['LTC','LTCUSDT','Research'],
+ ['TRX','TRXUSDT','Research'],['ATOM','ATOMUSDT','Research'],['SEI','SEIUSDT','Research'],['JUP','JUPUSDT','Research'],['TON','TONUSDT','Research']
+];
+function ltPivots(c,span,field){let a=[];for(let i=span;i<c.length-span;i++){let p=+c[i][field],ok=true;for(let j=i-span;j<=i+span;j++){if(j===i)continue;if(field===3&&+c[j][3]<p){ok=false;break;}if(field===2&&+c[j][2]>p){ok=false;break;}}if(ok)a.push(p);}return a;}
+function ltZone(a,p,below){let v=a.filter(x=>below?x<p:x>p).sort((x,y)=>below?y-x:x-y);if(!v.length)return null;let seed=v[0],g=v.filter(x=>Math.abs(x-seed)/seed<.012);return {low:Math.min(...g),high:Math.max(...g),touches:g.length};}
 async function getLongTermAnalysis(){
- const out=await Promise.all(longAssets.map(async symbol=>{try{
+ const out=await Promise.all(longAssets.map(async ([base,symbol,group])=>{try{
   const u='https://data-api.binance.vision/api/v3/klines?symbol='+symbol;
   const [rd,rw]=await Promise.all([fetchTimed(u+'&interval=1d&limit=220'),fetchTimed(u+'&interval=1w&limit=160')]);
-  if(!rd.ok||!rw.ok)throw Error('API candle gagal');
+  if(!rd.ok||!rw.ok)throw Error('Pair tidak tersedia / API gagal');
   const [d,w]=await Promise.all([rd.json(),rw.json()]);
-  if(d.length<205||w.length<55)throw Error('Data sejarah belum cukup');
-  const dc=d.slice(0,-1),wc=w.slice(0,-1),price=+d[d.length-1][4];
-  const daily=ltZone(ltPivots(dc.slice(-130),3),price),weekly=ltZone(ltPivots(wc,2),price);
+  if(!Array.isArray(d)||d.length<205||!Array.isArray(w)||w.length<55)throw Error('Data sejarah tak cukup');
+  const dc=d.slice(0,-1),wc=w.slice(0,-1),price=+d[d.length-1][4],last=dc[dc.length-1];
+  const dailySupport=ltZone(ltPivots(dc.slice(-130),3,3),price,true),dailyResistance=ltZone(ltPivots(dc.slice(-130),3,2),price,false);
+  const weeklySupport=ltZone(ltPivots(wc,2,3),price,true),weeklyResistance=ltZone(ltPivots(wc,2,2),price,false);
   const cl=dc.map(x=>+x[4]),e50=emaSeries(cl,50),e200=emaSeries(cl,200),ma50=e50[e50.length-1],ma200=e200[e200.length-1];
   const vv=dc.slice(-30).map(x=>+x[7]).sort((a,b)=>a-b),median=vv[Math.floor(vv.length/2)]||0;
-  const m=rows.find(x=>x.exchange==='Binance'&&x.symbol===symbol),volRatio=m&&median?m.quote/median:0;
-  const z=[daily,weekly].filter(Boolean).sort((a,b)=>Math.abs(price-a.high)-Math.abs(price-b.high))[0]||null;
-  const distance=z?(price-z.high)/price*100:null,near=distance!==null&&distance>=0&&distance<=+$('nearPct').value;
-  return {symbol,base:symbol.slice(0,-4),price,daily,weekly,ma50,ma200,volRatio,change:m?.change||0,near,volSpike:volRatio>=+$('volAlert').value,move:Math.abs(m?.change||0)>=+$('moveAlert').value,broken:weekly&&price<weekly.low*.995,distance,trend:price>ma50&&ma50>ma200?'UPTREND':price<ma50&&ma50<ma200?'DOWNTREND':'MIXED'};
- }catch(e){return {symbol,base:symbol.slice(0,-4),error:e.message};}}));
+  const market=rows.find(x=>x.exchange==='Binance'&&x.symbol===symbol),volRatio=market&&median?market.quote/median:0;
+  const nearest=[dailySupport,weeklySupport].filter(Boolean).sort((a,b)=>Math.abs(price-a.high)-Math.abs(price-b.high))[0]||null;
+  const distance=nearest?(price-nearest.high)/price*100:null;
+  const near=distance!==null&&distance>=0&&distance<=+$('nearPct').value;
+  const candleLow=+last[3],candleClose=+last[4],candleOpen=+last[1],candleVol=+last[7],dailyVolRatio=median?candleVol/median:0;
+  const touched=dailySupport&&candleLow<=dailySupport.high*1.005&&candleLow>=dailySupport.low*.985;
+  const respected=!!(touched&&candleClose>dailySupport.high&&candleClose>candleOpen&&dailyVolRatio>=1.15);
+  const broken=!!((weeklySupport&&price<weeklySupport.low*.995)||(dailySupport&&candleClose<dailySupport.low*.995));
+  const trend=price>ma50&&ma50>ma200?'UPTREND':price<ma50&&ma50<ma200?'DOWNTREND':'MIXED';
+  let signal=broken?'NO BUY · SUPPORT BROKEN':respected?'SUPPORT RESPECTED · BUY SETUP':near?'NEAR SUPPORT · WAIT CONFIRMATION':'HOLD / MONITOR';
+  return {base,symbol,group,price,dailySupport,dailyResistance,weeklySupport,weeklyResistance,ma50,ma200,volRatio,dailyVolRatio,change:market?.change||0,near,broken,respected,signal,distance,trend};
+ }catch(e){return {base,symbol,group,error:e.message};}}));
  longTermResults=out;
 }
+function ltFmt(z){return z?pf(z.low)+' – '+pf(z.high):'—';}
 function renderLongTerm(){
- $('longTermRows').innerHTML=longTermResults.map(x=>x.error?'<article class="ltcard"><b>'+x.base+'</b><p class="note">'+x.error+'</p></article>':`<article class="ltcard"><div class="oppTop"><div><div class="oppName">${x.base}</div><div class="oppMeta">Harga ${pf(x.price)} · ${x.trend}</div></div><span class="stage ${x.broken?'setup':x.near?'watch':'break'}">${x.broken?'SUPPORT WEEKLY PECAH':x.near?'HAMPIR SUPPORT':'PANTAU ZON'}</span></div><div class="ltzone"><span>Support harian</span><b>${x.daily?pf(x.daily.low)+' – '+pf(x.daily.high):'—'}</b></div><div class="ltzone"><span>Support mingguan</span><b>${x.weekly?pf(x.weekly.low)+' – '+pf(x.weekly.high):'—'}</b></div><div class="ltzone"><span>EMA 50 / 200 hari</span><b>${pf(x.ma50)} / ${pf(x.ma200)}</b></div><div class="ltzone"><span>Jarak zon terdekat</span><b>${x.distance===null?'—':x.distance.toFixed(2)+'%'}</b></div><div class="ltzone"><span>Volume 24H / median 30 hari</span><b>${x.volRatio.toFixed(2)}x</b></div><div class="ltzone"><span>Perubahan 24H</span><b>${x.change>=0?'+':''}${x.change.toFixed(2)}%</b></div><p class="note">${x.broken?'Harga di bawah zon swing mingguan. Tunggu penilaian semula.':x.near?'Harga menghampiri zon sokongan. Tunggu reaksi candle dan volume belian.':'Belum dekat dengan zon support utama.'}</p><a style="color:var(--blue)" target="_blank" rel="noopener" href="https://www.tradingview.com/chart/?symbol=BINANCE%3A${x.symbol}">Buka carta ↗</a></article>`).join('')||'<div class="empty">Tiada data long-term.</div>';
+ $('longTermRows').innerHTML=longTermResults.map((x,i)=>x.error?'<tr><td><b>'+(i+1)+'. '+x.base+'</b><br><span class="pair">'+x.group+'</span></td><td colspan="8" class="muted">'+x.error+'</td></tr>':`<tr><td><b>${i+1}. ${x.base}</b><br><span class="pair">${x.group}</span></td><td>${pf(x.price)}</td><td>${ltFmt(x.dailySupport)}</td><td>${ltFmt(x.dailyResistance)}</td><td>${ltFmt(x.weeklySupport)}</td><td>${ltFmt(x.weeklyResistance)}</td><td>${x.distance===null?'—':x.distance.toFixed(2)+'%'}</td><td>${x.volRatio.toFixed(2)}x</td><td><span class="tag ${x.broken?'watch':x.respected?'hot':x.near?'active':''}">${x.signal}</span><br><span class="pair">${x.trend} · Daily vol ${x.dailyVolRatio.toFixed(2)}x</span></td></tr>`).join('')||'<tr><td colspan="9" class="empty">Tiada data long-term.</td></tr>';
 }
 function checkLongTermAlerts(){
  if(!('Notification'in window)||Notification.permission!=='granted')return;
- longTermResults.forEach(x=>{if(x.error)return;const checks=[['SUPPORT',x.near,'Harga menghampiri zon support.'],['VOLUME',x.near&&x.volSpike,'Harga dekat support + volume 24H tinggi berbanding median 30 hari.'],['BREAK',x.broken,'Harga berada di bawah zon support mingguan.'],['MOVE',x.move,'Perubahan harga 24H melepasi ambang.']];
- checks.forEach(([kind,ok,msg])=>{const id=x.symbol+'-'+kind,stamp=Math.floor(Date.now()/3600000);if(ok&&lastAlert[id]!==stamp){new Notification('ARIZ Long-term · '+x.base,{body:msg+' Harga '+pf(x.price)+' · Volume '+x.volRatio.toFixed(2)+'x median.'});lastAlert[id]=stamp;}});
+ longTermResults.forEach(x=>{if(x.error)return;const checks=[['NEAR',x.near,'Harga menghampiri zon support Daily/Weekly.'],['RESPECT',x.respected,'Support dihormati: candle Daily tutup bullish dengan volume relatif memadai. BUY SETUP, bukan arahan beli.'],['BREAK',x.broken,'Harga menembusi zon support. NO BUY sehingga struktur pulih.'],['VOLUME',x.near&&x.volRatio>=+$('volAlert').value,'Harga dekat support dan volume 24H tinggi berbanding median 30 hari.']];
+ checks.forEach(([kind,ok,msg])=>{const id=x.symbol+'-'+kind,stamp=Math.floor(Date.now()/3600000);if(ok&&lastAlert[id]!==stamp){new Notification('ARIZ Long-term · '+x.base,{body:msg+' Harga '+pf(x.price)+' · Vol 24H '+x.volRatio.toFixed(2)+'x median.'});lastAlert[id]=stamp;}});
  });
 }
+
 function nfmt(n){if(!Number.isFinite(n))return '—';if(n>=1e9)return(n/1e9).toFixed(2)+'B';if(n>=1e6)return(n/1e6).toFixed(2)+'M';if(n>=1e3)return(n/1e3).toFixed(1)+'K';return n.toFixed(2)}
 function pf(n){return Number(n).toLocaleString('en-US',{maximumFractionDigits:8})}
 function status(m){let min=+$('minvol').value,th=+$('threshold').value||5;if(m.change>=th&&m.quote>=min*3)return['MOMENTUM WATCH','hot'];if(m.change>=th)return['PRICE ALERT','watch'];if(m.quote>=min*5)return['HIGH ACTIVITY','active'];return['NORMAL','']}
