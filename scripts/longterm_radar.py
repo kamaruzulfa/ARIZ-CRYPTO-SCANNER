@@ -125,16 +125,25 @@ def main():
       try: old=json.loads(STATE.read_text())
       except Exception: old={}
     events=[]
+    SCORE_ALERT_MIN=60
     for x in active:
       prev=old.get(x["coin"],{})
-      for key,title,priority in [
-        ("near","Hampir support","default"),("respected","Support dipertahankan","high"),("broken","Support pecah","urgent")]:
-        if x.get(key) and not prev.get(key):
-          events.append((title,x,priority))
+      # Opportunity alerts: only when a coin newly enters the condition.
+      if x.get("near") and not prev.get("near"):
+        events.append(("PELUANG · Menghampiri support",x,"default"))
+      if x.get("respected") and not prev.get("respected"):
+        events.append(("PELUANG · Support dipertahankan",x,"high"))
+      was_score_eligible=bool(prev.get("scoreEligible",False))
+      score_eligible=int(x.get("score",0))>=SCORE_ALERT_MIN
+      if score_eligible and not was_score_eligible:
+        events.append((f'PELUANG · ARIZ Score {SCORE_ALERT_MIN}+ ',x,"high"))
+      # Keep broken support as a clearly separate risk warning.
+      if x.get("broken") and not prev.get("broken"):
+        events.append(("RISIKO · Support pecah",x,"urgent"))
     for title,x,priority in events:
       price=format(x["price"],".8g")
       notify("ARIZ Long-Term · "+title, f'{x["coin"]} · {title}\nHarga: {price}\nSignal: {x["signal"]}\nRadar score: {x["score"]}/100\nSemak: https://kamaruzulfa.github.io/ARIZ-CRYPTO-SCANNER/')
-    state={x["coin"]:{"near":x.get("near",False),"respected":x.get("respected",False),"broken":x.get("broken",False)} for x in active}
+    state={x["coin"]:{"near":x.get("near",False),"respected":x.get("respected",False),"broken":x.get("broken",False),"scoreEligible":int(x.get("score",0))>=SCORE_ALERT_MIN} for x in active}
     FEED.write_text(json.dumps({"updated":int(time.time()),"totalAssets":len(ASSETS),"activeCount":len(active),"failed":[{"coin":x["coin"],"reason":x["error"]} for x in rows if "error" in x],"top":active[:3],"coins":active},ensure_ascii=False,indent=2))
     STATE.write_text(json.dumps(state,indent=2))
     print(f"Long-Term Radar: {len(active)}/{len(ASSETS)} active; {len(events)} new alerts")
