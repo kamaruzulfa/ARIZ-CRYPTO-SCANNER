@@ -4,8 +4,13 @@
     "respected": false,
     "broken": false
   },
-  "FET": {
+  "AAVE": {
     "near": true,
+    "respected": false,
+    "broken": false
+  },
+  "INJ": {
+    "near": false,
     "respected": false,
     "broken": false
   },
@@ -19,28 +24,13 @@
     "respected": false,
     "broken": false
   },
-  "LINK": {
+  "FET": {
     "near": true,
     "respected": false,
     "broken": false
   },
-  "INJ": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "JUP": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "TON": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "CELR": {
-    "near": false,
+  "LINK": {
+    "near": true,
     "respected": false,
     "broken": false
   },
@@ -74,17 +64,7 @@
     "respected": false,
     "broken": false
   },
-  "OP": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
   "POL": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "AAVE": {
     "near": false,
     "respected": false,
     "broken": false
@@ -99,17 +79,12 @@
     "respected": false,
     "broken": false
   },
+  "CELR": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
   "ETH": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "BNB": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "XRP": {
     "near": false,
     "respected": false,
     "broken": false
@@ -119,22 +94,7 @@
     "respected": false,
     "broken": false
   },
-  "TAO": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "SUI": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
   "HBAR": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "ARB": {
     "near": false,
     "respected": false,
     "broken": false
@@ -144,22 +104,7 @@
     "respected": false,
     "broken": false
   },
-  "AVAX": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "UNI": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
   "ATOM": {
-    "near": false,
-    "respected": false,
-    "broken": false
-  },
-  "FIL": {
     "near": false,
     "respected": false,
     "broken": false
@@ -174,13 +119,68 @@
     "respected": false,
     "broken": false
   },
-  "PARTI": {
-    "near": true,
+  "BNB": {
+    "near": false,
     "respected": false,
-    "broken": true
+    "broken": false
+  },
+  "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
+  "OP": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
+  "JUP": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
+  "TAO": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
+  "XRP": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
+  "ARB": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
+  "UNI": {
+    "near": false,
+    "respected": false,
+    "broken": false
   },
   "DUSK": {
     "near": false,
+    "respected": false,
+    "broken": true
+  },
+  "TON": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
+  "SUI": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
+  "FIL": {
+    "near": false,
+    "respected": false,
+    "broken": false
+  },
+  "PARTI": {
+    "near": true,
     "respected": false,
     "broken": true
   }
