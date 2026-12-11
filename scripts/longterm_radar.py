@@ -104,7 +104,7 @@ def main():
           events.append((title,x,priority))
     for title,x,priority in events:
       price=format(x["price"],".8g")
-      notify("ARIZ Long-Term · "+title, f'{x["coin"]} · {title}\nHarga: {price}\nSignal: {x["signal"]}\nARIZ radar score: {x["score"]}/100\nSemak: https://kamaruzulfa.github.io/ARIZ-CRYPTO-SCANNER/')
+      notify("ARIZ Long-Term · "+title, f'{x["coin"]} · {title}\nHarga: {price}\nSignal: {x["signal"]}\nRadar score: {x["score"]}/100\nSemak: https://kamaruzulfa.github.io/ARIZ-CRYPTO-SCANNER/')
     state={x["coin"]:{"near":x.get("near",False),"respected":x.get("respected",False),"broken":x.get("broken",False)} for x in active}
     FEED.write_text(json.dumps({"updated":int(time.time()),"totalAssets":len(ASSETS),"activeCount":len(active),"failed":[{"coin":x["coin"],"reason":x["error"]} for x in rows if "error" in x],"top":active[:3],"coins":active},ensure_ascii=False,indent=2))
     STATE.write_text(json.dumps(state,indent=2))
