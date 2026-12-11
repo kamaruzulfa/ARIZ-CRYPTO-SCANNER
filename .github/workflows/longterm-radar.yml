@@ -1,5 +1,9 @@
 name: ARIZ Long-Term Radar Feed & Alerts
 on:
+  push:
+    paths:
+      - 'scripts/longterm_radar.py'
+      - '.github/workflows/longterm-radar.yml'
   schedule:
     - cron: "*/15 * * * *"
   workflow_dispatch:
