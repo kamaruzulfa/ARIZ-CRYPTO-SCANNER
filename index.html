@@ -58,7 +58,7 @@ async function getEarlySignals(){
 function emaSeries(values,period){const k=2/(period+1),out=[];let prev=values.slice(0,period).reduce((a,b)=>a+b,0)/period;out[period-1]=prev;for(let i=period;i<values.length;i++){prev=values[i]*k+prev*(1-k);out[i]=prev;}return out;}
 
 // 30-asset long-term support/resistance radar
-let longTermResults=[],tokenomicsById={};
+let longTermResults=[],longTermUnavailable=[],tokenomicsById={};
 const cgIds={
  BTC:'bitcoin',ETH:'ethereum',BNB:'binancecoin',SOL:'solana',XRP:'ripple',ADA:'cardano',LINK:'chainlink',TAO:'bittensor',SUI:'sui',FET:'artificial-superintelligence-alliance',TIA:'celestia',PARTI:'particle-network',RENDER:'render-token',DOT:'polkadot',HBAR:'hedera-hashgraph',ARB:'arbitrum',OP:'optimism',POL:'polygon-ecosystem-token',CGPT:'chaingpt',AVAX:'avalanche-2',NEAR:'near',AAVE:'aave',UNI:'uniswap',INJ:'injective-protocol',LTC:'litecoin',TRX:'tron',ATOM:'cosmos',SEI:'sei-network',JUP:'jupiter-exchange-solana',TON:'the-open-network',FIL:'filecoin',AR:'arweave',AKT:'akash-network',GRASS:'grass',HNT:'helium',AIOZ:'aioz-network',ATH:'atheios',KAS:'kaspa',DUSK:'dusk-network',ZETA:'zetachain',CELR:'celer-network',PHA:'pha',BIO:'bio-protocol',CPOOL:'clearpool',DIMO:'dimo',HONEY:'hivemapper'
 };
@@ -145,7 +145,8 @@ async function getLongTermAnalysis(){
   const scoreLabel=broken?'SUPPORT PECAH':availableWeight<100?'SKOR SEPARA DATA':arizScore>=75?'CALON KUAT':arizScore>=60?'WATCHLIST':arizScore>=45?'NEUTRAL':'RENDAH KEUTAMAAN';
   return {base,symbol,group,price,dailySupport,dailyResistance,weeklySupport,weeklyResistance,ma50,ma200,trendPeriod:slowPeriod, candleSource:day.source+'/'+week.source,volRatio,dailyVolRatio,change:market?.change||0,near,broken,respected,signal,distance,trend,mcap,fdv,circ,total,max,fdvRatio,circPct,riskScore,riskLabel,arizScore,scoreLabel,scoreComplete:availableWeight===100,unlock:tok?'Schedule khusus tidak dipaparkan':'Data tokenomics tiada'};
  }catch(e){return {base,symbol,group,error:e.message||'Load failed'};}}));
- longTermResults=out;
+ longTermUnavailable=out.filter(x=>x&&x.error).map(x=>({base:x.base,reason:x.error}));
+ longTermResults=out.filter(x=>x&&!x.error);
 }
 function ltFmt(z){return z?pf(z.low)+' – '+pf(z.high):'—';}
 function usdFmt(n){if(n===null||n===undefined||!Number.isFinite(+n))return '—';return '$'+nfmt(+n);}
@@ -153,14 +154,14 @@ function renderLongTerm(){
  const valid=longTermResults.filter(x=>x&&!x.error);
  const ranked=[...valid].sort((a,b)=>(Number(b.arizScore)||0)-(Number(a.arizScore)||0));
  const top=ranked.filter(x=>!x.broken).slice(0,3);
- $('ltTopPicks').innerHTML=top.length?'<b>Top 3 calon ikut ARIZ Score</b><br>'+top.map((x,i)=>'<span class="tag '+(Number(x.arizScore)>=75?'hot':Number(x.arizScore)>=60?'active':'')+'">'+(i+1)+'. '+String(x.base||'—')+' · '+(x.arizScore??'—')+'/100</span> <span class="pair">'+String(x.scoreLabel||'SKOR SEPARA DATA')+'</span>').join('<br>'):'Belum ada calon yang melepasi tapisan.';
- const ordered=[...longTermResults].sort((a,b)=>a.error?1:b.error?-1:(Number(b.arizScore)||0)-(Number(a.arizScore)||0));
+ $('ltTopPicks').innerHTML=(top.length?'<b>Top 3 calon ikut ARIZ Score</b><br>'+top.map((x,i)=>'<span class="tag '+(Number(x.arizScore)>=75?'hot':Number(x.arizScore)>=60?'active':'')+'">'+(i+1)+'. '+String(x.base||'—')+' · '+(x.arizScore??'—')+'/100</span> <span class="pair">'+String(x.scoreLabel||'SKOR SEPARA DATA')+'</span>').join('<br>'):'Belum ada calon yang melepasi tapisan.')+'<br><span class="pair">'+ordered.length+' coin aktif dipaparkan'+(longTermUnavailable.length?' · '+longTermUnavailable.length+' coin dikecualikan kerana tiada candle pada sumber exchange':'')+'</span>'+(longTermUnavailable.length?'<details style="margin-top:6px"><summary>Coin dikecualikan ('+longTermUnavailable.length+')</summary><span class="pair">'+longTermUnavailable.map(x=>x.base).join(', ')+'</span></details>':'');
+ const ordered=[...longTermResults].sort((a,b)=>(Number(b.arizScore)||0)-(Number(a.arizScore)||0));
  const n=(v,d=2)=>v===null||v===undefined||!Number.isFinite(Number(v))?'—':Number(v).toLocaleString('en-US',{maximumFractionDigits:d});
  const money=v=>{if(v===null||v===undefined||!Number.isFinite(Number(v)))return '—';const z=Number(v);return '$'+(z>=1e9?(z/1e9).toFixed(2)+'B':z>=1e6?(z/1e6).toFixed(2)+'M':z>=1e3?(z/1e3).toFixed(1)+'K':z.toFixed(2));};
  const zone=z=>z&&Number.isFinite(Number(z.low))&&Number.isFinite(Number(z.high))?n(z.low,8)+' – '+n(z.high,8):'—';
  try{
   const rowsHtml=ordered.map((x,i)=>{
-   if(!x||x.error)return '<tr><td><b>'+(i+1)+'. '+String(x?.base||'Coin')+'</b></td><td colspan="16" class="muted">'+String(x?.error||'Data tidak tersedia')+'</td></tr>';
+   if(!x)return '';
    const score=Number.isFinite(Number(x.arizScore))?n(x.arizScore,0)+'/100':'—';
    return '<tr><td><b>'+(i+1)+'. '+String(x.base||'—')+'</b><br><span class="pair">'+String(x.group||'')+'</span></td>'+
     '<td>'+n(x.price,8)+'</td><td>'+zone(x.dailySupport)+'</td><td>'+zone(x.dailyResistance)+'</td>'+
@@ -173,7 +174,7 @@ function renderLongTerm(){
     '<td><span class="tag '+(x.riskScore===null?'':x.riskScore>65?'watch':x.riskScore>45?'active':'hot')+'">'+(x.riskScore===null?'—':n(x.riskScore,0)+'/100')+'</span><br><span class="pair">'+String(x.riskLabel||'DATA TAK CUKUP')+'</span></td>'+
     '<td><span class="tag '+(x.broken?'watch':x.respected?'hot':x.near?'active':'')+'">'+String(x.signal||'HOLD / MONITOR')+'</span><br><span class="pair">'+String(x.trend||'—')+' · Daily vol '+n(x.dailyVolRatio,2)+'x</span></td></tr>';
   }).join('');
-  $('longTermRows').innerHTML=rowsHtml||'<tr><td colspan="17" class="empty">Tiada data long-term.</td></tr>';
+  $('longTermRows').innerHTML=rowsHtml||'<tr><td colspan="17" class="empty">Tiada coin dengan data candle aktif. Cuba scan semula kemudian.</td></tr>';
  }catch(err){
   $('longTermRows').innerHTML='<tr><td colspan="17" class="muted">Ralat paparan jadual: '+String(err?.message||err)+'</td></tr>';
  }
