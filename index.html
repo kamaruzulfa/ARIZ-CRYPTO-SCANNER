@@ -90,7 +90,8 @@ const longAssets=[
 function ltPivots(c,span,field){let a=[];for(let i=span;i<c.length-span;i++){let p=+c[i][field],ok=true;for(let j=i-span;j<=i+span;j++){if(j===i)continue;if(field===3&&+c[j][3]<p){ok=false;break;}if(field===2&&+c[j][2]>p){ok=false;break;}}if(ok)a.push(p);}return a;}
 function ltZone(a,p,below){let v=a.filter(x=>below?x<p:x>p).sort((x,y)=>below?y-x:x-y);if(!v.length)return null;let seed=v[0],g=v.filter(x=>Math.abs(x-seed)/seed<.012);return {low:Math.min(...g),high:Math.max(...g),touches:g.length};}
 async function getLongTermAnalysis(){
- const tokenomicsOK=await getTokenomics();\n const out=await Promise.all(longAssets.map(async ([base,symbol,group])=>{try{
+ const tokenomicsOK=await getTokenomics();
+ const out=await Promise.all(longAssets.map(async ([base,symbol,group])=>{try{
   const u='https://data-api.binance.vision/api/v3/klines?symbol='+symbol;
   const [rd,rw]=await Promise.all([fetchTimed(u+'&interval=1d&limit=220'),fetchTimed(u+'&interval=1w&limit=160')]);
   if(!rd.ok||!rw.ok)throw Error('Pair tidak tersedia / API gagal');
