@@ -50,6 +50,20 @@ def ema(vals, period):
     k=2/(period+1); out=vals[0]
     for x in vals[1:]: out=x*k+out*(1-k)
     return out
+COINGECKO_IDS = {
+"BTC":"bitcoin","ETH":"ethereum","BNB":"binancecoin","SOL":"solana","XRP":"ripple","ADA":"cardano","LINK":"chainlink","TAO":"bittensor","SUI":"sui","FET":"artificial-superintelligence-alliance","TIA":"celestia","PARTI":"particle-network","RENDER":"render-token","DOT":"polkadot","HBAR":"hedera-hashgraph","ARB":"arbitrum","OP":"optimism","POL":"polygon-ecosystem-token","CGPT":"chaingpt","AVAX":"avalanche-2","NEAR":"near","AAVE":"aave","UNI":"uniswap","INJ":"injective-protocol","LTC":"litecoin","TRX":"tron","ATOM":"cosmos","SEI":"sei-network","JUP":"jupiter-exchange-solana","TON":"the-open-network","FIL":"filecoin","AR":"arweave","AKT":"akash-network","GRASS":"grass","HNT":"helium","AIOZ":"aioz-network","ATH":"aethir","KAS":"kaspa","DUSK":"dusk-network","ZETA":"zetachain","CELR":"celer-network","PHA":"pha","BIO":"bio-protocol","CPOOL":"clearpool","DIMO":"dimo","HONEY":"hivemapper"
+}
+TOKENOMICS = {}
+def load_tokenomics():
+    global TOKENOMICS
+    ids=",".join(COINGECKO_IDS.values())
+    try:
+      rows=get_json("https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids="+ids+"&per_page=250&page=1&sparkline=false",timeout=20)
+      TOKENOMICS={str(x.get("symbol","")).upper():x for x in rows if isinstance(x,dict)}
+    except Exception as e:
+      print("CoinGecko tokenomics unavailable:",e)
+      TOKENOMICS={}
+
 def analyse(asset):
     base,symbol,group=asset
     try:
@@ -77,8 +91,22 @@ def analyse(asset):
       trend_score=25 if trend=="UPTREND" else 13 if trend=="MIXED" else 0
       support_score=0 if broken else 25 if respected else 20 if near else 12 if price>m50 else 5
       volume_score=20 if vr>=2 else 16 if vr>=1.5 else 12 if vr>=1.15 else 6 if vr>=.8 else 0
-      score=round((trend_score+support_score+volume_score)/70*100)
-      return {"coin":base,"group":group,"price":price,"dailySupport":ds,"dailyResistance":dr,"weeklySupport":ws,"weeklyResistance":wr,"distancePct":dist,"dailyVolumeRatio":vr,"trend":trend,"signal":signal,"broken":broken,"near":near,"respected":respected,"score":score,"updated":int(time.time()),"source":"Binance/MEXC fallback"}
+      tok=TOKENOMICS.get(base,{})
+      mcap=tok.get("market_cap"); fdv=tok.get("fully_diluted_valuation")
+      circ=tok.get("circulating_supply"); total=tok.get("total_supply"); maximum=tok.get("max_supply")
+      fdv_ratio=(fdv/mcap) if fdv and mcap else None
+      circ_pct=(circ/(maximum or total)*100) if circ and (maximum or total) else None
+      risk_score=0; risk_parts=0
+      if fdv_ratio is not None:
+        risk_score+=(0 if fdv_ratio<=1.2 else 15 if fdv_ratio<=2 else 30 if fdv_ratio<=3 else 40 if fdv_ratio<=5 else 50); risk_parts+=1
+      if circ_pct is not None:
+        risk_score+=(0 if circ_pct>=80 else 10 if circ_pct>=60 else 20 if circ_pct>=40 else 30 if circ_pct>=20 else 40); risk_parts+=1
+      if not risk_parts: risk_score=None
+      token_score=(30-risk_score*.3) if risk_score is not None else None
+      available_weight=(30 if token_score is not None else 0)+70
+      raw_score=(token_score or 0)+trend_score+support_score+volume_score
+      score=round(raw_score/available_weight*100)
+      return {"coin":base,"group":group,"price":price,"dailySupport":ds,"dailyResistance":dr,"weeklySupport":ws,"weeklyResistance":wr,"distancePct":dist,"dailyVolumeRatio":vr,"trend":trend,"signal":signal,"broken":broken,"near":near,"respected":respected,"score":score,"scoreComplete":available_weight==100,"marketCap":mcap,"fdv":fdv,"fdvMcapRatio":fdv_ratio,"circulatingSupply":circ,"circulatingPct":circ_pct,"tokenomicsRisk":risk_score,"updated":int(time.time()),"source":"Binance/MEXC + CoinGecko"}
     except Exception as e: return {"coin":base,"group":group,"error":str(e)}
 def notify(title, message, priority="default"):
     if not TOPIC:return
@@ -87,6 +115,7 @@ def notify(title, message, priority="default"):
       urllib.request.urlopen(req,timeout=12).read()
     except Exception as e: print("ntfy error:",e)
 def main():
+    load_tokenomics()
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex: rows=list(ex.map(analyse,ASSETS))
     active=[x for x in rows if "error" not in x]
     active.sort(key=lambda x:x["score"],reverse=True)
