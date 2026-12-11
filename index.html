@@ -134,11 +134,27 @@ function ltFmt(z){return z?pf(z.low)+' – '+pf(z.high):'—';}
 function usdFmt(n){if(n===null||n===undefined||!Number.isFinite(+n))return '—';return '$'+nfmt(+n);}
 function renderLongTerm(){
  const valid=longTermResults.filter(x=>!x.error);
- const ranked=[...valid].sort((a,b)=>(b.arizScore??-1)-(a.arizScore??-1));
+ const ranked=[...valid].sort((a,b)=>(Number(b.arizScore)||0)-(Number(a.arizScore)||0));
  const top=ranked.filter(x=>!x.broken).slice(0,3);
- $('ltTopPicks').innerHTML=top.length?'<b>Top 3 calon ikut ARIZ Score</b><br>'+top.map((x,i)=>'<span class="tag '+(x.arizScore>=75?'hot':x.arizScore>=60?'active':'')+'">'+(i+1)+'. '+x.base+' · '+x.arizScore+'/100</span> <span class="pair">'+x.scoreLabel+'</span>').join('<br>'):'Belum ada calon yang melepasi tapisan.';
- const ordered=[...longTermResults].sort((a,b)=>a.error?1:b.error?-1:(b.arizScore??-1)-(a.arizScore??-1));
- $('longTermRows').innerHTML=ordered.map((x,i)=>x.error?'<tr><td><b>'+(i+1)+'. '+x.base+'</b><br><span class="pair">'+x.group+'</span></td><td colspan="16" class="muted">'+x.error+'</td></tr>':`<tr><td><b>${i+1}. ${x.base}</b><br><span class="pair">${x.group}</span></td><td>${pf(x.price)}</td><td>${ltFmt(x.dailySupport)}</td><td>${ltFmt(x.dailyResistance)}</td><td>${ltFmt(x.weeklySupport)}</td><td>${ltFmt(x.weeklyResistance)}</td><td>${x.distance===null?'—':x.distance.toFixed(2)+'%'}</td><td>${x.volRatio.toFixed(2)}x</td><td>${usdFmt(x.mcap)}</td><td>${usdFmt(x.fdv)}</td><td>${x.fdvRatio===null?'—':x.fdvRatio.toFixed(2)+'x'}</td><td>${supFmt(x.circ)}</td><td>${x.circPct===null?'—':x.circPct.toFixed(1)+'%'}</td><td><span class="tag ${x.arizScore>=75?'hot':x.arizScore>=60?'active':''}">${x.arizScore}/100</span><br><span class="pair">${x.scoreLabel}</span></td><td><a style="color:var(--blue)" target="_blank" rel="noopener" href="https://defillama.com/unlocks">Semak manual ↗</a></td><td><span class="tag ${x.riskScore===null?'':x.riskScore>65?'watch':x.riskScore>45?'active':'hot'}">${x.riskScore===null?'—':x.riskScore+'/100'}</span><br><span class="pair">${x.riskLabel}</span></td><td><span class="tag ${x.broken?'watch':x.respected?'hot':x.near?'active':''}">${x.signal}</span><br><span class="pair">${x.trend} · Daily vol ${x.dailyVolRatio.toFixed(2)}x</span></td></tr>`).join('')||'<tr><td colspan="17" class="empty">Tiada data long-term.</td></tr>';
+ $('ltTopPicks').innerHTML=top.length?'<b>Top 3 calon ikut ARIZ Score</b><br>'+top.map((x,i)=>'<span class="tag '+(x.arizScore>=75?'hot':x.arizScore>=60?'active':'')+'">'+(i+1)+'. '+x.base+' · '+(x.arizScore??'—')+'/100</span> <span class="pair">'+(x.scoreLabel||'SKOR SEPARA DATA')+'</span>').join('<br>'):'Belum ada calon yang melepasi tapisan.';
+ const ordered=[...longTermResults].sort((a,b)=>a.error?1:b.error?-1:(Number(b.arizScore)||0)-(Number(a.arizScore)||0));
+ const rowsHtml=ordered.map((x,i)=>{
+  if(x.error)return '<tr><td><b>'+(i+1)+'. '+x.base+'</b><br><span class="pair">'+x.group+'</span></td><td colspan="16" class="muted">'+x.error+'</td></tr>';
+  const cell=v=>v===null||v===undefined?'—':v;
+  const score=Number.isFinite(Number(x.arizScore))?Number(x.arizScore)+'/100':'—';
+  const vol=Number(x.volRatio)||0,dvol=Number(x.dailyVolRatio)||0;
+  return '<tr><td><b>'+(i+1)+'. '+x.base+'</b><br><span class="pair">'+x.group+'</span></td>'+
+   '<td>'+pf(x.price)+'</td><td>'+ltFmt(x.dailySupport)+'</td><td>'+ltFmt(x.dailyResistance)+'</td>'+
+   '<td>'+ltFmt(x.weeklySupport)+'</td><td>'+ltFmt(x.weeklyResistance)+'</td>'+
+   '<td>'+(x.distance===null?'—':Number(x.distance).toFixed(2)+'%')+'</td><td>'+vol.toFixed(2)+'x</td>'+
+   '<td>'+usdFmt(x.mcap)+'</td><td>'+usdFmt(x.fdv)+'</td><td>'+(x.fdvRatio===null?'—':Number(x.fdvRatio).toFixed(2)+'x')+'</td>'+
+   '<td>'+supFmt(x.circ)+'</td><td>'+(x.circPct===null?'—':Number(x.circPct).toFixed(1)+'%')+'</td>'+
+   '<td><span class="tag '+(x.arizScore>=75?'hot':x.arizScore>=60?'active':'')+'">'+score+'</span><br><span class="pair">'+(x.scoreLabel||'SKOR SEPARA DATA')+'</span></td>'+
+   '<td><a style="color:var(--blue)" target="_blank" rel="noopener" href="https://defillama.com/unlocks">Semak manual ↗</a></td>'+
+   '<td><span class="tag '+(x.riskScore===null?'':x.riskScore>65?'watch':x.riskScore>45?'active':'hot')+'">'+(x.riskScore===null?'—':x.riskScore+'/100')+'</span><br><span class="pair">'+(x.riskLabel||'DATA TAK CUKUP')+'</span></td>'+
+   '<td><span class="tag '+(x.broken?'watch':x.respected?'hot':x.near?'active':'')+'">'+(x.signal||'HOLD / MONITOR')+'</span><br><span class="pair">'+(x.trend||'—')+' · Daily vol '+dvol.toFixed(2)+'x</span></td></tr>';
+ }).join('');
+ $('longTermRows').innerHTML=rowsHtml||'<tr><td colspan="17" class="empty">Tiada data long-term.</td></tr>';
 }
 function checkLongTermAlerts(){
  if(!('Notification'in window)||Notification.permission!=='granted')return;
