@@ -143,8 +143,8 @@ async function getLongTermAnalysis(){
   const distance=nearest?(price-nearest.high)/price*100:null;
   const near=distance!==null&&distance>=0&&distance<=+$('nearPct').value;
   const candleLow=+last[3],candleClose=+last[4],candleOpen=+last[1],candleVol=+last[7],dailyVolRatio=median?candleVol/median:0;
-  const touched=dailySupport&&candleLow<=dailySupport.high*1.005&&candleLow>=dailySupport.low*.985;
-  const respected=!!(touched&&candleClose>dailySupport.high&&candleClose>candleOpen&&dailyVolRatio>=1.15);
+  const supportZones=[dailySupport,weeklySupport].filter(Boolean),touchedZone=supportZones.find(z=>candleLow<=z.high*1.005&&candleLow>=z.low*.985);
+  const respected=!!(touchedZone&&candleClose>touchedZone.high&&candleClose>candleOpen&&dailyVolRatio>=1.15);
   const broken=!!((weeklySupport&&price<weeklySupport.low*.995)||(dailySupport&&candleClose<dailySupport.low*.995));
   const trend=price>ma50&&ma50>ma200?'UPTREND':price<ma50&&ma50<ma200?'DOWNTREND':'MIXED';
   let signal=broken?'NO BUY · SUPPORT BROKEN':respected?'SUPPORT RESPECTED · BUY SETUP':near?'NEAR SUPPORT · WAIT CONFIRMATION':'HOLD / MONITOR';
