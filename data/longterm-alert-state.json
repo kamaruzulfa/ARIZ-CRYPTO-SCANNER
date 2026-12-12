@@ -41,12 +41,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "LINK": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "BTC": {
     "near": false,
     "respected": false,
@@ -155,6 +149,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "LINK": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "ARB": {
     "near": false,
     "respected": false,
@@ -203,16 +203,16 @@
     "broken": false,
     "scoreEligible": false
   },
-  "PARTI": {
+  "JUP": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "JUP": {
-    "near": true,
+  "PARTI": {
+    "near": false,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   },
   "FET": {
