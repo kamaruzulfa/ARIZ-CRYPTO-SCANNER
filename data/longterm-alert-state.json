@@ -5,19 +5,13 @@
     "broken": false,
     "scoreEligible": true
   },
-  "NEAR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "TIA": {
-    "near": true,
+  "LTC": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "LTC": {
+  "NEAR": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -54,6 +48,12 @@
     "scoreEligible": false
   },
   "SOL": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TIA": {
     "near": false,
     "respected": false,
     "broken": false,
