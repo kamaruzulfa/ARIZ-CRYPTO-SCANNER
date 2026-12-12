@@ -1,10 +1,4 @@
 {
-  "LTC": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "TRX": {
     "near": true,
     "respected": false,
@@ -12,6 +6,12 @@
     "scoreEligible": true
   },
   "NEAR": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
+  "LTC": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -25,6 +25,12 @@
   },
   "BIO": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -132,12 +138,6 @@
     "scoreEligible": false
   },
   "BNB": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
