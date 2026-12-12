@@ -192,7 +192,7 @@ function renderLongTerm(){
 }
 function checkLongTermAlerts(){
  if(!('Notification'in window)||Notification.permission!=='granted')return;
- longTermResults.forEach(x=>{if(x.error)return;const checks=[['NEAR',x.near,'NEAR SUPPORT · WAIT CONFIRMATION. Harga menghampiri zon support Daily/Weekly.'],['SETUP',x.respected&&!x.buyTriggered,'SUPPORT CONFIRMED · BUY SETUP. Tunggu trigger entry; bukan arahan beli.'],['TRIGGER',x.buyTriggered,'BUY TRIGGERED. Semua syarat teknikal entry dipenuhi; semak risiko sebelum tindakan.'],['BREAK',x.broken,'SUPPORT BROKEN · INVALIDATED. Batalkan setup dan tunggu struktur pulih.'],['VOLUME',x.near&&x.volRatio>=+$('volAlert').value,'Harga dekat support dan volume 24H tinggi berbanding median 30 hari.'];
+ longTermResults.forEach(x=>{if(x.error)return;const checks=[['NEAR',x.near,'NEAR SUPPORT · WAIT CONFIRMATION. Harga menghampiri zon support Daily/Weekly.'],['SETUP',x.respected&&!x.buyTriggered,'SUPPORT CONFIRMED · BUY SETUP. Tunggu trigger entry; bukan arahan beli.'],['TRIGGER',x.buyTriggered,'BUY TRIGGERED. Semua syarat teknikal entry dipenuhi; semak risiko sebelum tindakan.'],['BREAK',x.broken,'SUPPORT BROKEN · INVALIDATED. Batalkan setup dan tunggu struktur pulih.'],['VOLUME',x.near&&x.volRatio>=+$('volAlert').value,'Harga dekat support dan volume 24H tinggi berbanding median 30 hari.']];
  checks.forEach(([kind,ok,msg])=>{const id=x.symbol+'-'+kind,stamp=Math.floor(Date.now()/3600000);if(ok&&lastAlert[id]!==stamp){new Notification('ARIZ Long-term · '+x.base,{body:msg+' Harga '+pf(x.price)+' · Vol 24H '+x.volRatio.toFixed(2)+'x median.'});lastAlert[id]=stamp;}});
  });
 }
