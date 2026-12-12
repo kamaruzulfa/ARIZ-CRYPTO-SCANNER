@@ -11,14 +11,14 @@
     "broken": false,
     "scoreEligible": true
   },
-  "NEAR": {
+  "AAVE": {
     "near": true,
     "respected": false,
     "broken": false,
-    "scoreEligible": true
+    "scoreEligible": false
   },
-  "AAVE": {
-    "near": true,
+  "NEAR": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -210,7 +210,7 @@
     "scoreEligible": false
   },
   "JUP": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
