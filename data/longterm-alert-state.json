@@ -5,6 +5,12 @@
     "broken": false,
     "scoreEligible": true
   },
+  "LTC": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "AAVE": {
     "near": true,
     "respected": false,
@@ -18,12 +24,6 @@
     "scoreEligible": false
   },
   "BIO": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LTC": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -210,7 +210,7 @@
     "scoreEligible": false
   },
   "PARTI": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
