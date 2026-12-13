@@ -41,6 +41,12 @@
     "broken": true,
     "scoreEligible": false
   },
+  "LINK": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TRX": {
     "near": false,
     "respected": false,
@@ -155,12 +161,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "LINK": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "UNI": {
     "near": false,
     "respected": false,
@@ -191,25 +191,25 @@
     "broken": false,
     "scoreEligible": false
   },
+  "SUI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "FIL": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "SUI": {
-    "near": true,
+  "JUP": {
+    "near": false,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   },
   "PARTI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "JUP": {
     "near": true,
     "respected": false,
     "broken": true,
