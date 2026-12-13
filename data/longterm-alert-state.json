@@ -5,6 +5,12 @@
     "broken": false,
     "scoreEligible": true
   },
+  "AVAX": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AAVE": {
     "near": true,
     "respected": false,
@@ -36,7 +42,7 @@
     "scoreEligible": false
   },
   "DUSK": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -48,12 +54,6 @@
     "scoreEligible": false
   },
   "TRX": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -149,12 +149,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "JUP": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "TAO": {
     "near": false,
     "respected": false,
@@ -209,6 +203,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "JUP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "PARTI": {
     "near": true,
     "respected": false,
@@ -216,9 +216,9 @@
     "scoreEligible": false
   },
   "FET": {
-    "near": true,
+    "near": false,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   }
 }
