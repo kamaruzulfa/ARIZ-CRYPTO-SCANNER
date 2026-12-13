@@ -42,7 +42,7 @@
     "scoreEligible": false
   },
   "DUSK": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -149,6 +149,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "JUP": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TAO": {
     "near": false,
     "respected": false,
@@ -198,12 +204,6 @@
     "scoreEligible": false
   },
   "FIL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "JUP": {
     "near": false,
     "respected": false,
     "broken": false,
