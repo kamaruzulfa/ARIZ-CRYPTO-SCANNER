@@ -1,4 +1,10 @@
 {
+  "LTC": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AAVE": {
     "near": true,
     "respected": false,
@@ -31,12 +37,6 @@
   },
   "LINK": {
     "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LTC": {
-    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -216,9 +216,9 @@
     "scoreEligible": false
   },
   "FET": {
-    "near": false,
+    "near": true,
     "respected": false,
-    "broken": false,
+    "broken": true,
     "scoreEligible": false
   }
 }
