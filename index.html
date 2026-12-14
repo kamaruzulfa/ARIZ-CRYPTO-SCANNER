@@ -162,8 +162,8 @@ async function getLongTermAnalysis(){
   const vv=dc.slice(-30).map(x=>+x[7]).sort((a,b)=>a-b),median=vv[Math.floor(vv.length/2)]||0;
   const market=rows.find(x=>x.symbol===symbol),volRatio=market&&median?market.quote/median:0;
   const nearest=[dailySupport,weeklySupport].filter(Boolean).sort((a,b)=>Math.abs(price-a.high)-Math.abs(price-b.high))[0]||null;
-  const distance=nearest?(price-nearest.high)/price*100:null;
-  const near=distance!==null&&distance>=0&&distance<=+$('nearPct').value;
+  let distance=nearest?(price-nearest.high)/price*100:null;
+  let near=distance!==null&&distance>=0&&distance<=+$('nearPct').value;
   const candleLow=+last[3],candleClose=+last[4],candleOpen=+last[1],candleVol=+last[7],dailyVolRatio=median?candleVol/median:0;
   const supportZones=[dailySupport,weeklySupport].filter(Boolean),touchedZone=supportZones.find(z=>candleLow<=z.high*1.005&&candleLow>=z.low*.985);
   const respected=!!(touchedZone&&candleClose>touchedZone.high&&candleClose>candleOpen&&dailyVolRatio>=1.15);
@@ -173,6 +173,12 @@ async function getLongTermAnalysis(){
   const dailyBroken=!!(dailySupport&&candleClose<dailySupport.low*.995);
   const weeklyBroken=!!(weeklySupport&&weeklyClose<weeklySupport.low*.995);
   const broken=dailyBroken||weeklyBroken;
+  if(broken){
+   const nextZones=[nextDailySupport,nextWeeklySupport].filter(Boolean).sort((a,b)=>Math.abs(price-a.high)-Math.abs(price-b.high));
+   const nextZone=nextZones[0]||null;
+   distance=nextZone?(price-nextZone.high)/price*100:null;
+   near=distance!==null&&distance>=0&&distance<=+$('nearPct').value;
+  }
   const dailyRecovered=!!(dailySupport&&dailyPrevClose!==null&&dailyPrevClose<dailySupport.low*.995&&candleClose>dailySupport.high);
   const weeklyRecovered=!!(weeklySupport&&weeklyPrevClose!==null&&weeklyPrevClose<weeklySupport.low*.995&&weeklyClose>weeklySupport.high);
   const supportRecovered=!broken&&(dailyRecovered||weeklyRecovered);
@@ -206,10 +212,10 @@ async function getLongTermAnalysis(){
   const earlyGain=momentumBuilding&&price>ma50&&rsi14>=50;
   const longTermBuySetup=!broken&&trend==='UPTREND'&&momentumBuilding&&volumeRatio20>=1.3&&rsi14>=50&&riskReward>=1.5;
   const longTermBuyConfirmed=longTermBuySetup&&breakout20;
-  let longTermSignal=broken?'AVOID · SUPPORT BROKEN':longTermBuyConfirmed?'BUY CONFIRMED · DAILY BREAKOUT':longTermBuySetup?'BUY SETUP · WAIT TRIGGER':earlyGain?'EARLY GAIN · MOMENTUM POSITIVE':momentumBuilding?'MOMENTUM BUILDING':supportRecovered?'SUPPORT RECOVERED · WAIT MOMENTUM':supportTesting?'SUPPORT TESTING · WAIT CONFIRMATION':'HOLD / MONITOR';
-  let longTermRemark=broken?'Daily/Weekly support pecah; tunggu struktur pulih.':longTermBuyConfirmed?'Breakout 20 hari dengan trend dan volume menyokong. Semak risiko sebelum entry.':longTermBuySetup?'Trend, momentum dan volume menyokong; tunggu trigger breakout.':earlyGain?'Harga di atas EMA50 dengan momentum 7 hari positif.':momentumBuilding?'Momentum harian dan volume mula meningkat.':supportRecovered?'Harga pulih atas support; belum cukup syarat momentum untuk setup.':supportTesting?'Harga sedang menguji support; tunggu candle tutup.':'Belum ada pengesahan momentum long-term.';
+  let longTermSignal=broken?(near?'APPROACHING NEXT SUPPORT':'SUPPORT BROKEN · WAITING NEXT SUPPORT'):longTermBuyConfirmed?'BUY CONFIRMED · DAILY BREAKOUT':longTermBuySetup?'BUY SETUP · WAIT TRIGGER':earlyGain?'EARLY GAIN · MOMENTUM POSITIVE':momentumBuilding?'MOMENTUM BUILDING':supportRecovered?'SUPPORT RECOVERED · WAIT MOMENTUM':supportTesting?'SUPPORT TESTING · WAIT CONFIRMATION':'HOLD / MONITOR';
+  let longTermRemark=broken?(nextDailySupport||nextWeeklySupport?(near?'Support lama telah pecah. Harga menghampiri zon next support '+pf(Math.min(...[nextDailySupport?.high,nextWeeklySupport?.high].filter(Number.isFinite)))+'. Tunggu reaksi candle; jangan anggap automatik sebagai buy.':'Support lama telah pecah. Menunggu harga ke zon next support '+pf(Math.min(...[nextDailySupport?.high,nextWeeklySupport?.high].filter(Number.isFinite)))+'.'):'Support lama pecah dan tiada pivot support lebih rendah dikenal pasti dalam data semasa.':longTermBuyConfirmed?'Breakout 20 hari dengan trend dan volume menyokong. Semak risiko sebelum entry.':longTermBuySetup?'Trend, momentum dan volume menyokong; tunggu trigger breakout.':earlyGain?'Harga di atas EMA50 dengan momentum 7 hari positif.':momentumBuilding?'Momentum harian dan volume mula meningkat.':supportRecovered?'Harga pulih atas support; belum cukup syarat momentum untuk setup.':supportTesting?'Harga sedang menguji support; tunggu candle tutup.':'Belum ada pengesahan momentum long-term.';
   const buyTriggered=!!(respected&&price>+last[2]&&arizScore>=60&&riskReward>=1.5&&!broken);
-  if(broken)signal='SUPPORT BROKEN · INVALIDATED';
+  if(broken)signal=near?'APPROACHING NEXT SUPPORT':'SUPPORT BROKEN · WAITING NEXT SUPPORT';
   else if(supportRecovered)signal='SUPPORT RECOVERED';
   else if(supportTesting)signal='SUPPORT TESTING · WAIT CONFIRMATION';
   else if(buyTriggered)signal='BUY TRIGGERED';
@@ -260,7 +266,7 @@ function renderLongTerm(){
 const longTermPortfolio=['ADA','ETH','FET','SOL','SUI','TAO','BTC','XRP'];
 function longTermHoldingStatus(x){
  if(!x)return {name:'DATA BELUM ADA',cls:'',why:'Menunggu data Daily/Weekly.'};
- if(x.broken)return {name:'SUPPORT BROKEN',cls:'watch',why:(x.dailyBroken?'Daily candle close di bawah zon support. ':'')+(x.weeklyBroken?'Weekly candle close di bawah zon support.':'')};
+ if(x.broken)return {name:x.near?'APPROACHING NEXT SUPPORT':'SUPPORT BROKEN · WAITING NEXT SUPPORT',cls:'watch',why:(x.dailyBroken?'Daily candle close di bawah zon support lama. ':'')+(x.weeklyBroken?'Weekly candle close di bawah zon support lama. ':'')+(x.nextDailySupport?'Next Daily: '+pf(x.nextDailySupport.low)+' – '+pf(x.nextDailySupport.high)+'. ':'')+(x.nextWeeklySupport?'Next Weekly: '+pf(x.nextWeeklySupport.low)+' – '+pf(x.nextWeeklySupport.high)+'. ':'')+(x.near?'Harga sudah hampir zon next support; tunggu reaksi candle.':'Menunggu harga menghampiri zon support seterusnya.')};
  if(x.supportRecovered)return {name:'SUPPORT RECOVERED',cls:'hot',why:'Candle Daily atau Weekly kembali tutup di atas zon support selepas penembusan sebelumnya.'};
  if(x.supportTesting)return {name:'SUPPORT TESTING',cls:'active',why:'Harga sedang menghampiri atau menguji zon support. Tunggu candle timeframe berkenaan tutup.'};
  if(x.near&&x.respected)return {name:'SUPPORT REACTION',cls:'hot',why:'Harga menguji support dan candle Daily menunjukkan reaksi positif.'};
