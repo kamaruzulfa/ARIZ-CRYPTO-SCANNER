@@ -30,12 +30,8 @@
 <section class="panel" id="longTermHoldingsPanel">
 <div class="head"><h3>🏦 ARIZ Long-Term Holdings Monitor</h3><span class="sub">Portfolio long-term · Daily / Weekly</span></div>
 <p class="note">Senarai coin pegangan berdasarkan screenshot portfolio: ADA, ETH, FET, SOL, SUI, TAO, BTC dan XRP. Monitor ini guna struktur Daily/Weekly, zon support, trend dan ARIZ Score — bukan signal 5m/15m. Ia tidak perlukan entry price dan tidak mengubah pegangan atau membuat transaksi.</p>
-<div class="tablewrap"><table style="min-width:760px;table-layout:fixed"><thead><tr><th style="width:72px">COIN</th><th style="width:88px">HARGA</th><th style="width:150px">SUPPORT AKTIF (D / W)</th><th style="width:112px">TREND</th><th style="width:100px">VOLUME / 20D</th><th style="width:82px">ARIZ SCORE</th><th style="width:230px">ARIZ ACTION / REMARK</th></tr></thead><tbody id="longTermHoldingRows"><tr><td colspan="13" class="empty">Menunggu analisis Daily/Weekly…</td></tr></tbody></table></div>
+<div class="tablewrap"><table style="min-width:760px;table-layout:fixed"><thead><tr><th style="width:72px">COIN</th><th style="width:88px">HARGA</th><th style="width:150px">SUPPORT AKTIF (D / W)</th><th style="width:112px">TREND</th><th style="width:100px">VOLUME / 20D</th><th style="width:82px">ARIZ SCORE</th><th style="width:230px">ARIZ ACTION / REMARK</th></tr></thead><tbody id="longTermHoldingRows"><tr><td colspan="7" class="empty">Menunggu analisis Daily/Weekly…</td></tr></tbody></table></div>
 <div class="note" id="longTermHoldingSummary" style="margin-top:10px">Status akan dikira selepas Long-Term Support Radar selesai scan.</div>
-<div class="head" style="margin-top:18px"><h3>🕘 Long-Term Status History</h3><button class="btn" id="clearLongTermHistory" type="button">Padam history</button></div>
-<p class="note">Rekod disimpan dalam browser ini apabila status coin berubah selepas scan. History bermula dari saat fungsi ini dipasang; ia tidak mengisi data sejarah sebelum ini.</p>
-<div class="tablewrap"><table style="min-width:620px"><thead><tr><th>MASA</th><th>COIN</th><th>STATUS SEBELUM</th><th>STATUS TERKINI</th><th>HARGA</th></tr></thead><tbody id="longTermHistoryRows"><tr><td colspan="5" class="empty">Belum ada perubahan status direkodkan.</td></tr></tbody></table></div>
-<div class="note" id="longTermHistorySummary" style="margin-top:8px">History disimpan secara local pada peranti ini.</div>
 </section>
 <section class="panel" id="positionPanel">
 <div class="head"><h3>📊 ARIZ Position Monitor</h3><span class="sub">Pantau pegangan · simpan dalam browser ini</span></div>
@@ -66,6 +62,11 @@
  document.addEventListener('DOMContentLoaded',function(){const s=document.getElementById('status');if(s&&s.textContent==='Menunggu scan…')s.textContent='JavaScript dimuat · memulakan scanner…';});
 })();
 </script>
+<section class="panel" id="longTermHistoryPanel" style="margin-top:18px"><div class="head" style="margin-top:18px"><h3>🕘 Long-Term Status History</h3><button class="btn" id="clearLongTermHistory" type="button">Padam history</button></div>
+<p class="note">Rekod disimpan dalam browser ini apabila status coin berubah selepas scan. History bermula dari saat fungsi ini dipasang; ia tidak mengisi data sejarah sebelum ini.</p>
+<div class="tablewrap"><table style="min-width:620px"><thead><tr><th>MASA</th><th>COIN</th><th>STATUS SEBELUM</th><th>STATUS TERKINI</th><th>HARGA</th></tr></thead><tbody id="longTermHistoryRows"><tr><td colspan="5" class="empty">Belum ada perubahan status direkodkan.</td></tr></tbody></table></div>
+<div class="note" id="longTermHistorySummary" style="margin-top:8px">History disimpan secara local pada peranti ini.</div>
+</section>
 <script>
 const $=id=>document.getElementById(id);let rows=[],watch=new Set((()=>{try{return JSON.parse(localStorage.getItem('cr2-watch')||'[]')}catch(e){return []}})()),lastAlert={},earlyBusy=false;
 const endpoints={
@@ -363,10 +364,13 @@ function clearLongTermHistory(){
 }
 function renderLongTermHoldings(){
  const body=$('longTermHoldingRows');if(!body)return;
- const items=longTermPortfolio.map(base=>longTermResults.find(x=>x.base===base&&!x.error));
- body.innerHTML=longTermPortfolio.map((base,i)=>{
-  const x=items[i];
-  if(!x)return '<tr><td><b>'+base+'</b></td><td colspan="6"><span class="pair">Data Daily/Weekly belum tersedia.</span></td></tr>';
+ const items=longTermPortfolio.map(base=>longTermResults.find(x=>x.base===base&&!x.error)).sort((a,b)=>{
+  if(!a&&!b)return 0;if(!a)return 1;if(!b)return -1;
+  return (Number(b.arizScore)||0)-(Number(a.arizScore)||0)||String(a.base).localeCompare(String(b.base));
+ });
+ body.innerHTML=items.map((x,i)=>{
+  const base=longTermPortfolio.find((coin)=>coin=== (x&&x.base))||'—';
+  if(!x)return '<tr><td><b>—</b></td><td colspan="6"><span class="pair">Data Daily/Weekly belum tersedia.</span></td></tr>';
   const zone=z=>z?pf(z.low)+' – '+pf(z.high):'—';
   const supportText='D: '+zone(x.dailySupport)+'<br>W: '+zone(x.weeklySupport);
   const trendText=x.trend==='UPTREND'?'BUY BIAS':x.trend==='DOWNTREND'?'SELL BIAS':'SIDEWAYS / MIXED';
