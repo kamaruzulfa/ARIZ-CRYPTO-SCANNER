@@ -18,7 +18,7 @@
 <section class="panel" id="longTermPanel"><div class="head"><h3>🏦 Long-Term Support Radar</h3><span class="sub">46 projek · Support + Tokenomics</span></div><p class="note">Senarai 46 projek termasuk pegangan/watchlist dan calon small-cap. Jadual bernombor: harga, support/resistance Daily & Weekly dan tokenomics. ARIZ Score (0–100) gabungkan tokenomics 30%, trend 25%, support 25% dan volume 20%; jika data tokenomics tiada, skor ditanda separa. Tokenomics Risk Score (0–100) mengukur risiko dilution daripada FDV/MCAP + supply beredar, bukan ramalan harga. Jadual unlock terperinci perlu sumber khusus; pautan DefiLlama untuk semakan manual.</p><div id="ltTopPicks" class="note" style="margin:10px 0;padding:10px;border:1px solid var(--line);border-radius:10px">Ranking calon terbaik akan dipaparkan selepas scan.</div><div class="tablewrap"><table style="min-width:1240px"><thead><tr><th># / COIN</th><th>HARGA</th><th>DAILY SUPPORT</th><th>DAILY RESISTANCE</th><th>WEEKLY SUPPORT</th><th>WEEKLY RESISTANCE</th><th>JARAK SUPPORT</th><th>VOLUME 24H</th><th>MARKET CAP</th><th>FDV</th><th>FDV / MCAP</th><th>CIRC. SUPPLY</th><th>SUPPLY BEREDAR</th><th>ARIZ SCORE</th><th>UNLOCK / VESTING</th><th>TOKENOMICS RISK</th><th>STATUS / SIGNAL</th></tr></thead><tbody id="longTermRows"><tr><td colspan="17" class="empty">Menunggu analisis long-term…</td></tr></tbody></table></div><div class="row"><label class="note">Alert hampir support (%)</label><input id="nearPct" type="number" min="0.2" max="5" step="0.1" value="1.5"></div><div class="row"><label class="note">Lonjakan volume 24H (x median)</label><input id="volAlert" type="number" min="1" max="5" step="0.1" value="1.5"></div><div class="row"><label class="note">Perubahan harga 24H (%)</label><input id="moveAlert" type="number" min="0.5" max="20" step="0.5" value="3"></div><p class="note" id="ltAlertStatus">Benarkan browser notification dalam Alert Rules. Alert hanya berjalan semasa halaman terbuka.</p></section>
 <section class="panel" id="longTermHoldingsPanel">
 <div class="head"><h3>🏦 ARIZ Long-Term Holdings Monitor</h3><span class="sub">Portfolio long-term · Daily / Weekly</span></div>
-<p class="note">Senarai coin daripada portfolio long-term yang pernah kau tetapkan: BTC, ETH, XRP, SOL, TAO, TIA dan PARTI. Monitor ini guna struktur Daily/Weekly, zon support, trend dan ARIZ Score — bukan signal 5m/15m. Ia tidak perlukan entry price dan tidak mengubah pegangan atau membuat transaksi.</p>
+<p class="note">Senarai coin pegangan berdasarkan screenshot portfolio: ADA, ETH, FET, SOL, SUI, TAO, BTC dan XRP. Monitor ini guna struktur Daily/Weekly, zon support, trend dan ARIZ Score — bukan signal 5m/15m. Ia tidak perlukan entry price dan tidak mengubah pegangan atau membuat transaksi.</p>
 <div class="tablewrap"><table style="min-width:950px"><thead><tr><th>COIN</th><th>HARGA SEMASA</th><th>DAILY SUPPORT</th><th>WEEKLY SUPPORT</th><th>JARAK SUPPORT</th><th>TREND</th><th>ARIZ SCORE</th><th>LONG-TERM STATUS</th></tr></thead><tbody id="longTermHoldingRows"><tr><td colspan="8" class="empty">Menunggu analisis Daily/Weekly…</td></tr></tbody></table></div>
 <div class="note" id="longTermHoldingSummary" style="margin-top:10px">Status akan dikira selepas Long-Term Support Radar selesai scan.</div>
 </section>
@@ -212,7 +212,7 @@ function renderLongTerm(){
  }
 }
 
-const longTermPortfolio=['BTC','ETH','XRP','SOL','TAO','TIA','PARTI'];
+const longTermPortfolio=['ADA','ETH','FET','SOL','SUI','TAO','BTC','XRP'];
 function longTermHoldingStatus(x){
  if(!x)return {name:'DATA BELUM ADA',cls:'',why:'Menunggu data Daily/Weekly.'};
  if(x.broken)return {name:'EXIT WARNING',cls:'watch',why:'Support Daily/Weekly telah pecah mengikut peraturan radar.'};
@@ -235,7 +235,7 @@ function renderLongTermHoldings(){
  }).join('');
  const ready=items.filter(Boolean).length,counts={};
  items.filter(Boolean).forEach(x=>{const k=longTermHoldingStatus(x).name;counts[k]=(counts[k]||0)+1;});
- $('longTermHoldingSummary').textContent=ready+'/7 coin mempunyai data Daily/Weekly · '+Object.entries(counts).map(([k,v])=>k+': '+v).join(' · ')+'. Status berdasarkan data teknikal semasa; semak tokenomics, unlock dan pelan risiko secara berasingan.';
+ $('longTermHoldingSummary').textContent=ready+'/8 coin mempunyai data Daily/Weekly · '+Object.entries(counts).map(([k,v])=>k+': '+v).join(' · ')+'. Status berdasarkan data teknikal semasa; semak tokenomics, unlock dan pelan risiko secara berasingan.';
 }
 
 function checkLongTermAlerts(){
