@@ -1,18 +1,12 @@
 {
-  "NEAR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "INJ": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
   },
-  "DUSK": {
-    "near": true,
+  "NEAR": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -161,6 +155,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "DUSK": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TAO": {
     "near": false,
     "respected": false,
@@ -203,16 +203,16 @@
     "broken": false,
     "scoreEligible": false
   },
-  "PARTI": {
+  "JUP": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "JUP": {
-    "near": false,
+  "PARTI": {
+    "near": true,
     "respected": false,
-    "broken": false,
+    "broken": true,
     "scoreEligible": false
   },
   "FET": {
