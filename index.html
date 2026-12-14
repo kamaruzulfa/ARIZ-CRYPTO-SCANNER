@@ -26,6 +26,7 @@
 <div class="status"><span class="dot" id="dot"></span><span id="status">Menunggu scan…</span><span id="time"></span></div><div class="exchange-status" id="exstatus"></div>
 <section class="grid"><div class="stat"><label>Spot pairs dimuatkan</label><strong id="pairs">—</strong><small>Quote USDT sahaja</small></div><div class="stat"><label>Momentum watch</label><strong id="momentum">—</strong><small>Harga naik + volume aktif</small></div><div class="stat"><label>High activity</label><strong id="activity">—</strong><small>Volume 24 jam tinggi</small></div><div class="stat"><label>Early signals</label><strong id="earlycount">—</strong><small>5m + 15m + lonjakan volume</small></div><div class="stat"><label>Watchlist</label><strong id="watchcount">0</strong><small>Disimpan dalam browser ini</small></div></section>
 
+<section class="panel" id="buyRadarPanel"><div class="head"><h3>🎯 ARIZ BUY Radar</h3><span class="sub">Peluang long-term · Daily / Weekly</span></div><div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0"><div class="stat"><label>BUY SETUP</label><strong id="buyRadarSetups">—</strong></div><div class="stat"><label>NEAR SUPPORT</label><strong id="buyRadarNear">—</strong></div><div class="stat"><label>SUPPORT BROKEN</label><strong id="buyRadarBroken">—</strong></div><div class="stat"><label>HOLDINGS</label><strong id="buyRadarHoldings">8</strong></div></div><div id="buyRadarCandidates" class="note">Menunggu scan Long-Term…</div><p class="note">BUY SETUP ialah calon yang memenuhi syarat teknikal ARIZ; BUY CONFIRMED memerlukan breakout Daily dan pengesahan support. Bukan jaminan keuntungan atau arahan auto-buy.</p></section>
 <section class="panel" id="longTermPanel"><div class="head"><h3>🏦 Long-Term Support Radar</h3><span class="sub">46 projek · Support + Tokenomics</span></div><p class="note">Senarai 46 projek termasuk pegangan/watchlist dan calon small-cap. Jadual bernombor: harga, support/resistance Daily & Weekly dan tokenomics. ARIZ Score (0–100) mengukur setup teknikal: trend 25%, support 25%, volume 20%, momentum 20% dan RSI 10%. Tokenomics Risk dipaparkan berasingan. Tokenomics Risk Score (0–100) mengukur risiko dilution daripada FDV/MCAP + supply beredar, bukan ramalan harga. Jadual unlock terperinci perlu sumber khusus; pautan DefiLlama untuk semakan manual.</p><div id="ltTopPicks" class="note" style="margin:10px 0;padding:10px;border:1px solid var(--line);border-radius:10px">Ranking calon terbaik akan dipaparkan selepas scan.</div><div class="tablewrap"><table style="min-width:760px;table-layout:fixed"><thead><tr><th style="width:72px">COIN</th><th style="width:88px">HARGA</th><th style="width:150px">SUPPORT AKTIF (D / W)</th><th style="width:112px">TREND</th><th style="width:100px">VOLUME / 20D</th><th style="width:82px">ARIZ SCORE</th><th style="width:230px">ARIZ ACTION / REMARK</th></tr></thead><tbody id="longTermRows"><tr><td colspan="23" class="empty">Menunggu analisis long-term…</td></tr></tbody></table></div><div class="row"><label class="note">Alert hampir support (%)</label><input id="nearPct" type="number" min="0.2" max="5" step="0.1" value="1.5"></div><div class="row"><label class="note">Lonjakan volume 24H (x median)</label><input id="volAlert" type="number" min="1" max="5" step="0.1" value="1.5"></div><div class="row"><label class="note">Perubahan harga 24H (%)</label><input id="moveAlert" type="number" min="0.5" max="20" step="0.5" value="3"></div><p class="note" id="ltAlertStatus">Alert long-term dihantar apabila signal bertukar kepada SUPPORT RECOVERED, MOMENTUM BUILDING, EARLY GAIN, BUY SETUP, BUY CONFIRMED atau SUPPORT BROKEN. Perlu benarkan browser notification; dashboard mesti terbuka dan scan berjalan.</p></section>
 <section class="panel" id="longTermHoldingsPanel">
 <div class="head"><h3>🏦 ARIZ Long-Term Holdings Monitor</h3><span class="sub">Portfolio long-term · Daily / Weekly</span></div>
@@ -33,6 +34,7 @@
 <div class="tablewrap"><table style="min-width:760px;table-layout:fixed"><thead><tr><th style="width:72px">COIN</th><th style="width:88px">HARGA</th><th style="width:150px">SUPPORT AKTIF (D / W)</th><th style="width:112px">TREND</th><th style="width:100px">VOLUME / 20D</th><th style="width:82px">ARIZ SCORE</th><th style="width:230px">ARIZ ACTION / REMARK</th></tr></thead><tbody id="longTermHoldingRows"><tr><td colspan="7" class="empty">Menunggu analisis Daily/Weekly…</td></tr></tbody></table></div>
 <div class="note" id="longTermHoldingSummary" style="margin-top:10px">Status akan dikira selepas Long-Term Support Radar selesai scan.</div>
 </section>
+<section class="panel" id="signalTrackerPanel"><div class="head"><h3>📈 Signal Performance Tracker</h3><span class="sub">Prestasi signal BUY · local device</span></div><p class="note">Rekod setiap signal BUY SETUP / BUY CONFIRMED dan bandingkan harga selepas 7, 14 dan 30 hari. Data bermula selepas tracker dipasang dan disimpan dalam browser ini sahaja.</p><div class="tablewrap"><table style="min-width:680px"><thead><tr><th>COIN</th><th>SIGNAL</th><th>HARGA SIGNAL</th><th>7 HARI</th><th>14 HARI</th><th>30 HARI</th><th>MASA</th></tr></thead><tbody id="signalTrackerRows"><tr><td colspan="7" class="empty">Belum ada signal BUY direkodkan.</td></tr></tbody></table></div><div class="row" style="justify-content:space-between"><span class="note" id="signalTrackerSummary">Tracker bermula selepas signal BUY pertama.</span><button class="btn" id="clearSignalTracker" type="button">Padam rekod tracker</button></div></section>
 <section class="panel" id="positionPanel">
 <div class="head"><h3>📊 ARIZ Position Monitor</h3><span class="sub">Pantau pegangan · simpan dalam browser ini</span></div>
 <p class="note">Masukkan coin yang sudah dibeli. Monitor akan bandingkan harga semasa dengan entry, stop/invalidation dan target anda. Status momentum menggunakan data candle 5m/15m apabila tersedia; ia bukan arahan automatik untuk hold atau jual.</p>
@@ -386,6 +388,52 @@ function renderLongTermHoldings(){
  $('longTermHoldingSummary').textContent=ready+'/8 coin mempunyai data Daily/Weekly · volume berbanding purata 20 hari · '+Object.entries(counts).map(([k,v])=>k+': '+v).join(' · ')+'.';
 }
 
+const SIGNAL_TRACKER_KEY='ariz-signal-performance-v1';
+function readSignalTracker(){try{return JSON.parse(localStorage.getItem(SIGNAL_TRACKER_KEY)||'[]')}catch(e){return [];}}
+function saveSignalTracker(items){try{localStorage.setItem(SIGNAL_TRACKER_KEY,JSON.stringify(items.slice(-200)))}catch(e){}}
+function recordSignalPerformance(){
+ const items=readSignalTracker(),now=Date.now();
+ longTermResults.forEach(x=>{
+  if(!x||x.error)return;
+  const active=x.longTermBuyConfirmed?'BUY CONFIRMED':x.longTermBuySetup?'BUY SETUP':null;
+  if(!active)return;
+  const key=x.base+'|'+active;
+  const latest=items.length?items[items.length-1]:null;
+  const already=items.some(r=>r.key===key&&r.status===active&&now-r.timestamp<24*60*60*1000);
+  if(!already)items.push({key,base:x.base,status:active,price:Number(x.price),timestamp:now,returns:{}});
+ });
+ items.forEach(r=>{
+  const current=longTermResults.find(x=>x.base===r.base&&!x.error);
+  if(!current||!r.price)return;
+  [7,14,30].forEach(days=>{
+   const due=days*24*60*60*1000;
+   if(!r.returns[days]&&now-r.timestamp>=due){
+    r.returns[days]={price:Number(current.price),change:(Number(current.price)/r.price-1)*100,recordedAt:now};
+   }
+  });
+ });
+ saveSignalTracker(items);renderSignalPerformance();
+}
+function renderSignalPerformance(){
+ const body=$('signalTrackerRows');if(!body)return;
+ const items=readSignalTracker().slice().reverse();
+ const fmt=v=>v?'<span class="tag '+(v.change>=0?'hot':'watch')+'">'+(v.change>=0?'+':'')+v.change.toFixed(2)+'%</span>':'<span class="pair">Belum matang</span>';
+ body.innerHTML=items.length?items.map(r=>'<tr><td><b>'+r.base+'</b></td><td>'+r.status+'</td><td>'+pf(r.price)+'</td><td>'+fmt(r.returns&&r.returns[7])+'</td><td>'+fmt(r.returns&&r.returns[14])+'</td><td>'+fmt(r.returns&&r.returns[30])+'</td><td>'+new Date(r.timestamp).toLocaleDateString()+'</td></tr>').join(''):'<tr><td colspan="7" class="empty">Belum ada signal BUY direkodkan.</td></tr>';
+ const done=items.filter(r=>r.returns&&r.returns[7]),wins=done.filter(r=>r.returns[7].change>0).length;
+ $('signalTrackerSummary').textContent=items.length+' signal direkodkan · '+done.length+' sudah cukup 7 hari · '+(done.length?(wins/done.length*100).toFixed(0)+'% positif selepas 7 hari':'belum cukup data untuk nilai prestasi')+'.';
+}
+function clearSignalPerformance(){saveSignalTracker([]);renderSignalPerformance();}
+function renderBuyRadar(){
+ const el=$('buyRadarCandidates');if(!el)return;
+ const valid=longTermResults.filter(x=>x&&!x.error);
+ const setups=valid.filter(x=>x.longTermBuySetup),near=valid.filter(x=>!x.broken&&(x.near||x.supportTesting)),broken=valid.filter(x=>x.broken);
+ $('buyRadarSetups').textContent=setups.length;
+ $('buyRadarNear').textContent=near.length;
+ $('buyRadarBroken').textContent=broken.length;
+ $('buyRadarHoldings').textContent=longTermPortfolio.length;
+ const ranked=[...valid].filter(x=>x.longTermBuySetup||(!x.broken&&(x.near||x.supportTesting||x.momentumBuilding))).sort((a,b)=>(Number(b.arizScore)||0)-(Number(a.arizScore)||0)).slice(0,5);
+ el.innerHTML=ranked.length?'<b>Top 5 calon untuk diperhatikan</b><div class="tablewrap"><table style="min-width:520px"><thead><tr><th>COIN</th><th>ARIZ SCORE</th><th>STATUS</th><th>VOLUME / 20D</th></tr></thead><tbody>'+ranked.map(x=>'<tr><td><b>'+x.base+'</b></td><td>'+x.arizScore+'/100</td><td><span class="tag '+(x.longTermBuyConfirmed?'hot':x.longTermBuySetup?'active':'')+'">'+(x.longTermBuyConfirmed?'BUY CONFIRMED':x.longTermBuySetup?'BUY SETUP':x.near||x.supportTesting?'NEAR SUPPORT':'MOMENTUM BUILDING')+'</span></td><td>'+x.volumeRatio20.toFixed(2)+'x</td></tr>').join('')+'</tbody></table></div>':'Belum ada calon yang memenuhi tapisan BUY / near support / momentum. Jangan paksa entry.';
+}
 function checkLongTermAlerts(){
  if(!('Notification'in window)||Notification.permission!=='granted')return;
  let saved={};try{saved=JSON.parse(localStorage.getItem('ariz-longterm-alert-states-v1')||'{}');}catch(e){saved={};}
@@ -423,7 +471,9 @@ async function scan(){
   render();
   await getLongTermAnalysis();
   renderLongTerm();
+  renderBuyRadar();
   renderLongTermHoldings();
+  recordSignalPerformance();
   recordLongTermHistory();
   renderPositions();
   checkLongTermAlerts();
@@ -482,5 +532,5 @@ function renderPositions(){
 }
 
 function checkAlerts(){if(!('Notification'in window)||Notification.permission!=='granted')return;let th=+$('threshold').value||5,min=+$('minvol').value;rows.forEach(m=>{if(m.change>=th&&m.quote>=min){let k=m.exchange+'|'+m.symbol,stamp=Math.floor(Date.now()/3600000);if(lastAlert[k]!==stamp){new Notification('ARIZ Scanner: '+m.base,{body:m.exchange+' · +'+m.change.toFixed(2)+'% / 24h · Vol '+nfmt(m.quote)+' USDT'});lastAlert[k]=stamp;}}})}
-$('addPosition').onclick=addPosition;$('clearLongTermHistory').onclick=clearLongTermHistory;renderLongTermHistory();$('refresh').onclick=scan;['venue','find','sort','limit','minvol','threshold'].forEach(id=>$(id).addEventListener('input',render));$('notify').onclick=async()=>{if(!('Notification'in window)){$('alertinfo').textContent='Browser ini tidak menyokong notifikasi.';$('ltAlertStatus').textContent='Browser ini tidak menyokong notifikasi.';return}let p=await Notification.requestPermission();$('alertinfo').textContent='Permission: '+p+'. Notifikasi hanya semasa dashboard aktif.';$('ltAlertStatus').textContent='Permission: '+p+'. Long-term alert aktif semasa halaman terbuka.'};scan();setInterval(()=>{if(!document.hidden)scan()},90000);
+$('addPosition').onclick=addPosition;$('clearSignalTracker').onclick=clearSignalPerformance;renderSignalPerformance();$('clearLongTermHistory').onclick=clearLongTermHistory;renderLongTermHistory();$('refresh').onclick=scan;['venue','find','sort','limit','minvol','threshold'].forEach(id=>$(id).addEventListener('input',render));$('notify').onclick=async()=>{if(!('Notification'in window)){$('alertinfo').textContent='Browser ini tidak menyokong notifikasi.';$('ltAlertStatus').textContent='Browser ini tidak menyokong notifikasi.';return}let p=await Notification.requestPermission();$('alertinfo').textContent='Permission: '+p+'. Notifikasi hanya semasa dashboard aktif.';$('ltAlertStatus').textContent='Permission: '+p+'. Long-term alert aktif semasa halaman terbuka.'};scan();setInterval(()=>{if(!document.hidden)scan()},90000);
 </script></body></html>
