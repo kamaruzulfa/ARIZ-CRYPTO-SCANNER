@@ -149,7 +149,7 @@ async function getLongTermAnalysis(){
   const prevDailyClose=cl[cl.length-2]||null,close7d=cl[cl.length-8]||null;
   const dailyCloseForMomentum=+dc[dc.length-1][4],dailyVolumeForMomentum=+dc[dc.length-1][5];
   const dailyMomentum=prevDailyClose?(dailyCloseForMomentum/prevDailyClose-1)*100:0;
-  const momentum7d=close7d?(candleClose/close7d-1)*100:0;
+  const momentum7d=close7d?(dailyCloseForMomentum/close7d-1)*100:0;
   const vol20=dc.slice(-21,-1).map(x=>+x[5]),avgVol20=vol20.reduce((a,b)=>a+b,0)/Math.max(1,vol20.length);
   const volumeRatio20=avgVol20>0?dailyVolumeForMomentum/avgVol20:0;
   const prior20High=Math.max(...dc.slice(-21,-1).map(x=>+x[2]));
