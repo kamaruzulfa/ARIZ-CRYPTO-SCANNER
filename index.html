@@ -212,7 +212,16 @@ async function getLongTermAnalysis(){
   const earlyGain=momentumBuilding&&price>ma50&&rsi14>=50;
   const longTermBuySetup=!broken&&trend==='UPTREND'&&momentumBuilding&&volumeRatio20>=1.3&&rsi14>=50&&riskReward>=1.5;
   const longTermBuyConfirmed=longTermBuySetup&&breakout20;
-  let longTermSignal=broken?(near?'APPROACHING NEXT SUPPORT':'SUPPORT BROKEN · WAITING NEXT SUPPORT'):longTermBuyConfirmed?'BUY CONFIRMED · DAILY BREAKOUT':longTermBuySetup?'BUY SETUP · WAIT TRIGGER':earlyGain?'EARLY GAIN · MOMENTUM POSITIVE':momentumBuilding?'MOMENTUM BUILDING':supportRecovered?'SUPPORT RECOVERED · WAIT MOMENTUM':supportTesting?'SUPPORT TESTING · WAIT CONFIRMATION':'HOLD / MONITOR';
+  let longTermSignal='HOLD / MONITOR';
+  if(broken){
+   if(near)longTermSignal='APPROACHING NEXT SUPPORT';
+   else longTermSignal='SUPPORT BROKEN · WAITING NEXT SUPPORT';
+  }else if(longTermBuyConfirmed)longTermSignal='BUY CONFIRMED · DAILY BREAKOUT';
+  else if(longTermBuySetup)longTermSignal='BUY SETUP · WAIT TRIGGER';
+  else if(earlyGain)longTermSignal='EARLY GAIN · MOMENTUM POSITIVE';
+  else if(momentumBuilding)longTermSignal='MOMENTUM BUILDING';
+  else if(supportRecovered)longTermSignal='SUPPORT RECOVERED · WAIT MOMENTUM';
+  else if(supportTesting)longTermSignal='SUPPORT TESTING · WAIT CONFIRMATION';
   let longTermRemark;
   if(broken){
    const nextPrices=[nextDailySupport?.high,nextWeeklySupport?.high].filter(v=>Number.isFinite(v));
