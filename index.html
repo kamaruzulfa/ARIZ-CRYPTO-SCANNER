@@ -213,7 +213,19 @@ async function getLongTermAnalysis(){
   const longTermBuySetup=!broken&&trend==='UPTREND'&&momentumBuilding&&volumeRatio20>=1.3&&rsi14>=50&&riskReward>=1.5;
   const longTermBuyConfirmed=longTermBuySetup&&breakout20;
   let longTermSignal=broken?(near?'APPROACHING NEXT SUPPORT':'SUPPORT BROKEN · WAITING NEXT SUPPORT'):longTermBuyConfirmed?'BUY CONFIRMED · DAILY BREAKOUT':longTermBuySetup?'BUY SETUP · WAIT TRIGGER':earlyGain?'EARLY GAIN · MOMENTUM POSITIVE':momentumBuilding?'MOMENTUM BUILDING':supportRecovered?'SUPPORT RECOVERED · WAIT MOMENTUM':supportTesting?'SUPPORT TESTING · WAIT CONFIRMATION':'HOLD / MONITOR';
-  let longTermRemark=broken?(nextDailySupport||nextWeeklySupport?(near?'Support lama telah pecah. Harga menghampiri zon next support '+pf(Math.min(...[nextDailySupport?.high,nextWeeklySupport?.high].filter(Number.isFinite)))+'. Tunggu reaksi candle; jangan anggap automatik sebagai buy.':'Support lama telah pecah. Menunggu harga ke zon next support '+pf(Math.min(...[nextDailySupport?.high,nextWeeklySupport?.high].filter(Number.isFinite)))+'.'):'Support lama pecah dan tiada pivot support lebih rendah dikenal pasti dalam data semasa.':longTermBuyConfirmed?'Breakout 20 hari dengan trend dan volume menyokong. Semak risiko sebelum entry.':longTermBuySetup?'Trend, momentum dan volume menyokong; tunggu trigger breakout.':earlyGain?'Harga di atas EMA50 dengan momentum 7 hari positif.':momentumBuilding?'Momentum harian dan volume mula meningkat.':supportRecovered?'Harga pulih atas support; belum cukup syarat momentum untuk setup.':supportTesting?'Harga sedang menguji support; tunggu candle tutup.':'Belum ada pengesahan momentum long-term.';
+  let longTermRemark;
+  if(broken){
+   const nextPrices=[nextDailySupport?.high,nextWeeklySupport?.high].filter(v=>Number.isFinite(v));
+   const nextPrice=nextPrices.length?Math.min(...nextPrices):null;
+   if(nextPrice!==null)longTermRemark=near?'Support lama telah pecah. Harga menghampiri zon next support '+pf(nextPrice)+'. Tunggu reaksi candle; jangan anggap automatik sebagai buy.':'Support lama telah pecah. Menunggu harga ke zon next support '+pf(nextPrice)+'.';
+   else longTermRemark='Support lama pecah dan tiada pivot support lebih rendah dikenal pasti dalam data semasa.';
+  }else if(longTermBuyConfirmed)longTermRemark='Breakout 20 hari dengan trend dan volume menyokong. Semak risiko sebelum entry.';
+  else if(longTermBuySetup)longTermRemark='Trend, momentum dan volume menyokong; tunggu trigger breakout.';
+  else if(earlyGain)longTermRemark='Harga di atas EMA50 dengan momentum 7 hari positif.';
+  else if(momentumBuilding)longTermRemark='Momentum harian dan volume mula meningkat.';
+  else if(supportRecovered)longTermRemark='Harga pulih atas support; belum cukup syarat momentum untuk setup.';
+  else if(supportTesting)longTermRemark='Harga sedang menguji support; tunggu candle tutup.';
+  else longTermRemark='Belum ada pengesahan momentum long-term.';
   const buyTriggered=!!(respected&&price>+last[2]&&arizScore>=60&&riskReward>=1.5&&!broken);
   if(broken)signal=near?'APPROACHING NEXT SUPPORT':'SUPPORT BROKEN · WAITING NEXT SUPPORT';
   else if(supportRecovered)signal='SUPPORT RECOVERED';
