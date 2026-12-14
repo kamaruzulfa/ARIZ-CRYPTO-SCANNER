@@ -1,30 +1,54 @@
 {
-  "INJ": {
+  "NEAR": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
   },
-  "NEAR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LINK": {
+  "LTC": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "LTC": {
+  "CGPT": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AAVE": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "INJ": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "DUSK": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TAO": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
   "ARB": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "OP": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -49,12 +73,6 @@
   },
   "ADA": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SUI": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -84,18 +102,6 @@
     "scoreEligible": false
   },
   "POL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "CGPT": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AAVE": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -155,19 +161,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "DUSK": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "XRP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "LINK": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -197,7 +197,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
+  "SUI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -207,12 +213,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "PARTI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "FET": {
