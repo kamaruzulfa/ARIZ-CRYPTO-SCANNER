@@ -30,7 +30,7 @@
 <section class="panel" id="longTermHoldingsPanel">
 <div class="head"><h3>🏦 ARIZ Long-Term Holdings Monitor</h3><span class="sub">Portfolio long-term · Daily / Weekly</span></div>
 <p class="note">Senarai coin pegangan berdasarkan screenshot portfolio: ADA, ETH, FET, SOL, SUI, TAO, BTC dan XRP. Monitor ini guna struktur Daily/Weekly, zon support, trend dan ARIZ Score — bukan signal 5m/15m. Ia tidak perlukan entry price dan tidak mengubah pegangan atau membuat transaksi.</p>
-<div class="tablewrap"><table style="min-width:820px"><thead><tr><th>COIN</th><th>HARGA</th><th>SUPPORT AKTIF (D / W)</th><th>JARAK SUPPORT</th><th>TREND</th><th>VOLUME / 20D</th><th>ARIZ SCORE</th><th>ARIZ ACTION / REMARK</th></tr></thead><tbody id="longTermHoldingRows"><tr><td colspan="13" class="empty">Menunggu analisis Daily/Weekly…</td></tr></tbody></table></div>
+<div class="tablewrap"><table style="min-width:760px;table-layout:fixed"><thead><tr><th style="width:72px">COIN</th><th style="width:88px">HARGA</th><th style="width:150px">SUPPORT AKTIF (D / W)</th><th style="width:112px">TREND</th><th style="width:100px">VOLUME / 20D</th><th style="width:82px">ARIZ SCORE</th><th style="width:230px">ARIZ ACTION / REMARK</th></tr></thead><tbody id="longTermHoldingRows"><tr><td colspan="13" class="empty">Menunggu analisis Daily/Weekly…</td></tr></tbody></table></div>
 <div class="note" id="longTermHoldingSummary" style="margin-top:10px">Status akan dikira selepas Long-Term Support Radar selesai scan.</div>
 <div class="head" style="margin-top:18px"><h3>🕘 Long-Term Status History</h3><button class="btn" id="clearLongTermHistory" type="button">Padam history</button></div>
 <p class="note">Rekod disimpan dalam browser ini apabila status coin berubah selepas scan. History bermula dari saat fungsi ini dipasang; ia tidak mengisi data sejarah sebelum ini.</p>
@@ -366,17 +366,16 @@ function renderLongTermHoldings(){
  const items=longTermPortfolio.map(base=>longTermResults.find(x=>x.base===base&&!x.error));
  body.innerHTML=longTermPortfolio.map((base,i)=>{
   const x=items[i];
-  if(!x)return '<tr><td><b>'+base+'</b></td><td colspan="7"><span class="pair">Data Daily/Weekly belum tersedia.</span></td></tr>';
+  if(!x)return '<tr><td><b>'+base+'</b></td><td colspan="6"><span class="pair">Data Daily/Weekly belum tersedia.</span></td></tr>';
   const zone=z=>z?pf(z.low)+' – '+pf(z.high):'—';
   const supportText='D: '+zone(x.dailySupport)+'<br>W: '+zone(x.weeklySupport);
-  const nextText='';
   const trendText=x.trend==='UPTREND'?'BUY BIAS':x.trend==='DOWNTREND'?'SELL BIAS':'SIDEWAYS / MIXED';
   let action=x.longTermSignal||'HOLD / MONITOR',reason=x.longTermRemark||'Belum ada setup lengkap.';
   if(x.broken){action=x.near?'APPROACHING NEXT SUPPORT':'WAITING NEXT SUPPORT';reason='Support lama pecah. Next support dipaparkan di sebelah; tunggu reaksi candle.';}
   else if(x.trend==='DOWNTREND'&&!x.longTermBuySetup){action='SELL BIAS · NO BUY';reason='Trend menurun. Tunggu reversal yang disahkan sebelum pertimbang buy.';}
   else if(x.supportTesting||x.near){action='AT / NEAR SUPPORT · WAIT';reason=x.volumeRatio20>=1.3?'Harga dekat support dan volume meningkat; tunggu candle bullish.':'Harga dekat support tetapi volume belum cukup kuat.';}
   const cls=action.includes('BUY')?'hot':action.includes('SELL')||action.includes('WAITING')?'watch':action.includes('WAIT')||action.includes('SUPPORT')?'active':'';
-  return '<tr><td><b>'+base+'</b></td><td>'+pf(x.price)+'</td><td>'+supportText+'</td><td>'+nextText+'</td><td>'+(x.distance===null||x.distance===undefined?'—':x.distance.toFixed(2)+'%')+'</td><td><span class="tag '+(x.trend==='UPTREND'?'hot':x.trend==='DOWNTREND'?'watch':'')+'">'+trendText+'</span></td><td><span class="tag '+(x.volumeRatio20>=1.3?'hot':x.volumeRatio20>=1.1?'active':'')+'">'+x.volumeRatio20.toFixed(2)+'x</span><br><span class="pair">vs purata 20D</span></td><td><span class="tag '+(x.arizScore>=60?'hot':'')+'">'+x.arizScore+'/100</span></td><td><span class="tag '+cls+'">'+action+'</span><br><span class="pair">'+reason+'</span></td></tr>';
+  return '<tr><td><b>'+base+'</b></td><td>'+pf(x.price)+'</td><td>'+supportText+'</td><td><span class="tag '+(x.trend==='UPTREND'?'hot':x.trend==='DOWNTREND'?'watch':'')+'">'+trendText+'</span></td><td><span class="tag '+(x.volumeRatio20>=1.3?'hot':x.volumeRatio20>=1.1?'active':'')+'">'+x.volumeRatio20.toFixed(2)+'x</span><br><span class="pair">vs purata 20D</span></td><td><span class="tag '+(x.arizScore>=60?'hot':'')+'">'+x.arizScore+'/100</span></td><td><span class="tag '+cls+'">'+action+'</span><br><span class="pair">'+reason+'</span></td></tr>';
  }).join('');
  const ready=items.filter(Boolean).length,counts={};
  items.filter(Boolean).forEach(x=>{const k=longTermHoldingStatus(x).name;counts[k]=(counts[k]||0)+1;});
