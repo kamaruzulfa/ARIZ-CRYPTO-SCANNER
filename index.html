@@ -174,8 +174,8 @@ async function getLongTermAnalysis(){
   const dailyBroken=!!(dailySupport&&candleClose<dailySupport.low*.995);
   const weeklyBroken=!!(weeklySupport&&weeklyClose<weeklySupport.low*.995);
   const broken=dailyBroken||weeklyBroken;
-  if(dailyBroken&&nextDailySupport){previousDailySupport=dailySupport;dailySupport=nextDailySupport;}
-  if(weeklyBroken&&nextWeeklySupport){previousWeeklySupport=weeklySupport;weeklySupport=nextWeeklySupport;}
+  if(dailyBroken){previousDailySupport=dailySupport;dailySupport=nextDailySupport;}
+  if(weeklyBroken){previousWeeklySupport=weeklySupport;weeklySupport=nextWeeklySupport;}
   if(broken){
    const activeZones=[dailyBroken?dailySupport:null,weeklyBroken?weeklySupport:null,dailyBroken?null:dailySupport,weeklyBroken?null:weeklySupport].filter(Boolean);
    const activeNearest=activeZones.sort((a,b)=>Math.abs(price-a.high)-Math.abs(price-b.high))[0]||null;
@@ -204,7 +204,8 @@ async function getLongTermAnalysis(){
   const volumeScore=dailyVolRatio>=2?20:dailyVolRatio>=1.5?16:dailyVolRatio>=1.15?12:dailyVolRatio>=0.8?6:0;
   const momentumScore=dailyMomentum>0&&momentum7d>0?20:(dailyMomentum>0||momentum7d>0)?10:0;
   const rsiScore=rsi14>=50&&rsi14<=70?10:rsi14>70?6:rsi14>=45?4:0;
-  const arizScore=Math.min(100,trendScore+supportScore+volumeScore+momentumScore+rsiScore);
+  const rawArizScore=Math.min(100,trendScore+supportScore+volumeScore+momentumScore+rsiScore);
+  const arizScore=broken?Math.min(49,rawArizScore):rawArizScore;
   const scoreLabel=broken?'SUPPORT PECAH':arizScore>=80?'SETUP KUAT':arizScore>=65?'HAMPIR SETUP':arizScore>=45?'NEUTRAL':'LEMAH';
   const resistanceTarget=dailyResistance?.low||weeklyResistance?.low||null;
   const stopLevel=weeklySupport?.low||dailySupport?.low||null;
