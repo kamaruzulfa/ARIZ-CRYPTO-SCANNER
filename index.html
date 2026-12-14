@@ -150,12 +150,23 @@ async function getLongTermAnalysis(){
   const candleLow=+last[3],candleClose=+last[4],candleOpen=+last[1],candleVol=+last[7],dailyVolRatio=median?candleVol/median:0;
   const supportZones=[dailySupport,weeklySupport].filter(Boolean),touchedZone=supportZones.find(z=>candleLow<=z.high*1.005&&candleLow>=z.low*.985);
   const respected=!!(touchedZone&&candleClose>touchedZone.high&&candleClose>candleOpen&&dailyVolRatio>=1.15);
+  const dailyPrevClose=dc.length>1?+dc[dc.length-2][4]:null;
   const weeklyClose=+wc[wc.length-1][4];
+  const weeklyPrevClose=wc.length>1?+wc[wc.length-2][4]:null;
   const dailyBroken=!!(dailySupport&&candleClose<dailySupport.low*.995);
   const weeklyBroken=!!(weeklySupport&&weeklyClose<weeklySupport.low*.995);
   const broken=dailyBroken||weeklyBroken;
+  const dailyRecovered=!!(dailySupport&&dailyPrevClose!==null&&dailyPrevClose<dailySupport.low*.995&&candleClose>dailySupport.high);
+  const weeklyRecovered=!!(weeklySupport&&weeklyPrevClose!==null&&weeklyPrevClose<weeklySupport.low*.995&&weeklyClose>weeklySupport.high);
+  const supportRecovered=!broken&&(dailyRecovered||weeklyRecovered);
+  const supportTesting=!!(!broken&&!supportRecovered&&(
+   (dailySupport&&price>=dailySupport.low*.995&&price<=dailySupport.high*1.015)||
+   (weeklySupport&&price>=weeklySupport.low*.995&&price<=weeklySupport.high*1.015)||
+   touchedZone
+  ));
+  const supportState=broken?'SUPPORT BROKEN':supportRecovered?'SUPPORT RECOVERED':supportTesting?'SUPPORT TESTING':'NO ACTIVE TEST';
   const trend=price>ma50&&ma50>ma200?'UPTREND':price<ma50&&ma50<ma200?'DOWNTREND':'MIXED';
-  let signal=broken?'SUPPORT BROKEN · INVALIDATED':near?'NEAR SUPPORT · WAIT CONFIRMATION':'HOLD / MONITOR';
+  let signal=broken?'SUPPORT BROKEN · INVALIDATED':supportRecovered?'SUPPORT RECOVERED':supportTesting?'SUPPORT TESTING · WAIT CONFIRMATION':'HOLD / MONITOR';
   const tok=tokenomicsById[base]||null,mcap=tok?.market_cap??null,fdv=tok?.fully_diluted_valuation??null,circ=tok?.circulating_supply??null,total=tok?.total_supply??null,max=tok?.max_supply??null,fdvRatio=mcap&&fdv?fdv/mcap:null,circPct=circ&&(max||total)?circ/(max||total)*100:null;
   let riskScore=null,riskParts=0;
   if(fdvRatio!==null){riskScore+=(fdvRatio<=1.2?0:fdvRatio<=2?15:fdvRatio<=3?30:fdvRatio<=5?40:50);riskParts++;}
@@ -176,10 +187,12 @@ async function getLongTermAnalysis(){
   const riskReward=riskPerUnit>0?rewardPerUnit/riskPerUnit:0;
   const buyTriggered=!!(respected&&price>+last[2]&&arizScore>=60&&riskReward>=1.5&&!broken);
   if(broken)signal='SUPPORT BROKEN · INVALIDATED';
+  else if(supportRecovered)signal='SUPPORT RECOVERED';
+  else if(supportTesting)signal='SUPPORT TESTING · WAIT CONFIRMATION';
   else if(buyTriggered)signal='BUY TRIGGERED';
   else if(respected)signal='SUPPORT CONFIRMED · BUY SETUP';
   else if(near)signal='NEAR SUPPORT · WAIT CONFIRMATION';
-  return {base,symbol,group,price,dailySupport,dailyResistance,weeklySupport,weeklyResistance,ma50,ma200,trendPeriod:slowPeriod,candleSource:day.source+'/'+week.source,volRatio,dailyVolRatio,change:market?.change||0,near,broken,respected,buyTriggered,riskReward,signal,distance,trend,mcap,fdv,circ,total,max,fdvRatio,circPct,riskScore,riskLabel,arizScore,scoreLabel,scoreComplete:availableWeight===100,unlock:tok?'Schedule khusus tidak dipaparkan':'Data tokenomics tiada'};
+  return {base,symbol,group,price,dailySupport,dailyResistance,weeklySupport,weeklyResistance,ma50,ma200,trendPeriod:slowPeriod,candleSource:day.source+'/'+week.source,volRatio,dailyVolRatio,change:market?.change||0,near,broken,dailyBroken,weeklyBroken,supportTesting,supportRecovered,supportState,respected,buyTriggered,riskReward,signal,distance,trend,mcap,fdv,circ,total,max,fdvRatio,circPct,riskScore,riskLabel,arizScore,scoreLabel,scoreComplete:availableWeight===100,unlock:tok?'Schedule khusus tidak dipaparkan':'Data tokenomics tiada'};
  }catch(e){return {base,symbol,group,error:e.message||'Load failed'};}}));
  longTermUnavailable=out.filter(x=>x&&x.error).map(x=>({base:x.base,reason:x.error}));
  longTermResults=out.filter(x=>x&&!x.error);
@@ -219,7 +232,9 @@ function renderLongTerm(){
 const longTermPortfolio=['ADA','ETH','FET','SOL','SUI','TAO','BTC','XRP'];
 function longTermHoldingStatus(x){
  if(!x)return {name:'DATA BELUM ADA',cls:'',why:'Menunggu data Daily/Weekly.'};
- if(x.broken)return {name:'EXIT WARNING',cls:'watch',why:'Support Daily/Weekly telah pecah mengikut peraturan radar.'};
+ if(x.broken)return {name:'SUPPORT BROKEN',cls:'watch',why:(x.dailyBroken?'Daily candle close di bawah zon support. ':'')+(x.weeklyBroken?'Weekly candle close di bawah zon support.':'')};
+ if(x.supportRecovered)return {name:'SUPPORT RECOVERED',cls:'hot',why:'Candle Daily atau Weekly kembali tutup di atas zon support selepas penembusan sebelumnya.'};
+ if(x.supportTesting)return {name:'SUPPORT TESTING',cls:'active',why:'Harga sedang menghampiri atau menguji zon support. Tunggu candle timeframe berkenaan tutup.'};
  if(x.near&&x.respected)return {name:'SUPPORT REACTION',cls:'hot',why:'Harga menguji support dan candle Daily menunjukkan reaksi positif.'};
  if(x.near)return {name:'ACCUMULATION WATCH',cls:'active',why:'Harga menghampiri zon support. Tunggu reaksi; bukan arahan beli.'};
  if(x.trend==='UPTREND'&&x.arizScore>=60)return {name:'HOLD · TREND HEALTHY',cls:'hot',why:'Struktur Daily/Weekly menaik dan ARIZ Score sekurang-kurangnya 60.'};
