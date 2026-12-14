@@ -21,6 +21,10 @@
 <p class="note">Senarai coin pegangan berdasarkan screenshot portfolio: ADA, ETH, FET, SOL, SUI, TAO, BTC dan XRP. Monitor ini guna struktur Daily/Weekly, zon support, trend dan ARIZ Score — bukan signal 5m/15m. Ia tidak perlukan entry price dan tidak mengubah pegangan atau membuat transaksi.</p>
 <div class="tablewrap"><table style="min-width:950px"><thead><tr><th>COIN</th><th>HARGA SEMASA</th><th>DAILY SUPPORT</th><th>WEEKLY SUPPORT</th><th>JARAK SUPPORT</th><th>TREND</th><th>ARIZ SCORE</th><th>LONG-TERM STATUS</th></tr></thead><tbody id="longTermHoldingRows"><tr><td colspan="8" class="empty">Menunggu analisis Daily/Weekly…</td></tr></tbody></table></div>
 <div class="note" id="longTermHoldingSummary" style="margin-top:10px">Status akan dikira selepas Long-Term Support Radar selesai scan.</div>
+<div class="head" style="margin-top:18px"><h3>🕘 Long-Term Status History</h3><button class="btn" id="clearLongTermHistory" type="button">Padam history</button></div>
+<p class="note">Rekod disimpan dalam browser ini apabila status coin berubah selepas scan. History bermula dari saat fungsi ini dipasang; ia tidak mengisi data sejarah sebelum ini.</p>
+<div class="tablewrap"><table style="min-width:620px"><thead><tr><th>MASA</th><th>COIN</th><th>STATUS SEBELUM</th><th>STATUS TERKINI</th><th>HARGA</th></tr></thead><tbody id="longTermHistoryRows"><tr><td colspan="5" class="empty">Belum ada perubahan status direkodkan.</td></tr></tbody></table></div>
+<div class="note" id="longTermHistorySummary" style="margin-top:8px">History disimpan secara local pada peranti ini.</div>
 </section>
 <section class="panel" id="positionPanel">
 <div class="head"><h3>📊 ARIZ Position Monitor</h3><span class="sub">Pantau pegangan · simpan dalam browser ini</span></div>
@@ -241,6 +245,35 @@ function longTermHoldingStatus(x){
  if(x.trend==='DOWNTREND')return {name:'CAUTION · DOWNTREND',cls:'watch',why:'Harga dan purata trend menunjukkan tekanan menurun.'};
  return {name:'HOLD / MONITOR',cls:'active',why:'Belum ada isyarat support pecah; trend belum cukup kuat untuk label trend sihat.'};
 }
+let longTermHistory=[];
+try{longTermHistory=JSON.parse(localStorage.getItem('ariz-longterm-history-v1')||'[]');if(!Array.isArray(longTermHistory))longTermHistory=[];}catch(e){longTermHistory=[];}
+let longTermLastStates={};
+try{longTermLastStates=JSON.parse(localStorage.getItem('ariz-longterm-laststates-v1')||'{}');if(!longTermLastStates||typeof longTermLastStates!=='object')longTermLastStates={};}catch(e){longTermLastStates={};}
+function recordLongTermHistory(){
+ const current={...longTermLastStates};
+ longTermPortfolio.forEach(base=>{
+  const x=longTermResults.find(v=>v.base===base&&!v.error);if(!x)return;
+  const status=longTermHoldingStatus(x).name,prev=current[base];
+  if(prev!==status){
+   longTermHistory.unshift({time:Date.now(),base,from:prev||'BELUM DIREKOD',to:status,price:x.price});
+   current[base]=status;
+  }
+ });
+ longTermHistory=longTermHistory.slice(0,100);
+ longTermLastStates=current;
+ try{localStorage.setItem('ariz-longterm-history-v1',JSON.stringify(longTermHistory));localStorage.setItem('ariz-longterm-laststates-v1',JSON.stringify(longTermLastStates));}catch(e){}
+ renderLongTermHistory();
+}
+function renderLongTermHistory(){
+ const body=$('longTermHistoryRows');if(!body)return;
+ body.innerHTML=longTermHistory.length?longTermHistory.map(h=>'<tr><td>'+new Date(h.time).toLocaleString()+'</td><td><b>'+h.base+'</b></td><td><span class="pair">'+h.from+'</span></td><td><span class="tag '+(h.to.includes('BROKEN')?'watch':h.to.includes('RECOVERED')?'hot':h.to.includes('TESTING')?'active':'')+'">'+h.to+'</span></td><td>'+pf(h.price)+'</td></tr>').join(''):'<tr><td colspan="5" class="empty">Belum ada perubahan status direkodkan.</td></tr>';
+ const summary=$('longTermHistorySummary');if(summary)summary.textContent=longTermHistory.length+' rekod perubahan status · maksimum 100 rekod · disimpan dalam browser/peranti ini.';
+}
+function clearLongTermHistory(){
+ longTermHistory=[];longTermLastStates={};
+ try{localStorage.removeItem('ariz-longterm-history-v1');localStorage.removeItem('ariz-longterm-laststates-v1');}catch(e){}
+ renderLongTermHistory();
+}
 function renderLongTermHoldings(){
  const body=$('longTermHoldingRows');if(!body)return;
  const items=longTermPortfolio.map(base=>longTermResults.find(x=>x.base===base&&!x.error));
@@ -286,6 +319,7 @@ async function scan(){
   await getLongTermAnalysis();
   renderLongTerm();
   renderLongTermHoldings();
+  recordLongTermHistory();
   renderPositions();
   checkLongTermAlerts();
   setstat('Scan selesai · '+new Set(rows.map(x=>x.exchange)).size+'/5 exchange · Early Signals siap · Long-Term Radar '+longTermResults.filter(x=>!x.error).length+'/'+longTermResults.length+' pair · tokenomics '+(Object.keys(tokenomicsById).length)+' coin','ok');
@@ -343,5 +377,5 @@ function renderPositions(){
 }
 
 function checkAlerts(){if(!('Notification'in window)||Notification.permission!=='granted')return;let th=+$('threshold').value||5,min=+$('minvol').value;rows.forEach(m=>{if(m.change>=th&&m.quote>=min){let k=m.exchange+'|'+m.symbol,stamp=Math.floor(Date.now()/3600000);if(lastAlert[k]!==stamp){new Notification('ARIZ Scanner: '+m.base,{body:m.exchange+' · +'+m.change.toFixed(2)+'% / 24h · Vol '+nfmt(m.quote)+' USDT'});lastAlert[k]=stamp;}}})}
-$('addPosition').onclick=addPosition;$('refresh').onclick=scan;['venue','find','sort','limit','minvol','threshold'].forEach(id=>$(id).addEventListener('input',render));$('notify').onclick=async()=>{if(!('Notification'in window)){$('alertinfo').textContent='Browser ini tidak menyokong notifikasi.';$('ltAlertStatus').textContent='Browser ini tidak menyokong notifikasi.';return}let p=await Notification.requestPermission();$('alertinfo').textContent='Permission: '+p+'. Notifikasi hanya semasa dashboard aktif.';$('ltAlertStatus').textContent='Permission: '+p+'. Long-term alert aktif semasa halaman terbuka.'};scan();setInterval(()=>{if(!document.hidden)scan()},90000);
+$('addPosition').onclick=addPosition;$('clearLongTermHistory').onclick=clearLongTermHistory;renderLongTermHistory();$('refresh').onclick=scan;['venue','find','sort','limit','minvol','threshold'].forEach(id=>$(id).addEventListener('input',render));$('notify').onclick=async()=>{if(!('Notification'in window)){$('alertinfo').textContent='Browser ini tidak menyokong notifikasi.';$('ltAlertStatus').textContent='Browser ini tidak menyokong notifikasi.';return}let p=await Notification.requestPermission();$('alertinfo').textContent='Permission: '+p+'. Notifikasi hanya semasa dashboard aktif.';$('ltAlertStatus').textContent='Permission: '+p+'. Long-term alert aktif semasa halaman terbuka.'};scan();setInterval(()=>{if(!document.hidden)scan()},90000);
 </script></body></html>
