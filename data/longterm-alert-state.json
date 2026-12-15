@@ -5,7 +5,13 @@
     "broken": false,
     "scoreEligible": true
   },
-  "LTC": {
+  "TAO": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "CGPT": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -13,12 +19,6 @@
   },
   "DUSK": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ETH": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -47,12 +47,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TAO": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "RENDER": {
     "near": false,
     "respected": false,
@@ -65,7 +59,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "CGPT": {
+  "LTC": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -90,6 +84,12 @@
     "scoreEligible": false
   },
   "BTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
