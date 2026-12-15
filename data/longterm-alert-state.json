@@ -1,4 +1,10 @@
 {
+  "CGPT": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "DUSK": {
     "near": false,
     "respected": false,
@@ -48,12 +54,6 @@
     "scoreEligible": false
   },
   "POL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "CGPT": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -210,7 +210,7 @@
     "scoreEligible": false
   },
   "PARTI": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
