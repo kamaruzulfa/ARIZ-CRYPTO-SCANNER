@@ -5,8 +5,20 @@
     "broken": false,
     "scoreEligible": false
   },
+  "LTC": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "DUSK": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ETH": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -59,12 +71,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "LTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "TRX": {
     "near": false,
     "respected": false,
@@ -84,12 +90,6 @@
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
