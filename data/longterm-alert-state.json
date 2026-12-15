@@ -1,11 +1,17 @@
 {
+  "DUSK": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "NEAR": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
   },
-  "LTC": {
+  "TAO": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -17,7 +23,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AAVE": {
+  "ETH": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "LINK": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -29,37 +41,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "DUSK": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ARB": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "OP": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ETH": {
+  "TIA": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -71,19 +53,49 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ADA": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TIA": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "RENDER": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "POL": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "LTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TRX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ATOM": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "BIO": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "BTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ADA": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -101,19 +113,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "POL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TRX": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ATOM": {
+  "AAVE": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -143,7 +143,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "BIO": {
+  "CELR": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -161,13 +161,19 @@
     "broken": false,
     "scoreEligible": false
   },
+  "OP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "XRP": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "LINK": {
+  "ARB": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -179,19 +185,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "CELR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "TON": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "FIL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -204,6 +198,12 @@
     "scoreEligible": false
   },
   "PARTI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "FIL": {
     "near": false,
     "respected": false,
     "broken": false,
