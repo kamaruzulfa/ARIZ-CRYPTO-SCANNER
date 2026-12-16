@@ -11,6 +11,12 @@
     "broken": false,
     "scoreEligible": true
   },
+  "AAVE": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "TAO": {
     "near": false,
     "respected": true,
@@ -41,13 +47,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "BTC": {
-    "near": false,
+  "LINK": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "AAVE": {
+  "BTC": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -125,12 +131,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "PARTI": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "HBAR": {
     "near": false,
     "respected": false,
@@ -162,12 +162,6 @@
     "scoreEligible": false
   },
   "XRP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LINK": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -210,6 +204,12 @@
     "scoreEligible": false
   },
   "JUP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
