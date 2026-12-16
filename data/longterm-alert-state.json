@@ -1,10 +1,4 @@
 {
-  "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "TAO": {
     "near": false,
     "respected": true,
@@ -54,6 +48,12 @@
     "scoreEligible": false
   },
   "TIA": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AAVE": {
     "near": false,
     "respected": false,
     "broken": false,
