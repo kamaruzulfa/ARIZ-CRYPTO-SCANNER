@@ -1,11 +1,5 @@
 {
-  "NEAR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "TIA": {
+  "INJ": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -23,19 +17,13 @@
     "broken": false,
     "scoreEligible": true
   },
-  "ETH": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "OP": {
     "near": false,
     "respected": true,
     "broken": false,
     "scoreEligible": false
   },
-  "INJ": {
+  "NEAR": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -59,6 +47,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "TIA": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "LTC": {
     "near": false,
     "respected": false,
@@ -72,6 +66,12 @@
     "scoreEligible": false
   },
   "BNB": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
