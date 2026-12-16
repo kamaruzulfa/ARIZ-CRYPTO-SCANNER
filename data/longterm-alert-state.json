@@ -1,16 +1,4 @@
 {
-  "NEAR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "INJ": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "LTC": {
     "near": true,
     "respected": false,
@@ -23,15 +11,27 @@
     "broken": false,
     "scoreEligible": true
   },
-  "RENDER": {
+  "OP": {
+    "near": false,
+    "respected": true,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "CELR": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
+  "NEAR": {
     "near": false,
-    "respected": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "INJ": {
+    "near": false,
+    "respected": false,
     "broken": false,
     "scoreEligible": false
   },
@@ -89,6 +89,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "RENDER": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "DOT": {
     "near": false,
     "respected": false,
@@ -113,14 +119,14 @@
     "broken": false,
     "scoreEligible": false
   },
-  "CELR": {
+  "BIO": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "BIO": {
-    "near": false,
+  "PARTI": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -204,12 +210,6 @@
     "scoreEligible": false
   },
   "JUP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
