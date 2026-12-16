@@ -24,16 +24,10 @@
     "scoreEligible": true
   },
   "TAO": {
-    "near": false,
+    "near": true,
     "respected": true,
     "broken": false,
     "scoreEligible": true
-  },
-  "ETH": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
   },
   "OP": {
     "near": false,
@@ -78,6 +72,12 @@
     "scoreEligible": false
   },
   "BNB": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -133,12 +133,6 @@
   },
   "BIO": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PARTI": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -210,6 +204,12 @@
     "scoreEligible": false
   },
   "JUP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
