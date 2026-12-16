@@ -1,4 +1,10 @@
 {
+  "NEAR": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "LTC": {
     "near": true,
     "respected": false,
@@ -19,12 +25,6 @@
   },
   "CELR": {
     "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "NEAR": {
-    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -125,12 +125,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "PARTI": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "HBAR": {
     "near": false,
     "respected": false,
@@ -210,6 +204,12 @@
     "scoreEligible": false
   },
   "JUP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
