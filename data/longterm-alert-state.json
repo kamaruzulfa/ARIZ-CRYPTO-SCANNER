@@ -5,11 +5,23 @@
     "broken": false,
     "scoreEligible": true
   },
+  "TIA": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "TAO": {
     "near": false,
     "respected": true,
     "broken": false,
     "scoreEligible": true
+  },
+  "ETH": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
   },
   "OP": {
     "near": false,
@@ -29,25 +41,19 @@
     "broken": false,
     "scoreEligible": false
   },
-  "LINK": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "BTC": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "TIA": {
+  "AAVE": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "AAVE": {
+  "LTC": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -60,18 +66,6 @@
     "scoreEligible": false
   },
   "BNB": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LTC": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -162,6 +156,12 @@
     "scoreEligible": false
   },
   "XRP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "LINK": {
     "near": false,
     "respected": false,
     "broken": false,
