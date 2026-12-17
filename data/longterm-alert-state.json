@@ -1,17 +1,11 @@
 {
-  "TRX": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PARTI": {
+  "NEAR": {
     "near": true,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
+    "scoreEligible": true
   },
-  "NEAR": {
+  "TRX": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -137,6 +131,18 @@
     "broken": false,
     "scoreEligible": false
   },
+  "PHA": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PARTI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AVAX": {
     "near": true,
     "respected": false,
@@ -151,12 +157,6 @@
   },
   "OP": {
     "near": false,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "PHA": {
-    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
