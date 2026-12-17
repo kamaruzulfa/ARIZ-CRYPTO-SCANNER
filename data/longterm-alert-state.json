@@ -89,8 +89,14 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AAVE": {
+  "AVAX": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AAVE": {
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -141,12 +147,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "BNB": {
