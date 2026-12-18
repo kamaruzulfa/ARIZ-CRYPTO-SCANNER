@@ -1,22 +1,4 @@
 {
-  "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "LTC": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "DUSK": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "BIO": {
     "near": false,
     "respected": false,
@@ -31,6 +13,18 @@
   },
   "ADA": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AAVE": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "OP": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -83,6 +77,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "LTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TRX": {
     "near": false,
     "respected": false,
@@ -120,6 +120,12 @@
     "scoreEligible": false
   },
   "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -167,14 +173,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "ARB": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
