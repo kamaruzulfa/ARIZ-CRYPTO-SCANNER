@@ -125,6 +125,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "FET": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TAO": {
     "near": false,
     "respected": false,
@@ -185,12 +191,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SUI": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "TON": {
     "near": false,
     "respected": false,
@@ -198,18 +198,18 @@
     "scoreEligible": false
   },
   "UNI": {
+    "near": false,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "SUI": {
     "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
   },
   "JUP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "FET": {
     "near": false,
     "respected": false,
     "broken": false,
