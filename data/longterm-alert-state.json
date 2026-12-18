@@ -1,11 +1,11 @@
 {
-  "ETH": {
-    "near": true,
+  "BIO": {
+    "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": true
+    "scoreEligible": false
   },
-  "BIO": {
+  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -149,6 +149,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "PHA": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "XRP": {
     "near": false,
     "respected": false,
@@ -162,12 +168,6 @@
     "scoreEligible": false
   },
   "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "PHA": {
     "near": true,
     "respected": false,
     "broken": true,
