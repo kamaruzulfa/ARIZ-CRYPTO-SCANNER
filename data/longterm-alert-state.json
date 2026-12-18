@@ -17,12 +17,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "NEAR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "BIO": {
     "near": false,
     "respected": false,
@@ -45,6 +39,12 @@
     "near": true,
     "respected": false,
     "broken": false,
+    "scoreEligible": false
+  },
+  "NEAR": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "BTC": {
