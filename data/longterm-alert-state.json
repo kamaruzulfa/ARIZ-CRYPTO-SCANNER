@@ -119,6 +119,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "DUSK": {
     "near": false,
     "respected": false,
@@ -167,22 +173,10 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
   "ARB": {
     "near": false,
     "respected": false,
     "broken": true,
-    "scoreEligible": false
-  },
-  "UNI": {
-    "near": false,
-    "respected": false,
-    "broken": false,
     "scoreEligible": false
   },
   "SEI": {
@@ -201,6 +195,12 @@
     "near": false,
     "respected": false,
     "broken": false,
+    "scoreEligible": false
+  },
+  "UNI": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "JUP": {
