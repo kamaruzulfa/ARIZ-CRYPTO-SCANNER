@@ -1,5 +1,5 @@
 {
-  "DUSK": {
+  "LTC": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -83,12 +83,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "LTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "TRX": {
     "near": false,
     "respected": false,
@@ -126,6 +120,12 @@
     "scoreEligible": false
   },
   "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -174,7 +174,7 @@
     "scoreEligible": false
   },
   "ARB": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
