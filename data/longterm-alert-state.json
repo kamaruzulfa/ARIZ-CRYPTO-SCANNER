@@ -17,12 +17,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ARB": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "BIO": {
     "near": false,
     "respected": false,
@@ -37,12 +31,6 @@
   },
   "ADA": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "OP": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -177,6 +165,18 @@
     "near": false,
     "respected": false,
     "broken": false,
+    "scoreEligible": false
+  },
+  "OP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ARB": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "UNI": {
