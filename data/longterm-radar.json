@@ -1,5 +1,5 @@
 {
-  "updated": 1797674531,
+  "updated": 1797677044,
   "totalAssets": 46,
   "activeCount": 37,
   "failed": [
@@ -42,48 +42,9 @@
   ],
   "top": [
     {
-      "coin": "SOL",
-      "group": "Owned",
-      "price": 60.15,
-      "dailySupport": {
-        "low": 52.0,
-        "high": 52.0
-      },
-      "dailyResistance": {
-        "low": 63.27,
-        "high": 63.27
-      },
-      "weeklySupport": {
-        "low": 60.13,
-        "high": 60.13
-      },
-      "weeklyResistance": {
-        "low": 83.98,
-        "high": 83.98
-      },
-      "distancePct": 0.033250207813792225,
-      "dailyVolumeRatio": 1.008789604336127,
-      "trend": "DOWNTREND",
-      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
-      "broken": false,
-      "near": true,
-      "respected": false,
-      "score": 56,
-      "scoreComplete": true,
-      "marketCap": 35872547652,
-      "fdv": 38509664735,
-      "fdvMcapRatio": 1.0735135153650837,
-      "circulatingSupply": 595703233.7077634,
-      "circulatingPct": 93.15206429043339,
-      "tokenomicsRisk": 0,
-      "updated": 1797674523,
-      "source": "Binance/MEXC + CoinGecko",
-      "rank": 1
-    },
-    {
       "coin": "NEAR",
       "group": "Research",
-      "price": 2.428,
+      "price": 2.42,
       "dailySupport": {
         "low": 2.265,
         "high": 2.265
@@ -100,7 +61,7 @@
         "low": 3.06,
         "high": 3.093
       },
-      "distancePct": 5.230642504118607,
+      "distancePct": 4.917355371900817,
       "dailyVolumeRatio": 0.4049276879984222,
       "trend": "MIXED",
       "signal": "HOLD / MONITOR",
@@ -109,20 +70,20 @@
       "respected": false,
       "score": 48,
       "scoreComplete": true,
-      "marketCap": 3191495726,
-      "fdv": 3191495804,
-      "fdvMcapRatio": 1.0000000244399512,
-      "circulatingSupply": 1314782341.0,
-      "circulatingPct": 99.99999756613714,
+      "marketCap": 3181074799,
+      "fdv": 3181074843,
+      "fdvMcapRatio": 1.000000013831803,
+      "circulatingSupply": 1314782337.0,
+      "circulatingPct": 99.99999863095212,
       "tokenomicsRisk": 0,
-      "updated": 1797674526,
+      "updated": 1797677039,
       "source": "Binance/MEXC + CoinGecko",
-      "rank": 2
+      "rank": 1
     },
     {
       "coin": "POL",
       "group": "Watch",
-      "price": 0.06077,
+      "price": 0.06033,
       "dailySupport": {
         "low": 0.05532,
         "high": 0.05532
@@ -136,7 +97,7 @@
         "low": 0.08547,
         "high": 0.08547
       },
-      "distancePct": 8.968240908342926,
+      "distancePct": 8.304326205867728,
       "dailyVolumeRatio": 1.4482728001716851,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -145,61 +106,58 @@
       "respected": false,
       "score": 47,
       "scoreComplete": true,
-      "marketCap": 648130594,
-      "fdv": 648130594,
+      "marketCap": 643292739,
+      "fdv": 643292739,
       "fdvMcapRatio": 1.0,
       "circulatingSupply": 10670052360.351196,
       "circulatingPct": 100.0,
       "tokenomicsRisk": 0,
-      "updated": 1797674526,
+      "updated": 1797677039,
+      "source": "Binance/MEXC + CoinGecko",
+      "rank": 2
+    },
+    {
+      "coin": "OP",
+      "group": "Watch",
+      "price": 0.0653,
+      "dailySupport": {
+        "low": 0.0642,
+        "high": 0.0648
+      },
+      "dailyResistance": {
+        "low": 0.0752,
+        "high": 0.0759
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.1235,
+        "high": 0.1235
+      },
+      "distancePct": 0.7656967840735076,
+      "dailyVolumeRatio": 1.0,
+      "trend": "DOWNTREND",
+      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
+      "broken": false,
+      "near": true,
+      "respected": false,
+      "score": 46,
+      "scoreComplete": true,
+      "marketCap": 149969757,
+      "fdv": 281178334,
+      "fdvMcapRatio": 1.874900244053873,
+      "circulatingSupply": 2290771093.0,
+      "circulatingPct": 53.336170804686844,
+      "tokenomicsRisk": 35,
+      "updated": 1797677039,
       "source": "Binance/MEXC + CoinGecko",
       "rank": 3
     }
   ],
   "coins": [
     {
-      "coin": "SOL",
-      "group": "Owned",
-      "price": 60.15,
-      "dailySupport": {
-        "low": 52.0,
-        "high": 52.0
-      },
-      "dailyResistance": {
-        "low": 63.27,
-        "high": 63.27
-      },
-      "weeklySupport": {
-        "low": 60.13,
-        "high": 60.13
-      },
-      "weeklyResistance": {
-        "low": 83.98,
-        "high": 83.98
-      },
-      "distancePct": 0.033250207813792225,
-      "dailyVolumeRatio": 1.008789604336127,
-      "trend": "DOWNTREND",
-      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
-      "broken": false,
-      "near": true,
-      "respected": false,
-      "score": 56,
-      "scoreComplete": true,
-      "marketCap": 35872547652,
-      "fdv": 38509664735,
-      "fdvMcapRatio": 1.0735135153650837,
-      "circulatingSupply": 595703233.7077634,
-      "circulatingPct": 93.15206429043339,
-      "tokenomicsRisk": 0,
-      "updated": 1797674523,
-      "source": "Binance/MEXC + CoinGecko",
-      "rank": 1
-    },
-    {
       "coin": "NEAR",
       "group": "Research",
-      "price": 2.428,
+      "price": 2.42,
       "dailySupport": {
         "low": 2.265,
         "high": 2.265
@@ -216,7 +174,7 @@
         "low": 3.06,
         "high": 3.093
       },
-      "distancePct": 5.230642504118607,
+      "distancePct": 4.917355371900817,
       "dailyVolumeRatio": 0.4049276879984222,
       "trend": "MIXED",
       "signal": "HOLD / MONITOR",
@@ -225,20 +183,20 @@
       "respected": false,
       "score": 48,
       "scoreComplete": true,
-      "marketCap": 3191495726,
-      "fdv": 3191495804,
-      "fdvMcapRatio": 1.0000000244399512,
-      "circulatingSupply": 1314782341.0,
-      "circulatingPct": 99.99999756613714,
+      "marketCap": 3181074799,
+      "fdv": 3181074843,
+      "fdvMcapRatio": 1.000000013831803,
+      "circulatingSupply": 1314782337.0,
+      "circulatingPct": 99.99999863095212,
       "tokenomicsRisk": 0,
-      "updated": 1797674526,
+      "updated": 1797677039,
       "source": "Binance/MEXC + CoinGecko",
-      "rank": 2
+      "rank": 1
     },
     {
       "coin": "POL",
       "group": "Watch",
-      "price": 0.06077,
+      "price": 0.06033,
       "dailySupport": {
         "low": 0.05532,
         "high": 0.05532
@@ -252,7 +210,7 @@
         "low": 0.08547,
         "high": 0.08547
       },
-      "distancePct": 8.968240908342926,
+      "distancePct": 8.304326205867728,
       "dailyVolumeRatio": 1.4482728001716851,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -261,20 +219,56 @@
       "respected": false,
       "score": 47,
       "scoreComplete": true,
-      "marketCap": 648130594,
-      "fdv": 648130594,
+      "marketCap": 643292739,
+      "fdv": 643292739,
       "fdvMcapRatio": 1.0,
       "circulatingSupply": 10670052360.351196,
       "circulatingPct": 100.0,
       "tokenomicsRisk": 0,
-      "updated": 1797674526,
+      "updated": 1797677039,
+      "source": "Binance/MEXC + CoinGecko",
+      "rank": 2
+    },
+    {
+      "coin": "OP",
+      "group": "Watch",
+      "price": 0.0653,
+      "dailySupport": {
+        "low": 0.0642,
+        "high": 0.0648
+      },
+      "dailyResistance": {
+        "low": 0.0752,
+        "high": 0.0759
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 0.1235,
+        "high": 0.1235
+      },
+      "distancePct": 0.7656967840735076,
+      "dailyVolumeRatio": 1.0,
+      "trend": "DOWNTREND",
+      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
+      "broken": false,
+      "near": true,
+      "respected": false,
+      "score": 46,
+      "scoreComplete": true,
+      "marketCap": 149969757,
+      "fdv": 281178334,
+      "fdvMcapRatio": 1.874900244053873,
+      "circulatingSupply": 2290771093.0,
+      "circulatingPct": 53.336170804686844,
+      "tokenomicsRisk": 35,
+      "updated": 1797677039,
       "source": "Binance/MEXC + CoinGecko",
       "rank": 3
     },
     {
       "coin": "AVAX",
       "group": "Research",
-      "price": 6.182,
+      "price": 6.184,
       "dailySupport": {
         "low": 6.015,
         "high": 6.015
@@ -291,7 +285,7 @@
         "low": 7.115,
         "high": 7.115
       },
-      "distancePct": 2.296991264962801,
+      "distancePct": 2.3285899094437275,
       "dailyVolumeRatio": 1.1990569484676898,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -300,19 +294,19 @@
       "respected": false,
       "score": 44,
       "scoreComplete": true,
-      "marketCap": 2763158038,
-      "fdv": 2917699819,
-      "fdvMcapRatio": 1.0559294035573366,
+      "marketCap": 2765205980,
+      "fdv": 2919862210,
+      "fdvMcapRatio": 1.055929370585261,
       "circulatingSupply": 447026134.93943095,
       "circulatingPct": 62.08696318603207,
       "tokenomicsRisk": 10,
-      "updated": 1797674526,
+      "updated": 1797677039,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "BIO",
       "group": "Low-cap research",
-      "price": 0.01357,
+      "price": 0.01359,
       "dailySupport": {
         "low": 0.0102,
         "high": 0.0102
@@ -326,7 +320,7 @@
         "low": 0.0243,
         "high": 0.0243
       },
-      "distancePct": 24.834193072955046,
+      "distancePct": 24.944812362030895,
       "dailyVolumeRatio": 1.657418600042907,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -335,19 +329,19 @@
       "respected": false,
       "score": 44,
       "scoreComplete": true,
-      "marketCap": 29140709,
-      "fdv": 45102956,
-      "fdvMcapRatio": 1.547764537918415,
+      "marketCap": 29179941,
+      "fdv": 45163678,
+      "fdvMcapRatio": 1.5477645414019172,
       "circulatingSupply": 2145029070.25,
       "circulatingPct": 64.60930934487952,
       "tokenomicsRisk": 25,
-      "updated": 1797674531,
+      "updated": 1797677043,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "HBAR",
       "group": "Watch",
-      "price": 0.04902,
+      "price": 0.04891,
       "dailySupport": {
         "low": 0.04803,
         "high": 0.04859
@@ -361,7 +355,7 @@
         "low": 0.08687,
         "high": 0.08687
       },
-      "distancePct": 0.87719298245614,
+      "distancePct": 0.6542629319157653,
       "dailyVolumeRatio": 1.1558986946409004,
       "trend": "DOWNTREND",
       "signal": "NO BUY · SUPPORT BROKEN",
@@ -370,19 +364,19 @@
       "respected": false,
       "score": 42,
       "scoreComplete": true,
-      "marketCap": 2174595829,
-      "fdv": 2451668519,
-      "fdvMcapRatio": 1.1274134192225567,
+      "marketCap": 2167714906,
+      "fdv": 2443910874,
+      "fdvMcapRatio": 1.1274134191888054,
       "circulatingSupply": 44349303584.31353,
       "circulatingPct": 88.69860716862706,
       "tokenomicsRisk": 0,
-      "updated": 1797674524,
+      "updated": 1797677038,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "BTC",
       "group": "Core",
-      "price": 47008.98,
+      "price": 47025.1,
       "dailySupport": {
         "low": 40832.87,
         "high": 40832.87
@@ -396,7 +390,7 @@
         "low": 66956.15,
         "high": 66956.15
       },
-      "distancePct": 13.138149349337084,
+      "distancePct": 13.167925214406766,
       "dailyVolumeRatio": 0.9153227619281517,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -405,19 +399,54 @@
       "respected": false,
       "score": 41,
       "scoreComplete": true,
-      "marketCap": 946569086330,
-      "fdv": 946569086330,
+      "marketCap": 946371815764,
+      "fdv": 946371815764,
       "fdvMcapRatio": 1.0,
       "circulatingSupply": 20124390.625,
       "circulatingPct": 95.83043154761904,
       "tokenomicsRisk": 0,
-      "updated": 1797674523,
+      "updated": 1797677037,
+      "source": "Binance/MEXC + CoinGecko"
+    },
+    {
+      "coin": "SOL",
+      "group": "Owned",
+      "price": 60.04,
+      "dailySupport": {
+        "low": 52.0,
+        "high": 52.0
+      },
+      "dailyResistance": {
+        "low": 63.27,
+        "high": 63.27
+      },
+      "weeklySupport": null,
+      "weeklyResistance": {
+        "low": 83.98,
+        "high": 83.98
+      },
+      "distancePct": 13.391072618254496,
+      "dailyVolumeRatio": 1.008789604336127,
+      "trend": "DOWNTREND",
+      "signal": "HOLD / MONITOR",
+      "broken": false,
+      "near": false,
+      "respected": false,
+      "score": 41,
+      "scoreComplete": true,
+      "marketCap": 35764402477,
+      "fdv": 38393569126,
+      "fdvMcapRatio": 1.0735135069204864,
+      "circulatingSupply": 595703231.8780935,
+      "circulatingPct": 93.15206502296807,
+      "tokenomicsRisk": 0,
+      "updated": 1797677037,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "RENDER",
       "group": "Watch",
-      "price": 1.095,
+      "price": 1.093,
       "dailySupport": {
         "low": 0.945,
         "high": 0.945
@@ -434,7 +463,7 @@
         "low": 1.637,
         "high": 1.637
       },
-      "distancePct": 13.698630136986303,
+      "distancePct": 13.540713632204943,
       "dailyVolumeRatio": 0.8712859312062161,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -443,19 +472,19 @@
       "respected": false,
       "score": 41,
       "scoreComplete": true,
-      "marketCap": 609201687,
-      "fdv": 615405999,
-      "fdvMcapRatio": 1.010184331613645,
+      "marketCap": 608118922,
+      "fdv": 614312207,
+      "fdvMcapRatio": 1.0101843320047192,
       "circulatingSupply": 556516218.9903831,
       "circulatingPct": 86.39292244822998,
       "tokenomicsRisk": 0,
-      "updated": 1797674524,
+      "updated": 1797677038,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "CGPT",
       "group": "Watch",
-      "price": 0.01116,
+      "price": 0.01101,
       "dailySupport": {
         "low": 0.00963,
         "high": 0.00963
@@ -469,7 +498,7 @@
         "low": 0.02445,
         "high": 0.02445
       },
-      "distancePct": 13.70967741935484,
+      "distancePct": 12.534059945504094,
       "dailyVolumeRatio": 0.9162141236216511,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -478,19 +507,19 @@
       "respected": false,
       "score": 41,
       "scoreComplete": true,
-      "marketCap": 10455367,
-      "fdv": 11180385,
-      "fdvMcapRatio": 1.0693440985859224,
+      "marketCap": 10305879,
+      "fdv": 11020531,
+      "fdvMcapRatio": 1.0693441093185745,
       "circulatingSupply": 933062615.9918349,
       "circulatingPct": 93.3062615991835,
       "tokenomicsRisk": 0,
-      "updated": 1797674526,
+      "updated": 1797677039,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "ATOM",
       "group": "Research",
-      "price": 0.995,
+      "price": 0.993,
       "dailySupport": {
         "low": 0.875,
         "high": 0.875
@@ -507,7 +536,7 @@
         "low": 1.721,
         "high": 1.721
       },
-      "distancePct": 12.060301507537687,
+      "distancePct": 11.883182275931519,
       "dailyVolumeRatio": 0.8100008196492249,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -516,19 +545,19 @@
       "respected": false,
       "score": 41,
       "scoreComplete": true,
-      "marketCap": 545409853,
-      "fdv": 545409853,
+      "marketCap": 543853669,
+      "fdv": 543853669,
       "fdvMcapRatio": 1.0,
-      "circulatingSupply": 548054028.989802,
+      "circulatingSupply": 548057777.300487,
       "circulatingPct": 100.0,
       "tokenomicsRisk": 0,
-      "updated": 1797674528,
+      "updated": 1797677041,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "FIL",
       "group": "Low-cap research",
-      "price": 0.4711,
+      "price": 0.4679,
       "dailySupport": {
         "low": 0.3669,
         "high": 0.3669
@@ -545,7 +574,7 @@
         "low": 0.8595,
         "high": 0.8595
       },
-      "distancePct": 22.11844618976863,
+      "distancePct": 21.585808933532803,
       "dailyVolumeRatio": 2.3218663950066594,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -554,19 +583,19 @@
       "respected": false,
       "score": 40,
       "scoreComplete": true,
-      "marketCap": 405257490,
-      "fdv": 923006541,
-      "fdvMcapRatio": 2.2775804612519313,
-      "circulatingSupply": 859151001.0,
-      "circulatingPct": 43.90624248344747,
+      "marketCap": 402006886,
+      "fdv": 915599444,
+      "fdvMcapRatio": 2.27757154388644,
+      "circulatingSupply": 859154350.0,
+      "circulatingPct": 43.90641441681412,
       "tokenomicsRisk": 50,
-      "updated": 1797674528,
+      "updated": 1797677041,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "ETH",
       "group": "Core",
-      "price": 1565.94,
+      "price": 1565.13,
       "dailySupport": {
         "low": 1538.0,
         "high": 1538.0
@@ -583,7 +612,7 @@
         "low": 1981.24,
         "high": 1981.24
       },
-      "distancePct": 1.7842318351916453,
+      "distancePct": 1.7334023371860554,
       "dailyVolumeRatio": 1.0080643102567552,
       "trend": "DOWNTREND",
       "signal": "NO BUY · SUPPORT BROKEN",
@@ -592,22 +621,22 @@
       "respected": false,
       "score": 36,
       "scoreComplete": true,
-      "marketCap": 191690195776,
-      "fdv": 191690195776,
+      "marketCap": 191487445538,
+      "fdv": 191487445538,
       "fdvMcapRatio": 1.0,
       "circulatingSupply": 122317330.21718603,
       "circulatingPct": 100.0,
       "tokenomicsRisk": 0,
-      "updated": 1797674523,
+      "updated": 1797677037,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "ADA",
       "group": "Owned",
-      "price": 0.1358,
+      "price": 0.1355,
       "dailySupport": {
-        "low": 0.1356,
-        "high": 0.1356
+        "low": 0.1333,
+        "high": 0.1333
       },
       "dailyResistance": {
         "low": 0.1525,
@@ -618,28 +647,28 @@
         "low": 0.2,
         "high": 0.2
       },
-      "distancePct": 0.14727540500736797,
+      "distancePct": 1.623616236162367,
       "dailyVolumeRatio": 0.9079908442951883,
       "trend": "DOWNTREND",
       "signal": "NO BUY · SUPPORT BROKEN",
       "broken": true,
-      "near": true,
+      "near": false,
       "respected": false,
       "score": 36,
       "scoreComplete": true,
-      "marketCap": 5107129258,
-      "fdv": 6110729439,
-      "fdvMcapRatio": 1.196509649609499,
+      "marketCap": 5098555105,
+      "fdv": 6100470382,
+      "fdvMcapRatio": 1.1965096495706111,
       "circulatingSupply": 37609391629.82664,
       "circulatingPct": 83.5764258440592,
       "tokenomicsRisk": 0,
-      "updated": 1797674523,
+      "updated": 1797677037,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "TIA",
       "group": "Owned/watch",
-      "price": 0.2582,
+      "price": 0.2558,
       "dailySupport": {
         "low": 0.201,
         "high": 0.201
@@ -656,7 +685,7 @@
         "low": 0.3876,
         "high": 0.3876
       },
-      "distancePct": 9.75987606506583,
+      "distancePct": 8.91321344800626,
       "dailyVolumeRatio": 0.4962288970484791,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -665,13 +694,13 @@
       "respected": false,
       "score": 35,
       "scoreComplete": true,
-      "marketCap": 258753891,
-      "fdv": 306286686,
-      "fdvMcapRatio": 1.183698860783508,
+      "marketCap": 256260445,
+      "fdv": 303335196,
+      "fdvMcapRatio": 1.1836988576211986,
       "circulatingSupply": 1000292764.291233,
       "circulatingPct": 84.48094654954123,
       "tokenomicsRisk": 0,
-      "updated": 1797674524,
+      "updated": 1797677038,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
@@ -700,19 +729,19 @@
       "respected": false,
       "score": 35,
       "scoreComplete": true,
-      "marketCap": 1025464825,
-      "fdv": 1025464825,
+      "marketCap": 1022163773,
+      "fdv": 1022163773,
       "fdvMcapRatio": 1.0,
-      "circulatingSupply": 1717402856.9702976,
-      "circulatingPct": 81.78108842715702,
+      "circulatingSupply": 1717406685.2687953,
+      "circulatingPct": 81.78127072708548,
       "tokenomicsRisk": 0,
-      "updated": 1797674524,
+      "updated": 1797677038,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "AAVE",
       "group": "Research",
-      "price": 96.29,
+      "price": 96.52,
       "dailySupport": {
         "low": 91.09,
         "high": 91.09
@@ -729,7 +758,7 @@
         "low": 102.22,
         "high": 102.54
       },
-      "distancePct": 4.195658946931151,
+      "distancePct": 4.423953584749271,
       "dailyVolumeRatio": 0.6643130436626496,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -738,19 +767,19 @@
       "respected": false,
       "score": 35,
       "scoreComplete": true,
-      "marketCap": 1486098101,
-      "fdv": 1539318333,
-      "fdvMcapRatio": 1.0358120584126902,
-      "circulatingSupply": 15446817.663224058,
-      "circulatingPct": 96.54261039515036,
+      "marketCap": 1489405436,
+      "fdv": 1542744111,
+      "fdvMcapRatio": 1.03581205876571,
+      "circulatingSupply": 15446817.664666602,
+      "circulatingPct": 96.54261040416627,
       "tokenomicsRisk": 0,
-      "updated": 1797674526,
+      "updated": 1797677039,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "INJ",
       "group": "Research",
-      "price": 5.059,
+      "price": 5.053,
       "dailySupport": {
         "low": 4.654,
         "high": 4.654
@@ -767,7 +796,7 @@
         "low": 5.49,
         "high": 5.49
       },
-      "distancePct": 8.00553469065033,
+      "distancePct": 7.896299228181279,
       "dailyVolumeRatio": 0.6340388155826696,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -776,13 +805,13 @@
       "respected": false,
       "score": 35,
       "scoreComplete": true,
-      "marketCap": 505683277,
-      "fdv": 505683277,
+      "marketCap": 505204324,
+      "fdv": 505204324,
       "fdvMcapRatio": 1.0,
       "circulatingSupply": 100000000.0,
       "circulatingPct": 100.0,
       "tokenomicsRisk": 0,
-      "updated": 1797674526,
+      "updated": 1797677039,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
@@ -814,13 +843,13 @@
       "respected": false,
       "score": 35,
       "scoreComplete": true,
-      "marketCap": 26883413026,
-      "fdv": 26883996929,
-      "fdvMcapRatio": 1.0000217198240207,
+      "marketCap": 26871522087,
+      "fdv": 26872119542,
+      "fdvMcapRatio": 1.0000222337610079,
       "circulatingSupply": 95093463977.06955,
-      "circulatingPct": 99.99782806690294,
+      "circulatingPct": 99.99777667319243,
       "tokenomicsRisk": 0,
-      "updated": 1797674528,
+      "updated": 1797677041,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
@@ -852,19 +881,19 @@
       "respected": false,
       "score": 35,
       "scoreComplete": true,
-      "marketCap": 37562281,
-      "fdv": 37562281,
+      "marketCap": 38173205,
+      "fdv": 38173205,
       "fdvMcapRatio": 1.0,
-      "circulatingSupply": 208864140.07279584,
-      "circulatingPct": 93.66104935999815,
+      "circulatingSupply": 208864129.2448312,
+      "circulatingPct": 93.66104450440861,
       "tokenomicsRisk": 0,
-      "updated": 1797674529,
+      "updated": 1797677042,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "PHA",
       "group": "Low-cap research",
-      "price": 0.0248,
+      "price": 0.0246,
       "dailySupport": {
         "low": 0.0236,
         "high": 0.0236
@@ -881,7 +910,7 @@
         "low": 0.027,
         "high": 0.027
       },
-      "distancePct": 4.838709677419354,
+      "distancePct": 4.065040650406507,
       "dailyVolumeRatio": 0.6380075737651182,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -890,19 +919,19 @@
       "respected": false,
       "score": 35,
       "scoreComplete": true,
-      "marketCap": 21675551,
-      "fdv": 24637996,
-      "fdvMcapRatio": 1.1366721888638494,
-      "circulatingSupply": 879761129.6734636,
-      "circulatingPct": 87.97611296734635,
+      "marketCap": 21582643,
+      "fdv": 24532376,
+      "fdvMcapRatio": 1.1366715374016056,
+      "circulatingSupply": 879761636.9122331,
+      "circulatingPct": 87.9761636912233,
       "tokenomicsRisk": 0,
-      "updated": 1797674531,
+      "updated": 1797677042,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "XRP",
       "group": "Owned",
-      "price": 0.796,
+      "price": 0.7968,
       "dailySupport": {
         "low": 0.6461,
         "high": 0.6461
@@ -916,7 +945,7 @@
         "low": 1.51,
         "high": 1.51
       },
-      "distancePct": 18.83165829145729,
+      "distancePct": 18.91315261044176,
       "dailyVolumeRatio": 0.8909859506483673,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -925,19 +954,19 @@
       "respected": false,
       "score": 34,
       "scoreComplete": true,
-      "marketCap": 50762318072,
-      "fdv": 79619872888,
-      "fdvMcapRatio": 1.5684837870301582,
+      "marketCap": 50793039979,
+      "fdv": 79668059700,
+      "fdvMcapRatio": 1.5684837870097588,
       "circulatingSupply": 63746614746.0,
       "circulatingPct": 63.746614746,
       "tokenomicsRisk": 25,
-      "updated": 1797674523,
+      "updated": 1797677037,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "UNI",
       "group": "Research",
-      "price": 4.437,
+      "price": 4.479,
       "dailySupport": {
         "low": 4.365,
         "high": 4.365
@@ -954,7 +983,7 @@
         "low": 4.577,
         "high": 4.577
       },
-      "distancePct": 1.622718052738338,
+      "distancePct": 2.545210984594773,
       "dailyVolumeRatio": 0.9548839799855868,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -963,19 +992,19 @@
       "respected": false,
       "score": 34,
       "scoreComplete": true,
-      "marketCap": 2687106439,
-      "fdv": 3921675080,
-      "fdvMcapRatio": 1.4594416592814394,
-      "circulatingSupply": 605701785.383995,
-      "circulatingPct": 60.57017853839951,
+      "marketCap": 2712432062,
+      "fdv": 3958652810,
+      "fdvMcapRatio": 1.4594477279114244,
+      "circulatingSupply": 605693785.383995,
+      "circulatingPct": 60.56937853839951,
       "tokenomicsRisk": 25,
-      "updated": 1797674526,
+      "updated": 1797677039,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "CELR",
       "group": "Low-cap research",
-      "price": 0.001599,
+      "price": 0.001591,
       "dailySupport": {
         "low": 0.001377,
         "high": 0.001377
@@ -992,7 +1021,7 @@
         "low": 0.002548,
         "high": 0.002548
       },
-      "distancePct": 9.568480300187613,
+      "distancePct": 9.113764927718412,
       "dailyVolumeRatio": 1.08973105960813,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -1001,19 +1030,19 @@
       "respected": false,
       "score": 34,
       "scoreComplete": true,
-      "marketCap": 12648417,
-      "fdv": 15975419,
-      "fdvMcapRatio": 1.2630370266887943,
+      "marketCap": 12618416,
+      "fdv": 15937528,
+      "fdvMcapRatio": 1.2630371355644006,
       "circulatingSupply": 7917424106.9911995,
       "circulatingPct": 79.174241069912,
       "tokenomicsRisk": 25,
-      "updated": 1797674530,
+      "updated": 1797677042,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "BNB",
       "group": "Core",
-      "price": 455.5,
+      "price": 455.6,
       "dailySupport": {
         "low": 398.65,
         "high": 398.65
@@ -1027,7 +1056,7 @@
         "low": 644.88,
         "high": 644.88
       },
-      "distancePct": 12.480790340285406,
+      "distancePct": 12.500000000000009,
       "dailyVolumeRatio": 0.6971595062783091,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -1036,19 +1065,57 @@
       "respected": false,
       "score": 32,
       "scoreComplete": true,
-      "marketCap": 59919878785,
-      "fdv": 59919878785,
+      "marketCap": 59901710207,
+      "fdv": 59901710207,
       "fdvMcapRatio": 1.0,
-      "circulatingSupply": 131508243.75,
-      "circulatingPct": 65.75412187500001,
+      "circulatingSupply": 131508242.56,
+      "circulatingPct": 65.75412127999999,
       "tokenomicsRisk": 10,
-      "updated": 1797674523,
+      "updated": 1797677037,
+      "source": "Binance/MEXC + CoinGecko"
+    },
+    {
+      "coin": "JUP",
+      "group": "Research",
+      "price": 0.2039,
+      "dailySupport": {
+        "low": 0.201,
+        "high": 0.201
+      },
+      "dailyResistance": {
+        "low": 0.211,
+        "high": 0.211
+      },
+      "weeklySupport": {
+        "low": 0.1695,
+        "high": 0.1695
+      },
+      "weeklyResistance": {
+        "low": 0.2446,
+        "high": 0.2446
+      },
+      "distancePct": 1.4222658165767466,
+      "dailyVolumeRatio": 0.5258943303588515,
+      "trend": "DOWNTREND",
+      "signal": "NEAR SUPPORT · WAIT CONFIRMATION",
+      "broken": false,
+      "near": true,
+      "respected": false,
+      "score": 32,
+      "scoreComplete": true,
+      "marketCap": 677357994,
+      "fdv": 1400170245,
+      "fdvMcapRatio": 2.067105219695687,
+      "circulatingSupply": 3319369204.37,
+      "circulatingPct": 33.193692043700004,
+      "tokenomicsRisk": 60,
+      "updated": 1797677041,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "DUSK",
       "group": "Low-cap research",
-      "price": 0.0582,
+      "price": 0.0585,
       "dailySupport": {
         "low": 0.0533,
         "high": 0.0533
@@ -1065,7 +1132,7 @@
         "low": 0.0703,
         "high": 0.0703
       },
-      "distancePct": 3.780068728522338,
+      "distancePct": 4.273504273504277,
       "dailyVolumeRatio": 0.46494476707148363,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -1074,54 +1141,19 @@
       "respected": false,
       "score": 32,
       "scoreComplete": true,
-      "marketCap": 36052298,
-      "fdv": 36052298,
+      "marketCap": 36251464,
+      "fdv": 36251464,
       "fdvMcapRatio": 1.0,
-      "circulatingSupply": 620345111.9926434,
-      "circulatingPct": 62.03451119926433,
+      "circulatingSupply": 620349381.1770675,
+      "circulatingPct": 62.03493811770675,
       "tokenomicsRisk": 10,
-      "updated": 1797674529,
-      "source": "Binance/MEXC + CoinGecko"
-    },
-    {
-      "coin": "OP",
-      "group": "Watch",
-      "price": 0.0658,
-      "dailySupport": {
-        "low": 0.0642,
-        "high": 0.0648
-      },
-      "dailyResistance": {
-        "low": 0.0752,
-        "high": 0.0759
-      },
-      "weeklySupport": null,
-      "weeklyResistance": {
-        "low": 0.1235,
-        "high": 0.1235
-      },
-      "distancePct": 1.5197568389057765,
-      "dailyVolumeRatio": 1.0,
-      "trend": "DOWNTREND",
-      "signal": "HOLD / MONITOR",
-      "broken": false,
-      "near": false,
-      "respected": false,
-      "score": 30,
-      "scoreComplete": true,
-      "marketCap": 150893448,
-      "fdv": 282910163,
-      "fdvMcapRatio": 1.8749002474911967,
-      "circulatingSupply": 2290771093.0,
-      "circulatingPct": 53.336170804686844,
-      "tokenomicsRisk": 35,
-      "updated": 1797674526,
+      "updated": 1797677042,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "LTC",
       "group": "Research",
-      "price": 43.58,
+      "price": 43.62,
       "dailySupport": {
         "low": 43.39,
         "high": 43.39
@@ -1138,7 +1170,7 @@
         "low": 48.28,
         "high": 48.28
       },
-      "distancePct": 0.43597980725102736,
+      "distancePct": 0.5272810637322257,
       "dailyVolumeRatio": 0.7180082569130789,
       "trend": "DOWNTREND",
       "signal": "NO BUY · SUPPORT BROKEN",
@@ -1147,19 +1179,19 @@
       "respected": false,
       "score": 30,
       "scoreComplete": true,
-      "marketCap": 3391745260,
-      "fdv": 3391763209,
-      "fdvMcapRatio": 1.0000052919658242,
+      "marketCap": 3399814214,
+      "fdv": 3399837113,
+      "fdvMcapRatio": 1.0000067353680404,
       "circulatingSupply": 77948300.33496404,
       "circulatingPct": 92.79559563686195,
       "tokenomicsRisk": 0,
-      "updated": 1797674528,
+      "updated": 1797677041,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "AR",
       "group": "Low-cap research",
-      "price": 2.148,
+      "price": 2.164,
       "dailySupport": {
         "low": 2.109,
         "high": 2.109
@@ -1176,7 +1208,7 @@
         "low": 2.31,
         "high": 2.31
       },
-      "distancePct": 1.8156424581005655,
+      "distancePct": 2.5415896487985283,
       "dailyVolumeRatio": 0.557917679380488,
       "trend": "DOWNTREND",
       "signal": "NO BUY · SUPPORT BROKEN",
@@ -1185,19 +1217,19 @@
       "respected": false,
       "score": 30,
       "scoreComplete": true,
-      "marketCap": 141233350,
-      "fdv": 141233350,
+      "marketCap": 141626408,
+      "fdv": 141626408,
       "fdvMcapRatio": 1.0,
       "circulatingSupply": 65652466.0,
       "circulatingPct": 99.47343333333333,
       "tokenomicsRisk": 0,
-      "updated": 1797674528,
+      "updated": 1797677041,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "LINK",
       "group": "Owned/watch",
-      "price": 8.003,
+      "price": 8.025,
       "dailySupport": {
         "low": 7.972,
         "high": 7.972
@@ -1214,7 +1246,7 @@
         "low": 9.87,
         "high": 9.87
       },
-      "distancePct": 0.3873547419717568,
+      "distancePct": 0.6604361370716503,
       "dailyVolumeRatio": 1.0,
       "trend": "DOWNTREND",
       "signal": "NO BUY · SUPPORT BROKEN",
@@ -1223,19 +1255,19 @@
       "respected": false,
       "score": 28,
       "scoreComplete": true,
-      "marketCap": 6226097403,
-      "fdv": 8001667702,
-      "fdvMcapRatio": 1.285181901931771,
+      "marketCap": 6245295923,
+      "fdv": 8026341294,
+      "fdvMcapRatio": 1.285181902180298,
       "circulatingSupply": 778099970.424884,
       "circulatingPct": 77.8099970424884,
       "tokenomicsRisk": 25,
-      "updated": 1797674523,
+      "updated": 1797677037,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "ARB",
       "group": "Watch",
-      "price": 0.1118,
+      "price": 0.1116,
       "dailySupport": {
         "low": 0.1059,
         "high": 0.1059
@@ -1252,7 +1284,7 @@
         "low": 0.1369,
         "high": 0.1369
       },
-      "distancePct": 5.27728085867621,
+      "distancePct": 5.10752688172044,
       "dailyVolumeRatio": 0.6890997170491824,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -1261,19 +1293,19 @@
       "respected": false,
       "score": 28,
       "scoreComplete": true,
-      "marketCap": 805550005,
-      "fdv": 1118016800,
-      "fdvMcapRatio": 1.3878924871957514,
+      "marketCap": 804262170,
+      "fdv": 1116229423,
+      "fdvMcapRatio": 1.3878924866004825,
       "circulatingSupply": 7205169062.0,
       "circulatingPct": 72.05169062,
       "tokenomicsRisk": 25,
-      "updated": 1797674524,
+      "updated": 1797677038,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "PARTI",
       "group": "Owned/watch",
-      "price": 0.0307,
+      "price": 0.0303,
       "dailySupport": {
         "low": 0.0282,
         "high": 0.0282
@@ -1290,7 +1322,7 @@
         "low": 0.0644,
         "high": 0.0644
       },
-      "distancePct": 8.14332247557004,
+      "distancePct": 6.930693069306934,
       "dailyVolumeRatio": 1.3950235596487723,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -1299,13 +1331,13 @@
       "respected": false,
       "score": 26,
       "scoreComplete": true,
-      "marketCap": 7147570,
-      "fdv": 30676267,
-      "fdvMcapRatio": 4.291845620259752,
+      "marketCap": 7062844,
+      "fdv": 30312634,
+      "fdvMcapRatio": 4.291845324631267,
       "circulatingSupply": 233000000.0,
       "circulatingPct": 23.3,
       "tokenomicsRisk": 70,
-      "updated": 1797674524,
+      "updated": 1797677038,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
@@ -1343,13 +1375,13 @@
       "circulatingSupply": null,
       "circulatingPct": null,
       "tokenomicsRisk": null,
-      "updated": 1797674528,
+      "updated": 1797677041,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "TAO",
       "group": "Owned",
-      "price": 180.5,
+      "price": 179.6,
       "dailySupport": {
         "low": 175.7,
         "high": 177.5
@@ -1366,28 +1398,28 @@
         "low": 215.6,
         "high": 215.6
       },
-      "distancePct": 1.662049861495845,
+      "distancePct": 1.1692650334075694,
       "dailyVolumeRatio": 0.691943114070231,
       "trend": "DOWNTREND",
       "signal": "NO BUY · SUPPORT BROKEN",
       "broken": true,
-      "near": false,
+      "near": true,
       "respected": false,
       "score": 24,
       "scoreComplete": true,
-      "marketCap": 2114948815,
-      "fdv": 2114948815,
+      "marketCap": 2103401949,
+      "fdv": 2103401949,
       "fdvMcapRatio": 1.0,
       "circulatingSupply": 11733079.376417076,
       "circulatingPct": 55.87180655436703,
       "tokenomicsRisk": 20,
-      "updated": 1797674523,
+      "updated": 1797677037,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "SEI",
       "group": "Research",
-      "price": 0.03157,
+      "price": 0.03137,
       "dailySupport": {
         "low": 0.03109,
         "high": 0.03109
@@ -1401,66 +1433,28 @@
         "low": 0.05098,
         "high": 0.05098
       },
-      "distancePct": 1.5204307887234756,
+      "distancePct": 0.8925725215173812,
       "dailyVolumeRatio": 0.45782725218773557,
       "trend": "DOWNTREND",
       "signal": "NO BUY · SUPPORT BROKEN",
       "broken": true,
-      "near": false,
+      "near": true,
       "respected": false,
       "score": 22,
       "scoreComplete": true,
-      "marketCap": 211887058,
-      "fdv": 292176501,
-      "fdvMcapRatio": 1.3789256585930794,
+      "marketCap": 210731564,
+      "fdv": 290583161,
+      "fdvMcapRatio": 1.37892566013509,
       "circulatingSupply": 6716906237.924753,
       "circulatingPct": 67.16906237924753,
       "tokenomicsRisk": 25,
-      "updated": 1797674528,
-      "source": "Binance/MEXC + CoinGecko"
-    },
-    {
-      "coin": "JUP",
-      "group": "Research",
-      "price": 0.2049,
-      "dailySupport": {
-        "low": 0.201,
-        "high": 0.201
-      },
-      "dailyResistance": {
-        "low": 0.211,
-        "high": 0.211
-      },
-      "weeklySupport": {
-        "low": 0.1695,
-        "high": 0.1695
-      },
-      "weeklyResistance": {
-        "low": 0.2446,
-        "high": 0.2446
-      },
-      "distancePct": 1.9033674963396714,
-      "dailyVolumeRatio": 0.5258943303588515,
-      "trend": "DOWNTREND",
-      "signal": "HOLD / MONITOR",
-      "broken": false,
-      "near": false,
-      "respected": false,
-      "score": 17,
-      "scoreComplete": true,
-      "marketCap": 681371710,
-      "fdv": 1408467018,
-      "fdvMcapRatio": 2.06710521926424,
-      "circulatingSupply": 3319369204.37,
-      "circulatingPct": 33.193692043700004,
-      "tokenomicsRisk": 60,
-      "updated": 1797674528,
+      "updated": 1797677041,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "FET",
       "group": "Owned",
-      "price": 0.0922,
+      "price": 0.0906,
       "dailySupport": {
         "low": 0.0867,
         "high": 0.0867
@@ -1474,7 +1468,7 @@
         "low": 0.1845,
         "high": 0.1845
       },
-      "distancePct": 5.965292841648595,
+      "distancePct": 4.304635761589404,
       "dailyVolumeRatio": 0.9053789548212554,
       "trend": "DOWNTREND",
       "signal": "HOLD / MONITOR",
@@ -1489,13 +1483,13 @@
       "circulatingSupply": null,
       "circulatingPct": null,
       "tokenomicsRisk": null,
-      "updated": 1797674524,
+      "updated": 1797677038,
       "source": "Binance/MEXC + CoinGecko"
     },
     {
       "coin": "SUI",
       "group": "Owned",
-      "price": 0.6177,
+      "price": 0.6171,
       "dailySupport": {
         "low": 0.6141,
         "high": 0.6141
@@ -1512,7 +1506,7 @@
         "low": 0.7796,
         "high": 0.7796
       },
-      "distancePct": 0.5828071879553258,
+      "distancePct": 0.4861448711716096,
       "dailyVolumeRatio": 0.772964162269427,
       "trend": "DOWNTREND",
       "signal": "NO BUY · SUPPORT BROKEN",
@@ -1521,13 +1515,13 @@
       "respected": false,
       "score": 15,
       "scoreComplete": true,
-      "marketCap": 2574271228,
-      "fdv": 6188686659,
-      "fdvMcapRatio": 2.404053850925455,
+      "marketCap": 2565585937,
+      "fdv": 6167806751,
+      "fdvMcapRatio": 2.4040538506428524,
       "circulatingSupply": 4159640598.620363,
       "circulatingPct": 41.596405986203635,
       "tokenomicsRisk": 50,
-      "updated": 1797674524,
+      "updated": 1797677038,
       "source": "Binance/MEXC + CoinGecko"
     }
   ]
