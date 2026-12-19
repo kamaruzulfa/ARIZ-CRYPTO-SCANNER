@@ -1,11 +1,5 @@
 {
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LINK": {
+  "SOL": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -29,6 +23,18 @@
     "broken": false,
     "scoreEligible": false
   },
+  "OP": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "HBAR": {
     "near": true,
     "respected": false,
@@ -36,12 +42,6 @@
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SOL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -78,13 +78,13 @@
     "scoreEligible": false
   },
   "ETH": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
   },
   "ADA": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -155,12 +155,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "LTC": {
     "near": true,
     "respected": false,
@@ -169,6 +163,12 @@
   },
   "AR": {
     "near": false,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "LINK": {
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
