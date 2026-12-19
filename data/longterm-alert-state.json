@@ -41,12 +41,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ADA": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "RENDER": {
     "near": false,
     "respected": false,
@@ -72,6 +66,12 @@
     "scoreEligible": false
   },
   "ETH": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "ADA": {
     "near": true,
     "respected": false,
     "broken": true,
