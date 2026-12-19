@@ -11,12 +11,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "HBAR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "POL": {
     "near": false,
     "respected": false,
@@ -27,6 +21,12 @@
     "near": false,
     "respected": false,
     "broken": false,
+    "scoreEligible": false
+  },
+  "HBAR": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "BTC": {
