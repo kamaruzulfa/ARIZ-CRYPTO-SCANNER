@@ -1,4 +1,10 @@
 {
+  "AVAX": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "SOL": {
     "near": true,
     "respected": false,
@@ -23,8 +29,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": false,
+  "OP": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -156,12 +162,6 @@
     "scoreEligible": false
   },
   "DUSK": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "OP": {
     "near": false,
     "respected": false,
     "broken": false,
