@@ -1,4 +1,10 @@
 {
+  "SOL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "NEAR": {
     "near": false,
     "respected": false,
@@ -36,12 +42,6 @@
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SOL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -192,7 +192,7 @@
     "scoreEligible": false
   },
   "TAO": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
