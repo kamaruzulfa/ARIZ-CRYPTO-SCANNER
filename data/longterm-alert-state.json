@@ -1,4 +1,10 @@
 {
+  "SOL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "NEAR": {
     "near": false,
     "respected": false,
@@ -7,12 +13,6 @@
   },
   "POL": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "OP": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -30,12 +30,6 @@
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SOL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -155,6 +149,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "OP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "LTC": {
     "near": true,
     "respected": false,
@@ -192,7 +192,7 @@
     "scoreEligible": false
   },
   "TAO": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -201,12 +201,6 @@
     "near": true,
     "respected": false,
     "broken": true,
-    "scoreEligible": false
-  },
-  "SUI": {
-    "near": false,
-    "respected": false,
-    "broken": false,
     "scoreEligible": false
   },
   "JUP": {
@@ -219,6 +213,12 @@
     "near": false,
     "respected": false,
     "broken": false,
+    "scoreEligible": false
+  },
+  "SUI": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   }
 }
