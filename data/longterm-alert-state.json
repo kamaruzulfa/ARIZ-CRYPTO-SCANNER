@@ -198,7 +198,7 @@
     "scoreEligible": false
   },
   "TAO": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -209,16 +209,16 @@
     "broken": true,
     "scoreEligible": false
   },
-  "FET": {
+  "SUI": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "SUI": {
-    "near": true,
+  "FET": {
+    "near": false,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   }
 }
