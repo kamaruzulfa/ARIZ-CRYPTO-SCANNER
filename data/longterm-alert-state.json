@@ -1,18 +1,6 @@
 {
-  "SOL": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "NEAR": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "UNI": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -42,6 +30,12 @@
     "scoreEligible": false
   },
   "BTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "SOL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -137,6 +131,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "UNI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "CELR": {
     "near": false,
     "respected": false,
@@ -162,7 +162,7 @@
     "scoreEligible": false
   },
   "AR": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
