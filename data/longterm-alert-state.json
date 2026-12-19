@@ -36,7 +36,7 @@
     "scoreEligible": false
   },
   "LTC": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -78,7 +78,7 @@
     "scoreEligible": false
   },
   "ETH": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -102,12 +102,6 @@
     "scoreEligible": false
   },
   "AAVE": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "INJ": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -167,8 +161,14 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AR": {
+  "INJ": {
     "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "AR": {
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
