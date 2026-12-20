@@ -17,14 +17,14 @@
     "broken": false,
     "scoreEligible": false
   },
-  "NEAR": {
-    "near": false,
+  "TAO": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": true,
+  "NEAR": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -78,12 +78,6 @@
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -162,6 +156,12 @@
     "scoreEligible": false
   },
   "BNB": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
