@@ -5,13 +5,19 @@
     "broken": false,
     "scoreEligible": true
   },
-  "NEAR": {
-    "near": true,
+  "LTC": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": true
   },
-  "LTC": {
+  "SOL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ADA": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -29,25 +35,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TAO": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "CELR": {
-    "near": true,
+  "NEAR": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
   "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "DUSK": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -65,25 +59,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SOL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ADA": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "POL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PHA": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -95,7 +71,19 @@
     "broken": false,
     "scoreEligible": false
   },
+  "PHA": {
+    "near": false,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
   "BTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TAO": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -167,7 +155,19 @@
     "broken": false,
     "scoreEligible": false
   },
+  "CELR": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "BNB": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
