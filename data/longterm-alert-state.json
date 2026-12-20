@@ -1,9 +1,9 @@
 {
-  "SOL": {
+  "NEAR": {
     "near": true,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
+    "scoreEligible": true
   },
   "LTC": {
     "near": true,
@@ -23,8 +23,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "NEAR": {
-    "near": false,
+  "ETH": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -35,8 +35,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "LINK": {
-    "near": true,
+  "SOL": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -66,12 +66,6 @@
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -186,6 +180,12 @@
     "scoreEligible": false
   },
   "XRP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "LINK": {
     "near": false,
     "respected": false,
     "broken": false,
