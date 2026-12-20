@@ -1,10 +1,4 @@
 {
-  "AR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "NEAR": {
     "near": true,
     "respected": false,
@@ -12,18 +6,42 @@
     "scoreEligible": true
   },
   "LTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
+  "SOL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ADA": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
   "SUI": {
-    "near": true,
+    "near": false,
     "respected": true,
     "broken": false,
     "scoreEligible": false
   },
-  "DUSK": {
+  "AR": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ETH": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -35,14 +53,14 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SOL": {
-    "near": false,
+  "LINK": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "ADA": {
-    "near": false,
+  "SEI": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -66,12 +84,6 @@
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -161,7 +173,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
+  "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -180,18 +192,6 @@
     "scoreEligible": false
   },
   "XRP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LINK": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SEI": {
     "near": false,
     "respected": false,
     "broken": false,
