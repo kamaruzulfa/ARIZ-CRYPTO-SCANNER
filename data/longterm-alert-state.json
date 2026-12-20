@@ -1,12 +1,6 @@
 {
-  "AR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "LTC": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
@@ -26,6 +20,12 @@
   "SUI": {
     "near": true,
     "respected": true,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AR": {
+    "near": false,
+    "respected": false,
     "broken": false,
     "scoreEligible": false
   },
