@@ -11,6 +11,12 @@
     "broken": false,
     "scoreEligible": true
   },
+  "ETH": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TAO": {
     "near": true,
     "respected": false,
@@ -18,6 +24,12 @@
     "scoreEligible": false
   },
   "UNI": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "OP": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -60,18 +72,12 @@
     "scoreEligible": false
   },
   "PHA": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -168,12 +174,6 @@
     "scoreEligible": false
   },
   "FET": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "OP": {
     "near": false,
     "respected": false,
     "broken": false,
