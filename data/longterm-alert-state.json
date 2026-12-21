@@ -1,10 +1,4 @@
 {
-  "PHA": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "NEAR": {
     "near": true,
     "respected": false,
@@ -17,7 +11,19 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ETH": {
+  "PHA": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AAVE": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "UNI": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -71,6 +77,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "ETH": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "SOL": {
     "near": false,
     "respected": false,
@@ -107,12 +119,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AAVE": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "INJ": {
     "near": false,
     "respected": false,
@@ -138,12 +144,6 @@
     "scoreEligible": false
   },
   "HNT": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "UNI": {
     "near": false,
     "respected": false,
     "broken": false,
