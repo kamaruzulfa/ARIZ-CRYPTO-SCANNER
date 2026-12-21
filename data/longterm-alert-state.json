@@ -1,10 +1,4 @@
 {
-  "PHA": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "FET": {
     "near": true,
     "respected": false,
@@ -23,6 +17,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "PHA": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AAVE": {
     "near": true,
     "respected": false,
@@ -37,12 +37,6 @@
   },
   "HBAR": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "DUSK": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -174,6 +168,12 @@
     "scoreEligible": false
   },
   "FIL": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
