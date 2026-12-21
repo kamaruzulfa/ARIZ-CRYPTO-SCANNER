@@ -1,11 +1,11 @@
 {
-  "FET": {
+  "PHA": {
     "near": true,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
+    "scoreEligible": true
   },
-  "AR": {
+  "FET": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -13,12 +13,6 @@
   },
   "ARB": {
     "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PHA": {
-    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -60,6 +54,12 @@
     "scoreEligible": false
   },
   "ADA": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AR": {
     "near": false,
     "respected": false,
     "broken": false,
