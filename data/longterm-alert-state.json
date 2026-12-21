@@ -1,5 +1,5 @@
 {
-  "PHA": {
+  "NEAR": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -7,6 +7,12 @@
   },
   "FET": {
     "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PHA": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -29,8 +35,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "NEAR": {
-    "near": false,
+  "ATOM": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -126,12 +132,6 @@
     "scoreEligible": false
   },
   "TRX": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ATOM": {
     "near": false,
     "respected": false,
     "broken": false,
