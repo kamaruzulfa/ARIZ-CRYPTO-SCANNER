@@ -5,13 +5,13 @@
     "broken": false,
     "scoreEligible": true
   },
-  "DOT": {
+  "HBAR": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "HBAR": {
+  "AAVE": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -29,14 +29,14 @@
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
-    "near": true,
+  "CELR": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "CELR": {
-    "near": false,
+  "UNI": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -95,13 +95,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "CGPT": {
+  "DOT": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "AAVE": {
+  "CGPT": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -149,6 +149,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "OP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TAO": {
     "near": false,
     "respected": false,
@@ -168,12 +174,6 @@
     "scoreEligible": false
   },
   "ARB": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "UNI": {
     "near": false,
     "respected": false,
     "broken": false,
