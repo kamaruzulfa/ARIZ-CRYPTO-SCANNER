@@ -1,18 +1,12 @@
 {
-  "PHA": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "NEAR": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
   },
-  "POL": {
-    "near": true,
+  "PHA": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -24,12 +18,6 @@
     "scoreEligible": false
   },
   "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "DUSK": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -47,7 +35,19 @@
     "broken": false,
     "scoreEligible": false
   },
+  "UNI": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "ETH": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -149,6 +149,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "DUSK": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "OP": {
     "near": false,
     "respected": false,
@@ -168,12 +174,6 @@
     "scoreEligible": false
   },
   "ARB": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "UNI": {
     "near": false,
     "respected": false,
     "broken": false,
