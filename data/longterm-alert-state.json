@@ -5,7 +5,7 @@
     "broken": false,
     "scoreEligible": true
   },
-  "CELR": {
+  "ETH": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -24,12 +24,6 @@
     "scoreEligible": false
   },
   "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ATOM": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -59,7 +53,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ETH": {
+  "CELR": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -85,6 +79,12 @@
   },
   "ADA": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "SUI": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -126,6 +126,12 @@
     "scoreEligible": false
   },
   "LTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ATOM": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -186,12 +192,6 @@
     "scoreEligible": false
   },
   "TON": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SUI": {
     "near": false,
     "respected": false,
     "broken": false,
