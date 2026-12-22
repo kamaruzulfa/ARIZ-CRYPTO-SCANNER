@@ -17,12 +17,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TIA": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "AAVE": {
     "near": true,
     "respected": false,
@@ -97,6 +91,12 @@
   },
   "SUI": {
     "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TIA": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
