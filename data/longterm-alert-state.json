@@ -11,11 +11,23 @@
     "broken": false,
     "scoreEligible": true
   },
+  "ETH": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "POL": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
+  },
+  "TIA": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
   },
   "OP": {
     "near": false,
@@ -25,6 +37,12 @@
   },
   "PHA": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -42,12 +60,6 @@
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -79,12 +91,6 @@
   },
   "SUI": {
     "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TIA": {
-    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -138,12 +144,6 @@
     "scoreEligible": false
   },
   "BNB": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
