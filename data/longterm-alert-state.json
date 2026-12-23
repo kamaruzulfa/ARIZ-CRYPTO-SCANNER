@@ -5,12 +5,6 @@
     "broken": false,
     "scoreEligible": true
   },
-  "NEAR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "ETH": {
     "near": true,
     "respected": false,
@@ -23,15 +17,15 @@
     "broken": false,
     "scoreEligible": true
   },
-  "TIA": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "OP": {
     "near": false,
     "respected": true,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AR": {
+    "near": true,
+    "respected": false,
     "broken": false,
     "scoreEligible": false
   },
@@ -47,6 +41,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "TAO": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AAVE": {
     "near": true,
     "respected": false,
@@ -55,6 +55,12 @@
   },
   "ARB": {
     "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "NEAR": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -89,8 +95,14 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SUI": {
+  "UNI": {
     "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TIA": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -131,12 +143,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "XRP": {
     "near": false,
     "respected": false,
@@ -144,18 +150,6 @@
     "scoreEligible": false
   },
   "BNB": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "FET": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -191,7 +185,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "UNI": {
+  "SUI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -216,6 +210,12 @@
     "scoreEligible": false
   },
   "JUP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "FET": {
     "near": false,
     "respected": false,
     "broken": false,
