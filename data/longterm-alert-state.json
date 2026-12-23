@@ -23,12 +23,6 @@
     "broken": false,
     "scoreEligible": true
   },
-  "POL": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "TIA": {
     "near": true,
     "respected": false,
@@ -77,8 +71,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "DUSK": {
-    "near": true,
+  "POL": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -180,6 +174,12 @@
     "scoreEligible": false
   },
   "BIO": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
