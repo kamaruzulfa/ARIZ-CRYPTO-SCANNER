@@ -23,7 +23,13 @@
     "broken": false,
     "scoreEligible": true
   },
-  "TIA": {
+  "POL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
+  "HBAR": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -35,19 +41,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ARB": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -71,8 +65,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "POL": {
-    "near": false,
+  "DUSK": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -89,19 +83,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SUI": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "RENDER": {
+  "TIA": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "HBAR": {
+  "RENDER": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -149,6 +137,18 @@
     "broken": false,
     "scoreEligible": false
   },
+  "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "FET": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TAO": {
     "near": false,
     "respected": false,
@@ -167,6 +167,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "ARB": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "SEI": {
     "near": false,
     "respected": false,
@@ -179,13 +185,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "DUSK": {
+  "LINK": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "LINK": {
+  "SUI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -210,12 +216,6 @@
     "scoreEligible": false
   },
   "JUP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "FET": {
     "near": false,
     "respected": false,
     "broken": false,
