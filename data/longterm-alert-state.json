@@ -5,12 +5,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "POL": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "PHA": {
     "near": false,
     "respected": false,
@@ -24,12 +18,12 @@
     "scoreEligible": false
   },
   "NEAR": {
-    "near": false,
+    "near": true,
     "respected": false,
-    "broken": false,
+    "broken": true,
     "scoreEligible": false
   },
-  "OP": {
+  "LINK": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -54,6 +48,12 @@
     "scoreEligible": false
   },
   "HBAR": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -167,7 +167,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "LINK": {
+  "OP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "UNI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -189,12 +195,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "UNI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "PARTI": {
