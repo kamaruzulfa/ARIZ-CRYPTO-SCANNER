@@ -1,12 +1,18 @@
 {
-  "POL": {
+  "PHA": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
+  "ETH": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "PHA": {
-    "near": false,
+  "POL": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -18,12 +24,6 @@
     "scoreEligible": false
   },
   "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AR": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -60,12 +60,6 @@
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -138,6 +132,12 @@
     "scoreEligible": false
   },
   "ATOM": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AR": {
     "near": false,
     "respected": false,
     "broken": false,
