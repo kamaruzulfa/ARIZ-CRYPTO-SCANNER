@@ -1,4 +1,16 @@
 {
+  "SOL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "POL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "PHA": {
     "near": false,
     "respected": false,
@@ -17,13 +29,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "BTC": {
-    "near": false,
+  "LINK": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "SOL": {
+  "BTC": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -41,7 +53,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "POL": {
+  "HBAR": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -53,14 +65,14 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ETH": {
+  "AVAX": {
     "near": false,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   },
-  "HBAR": {
-    "near": true,
+  "ETH": {
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -143,12 +155,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
   "BNB": {
     "near": false,
     "respected": false,
@@ -173,6 +179,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "SEI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "SUI": {
     "near": false,
     "respected": false,
@@ -183,18 +195,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "LINK": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "SEI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "PARTI": {
@@ -210,9 +210,9 @@
     "scoreEligible": false
   },
   "JUP": {
-    "near": true,
+    "near": false,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   },
   "FET": {
