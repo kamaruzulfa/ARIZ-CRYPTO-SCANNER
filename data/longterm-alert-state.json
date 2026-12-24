@@ -11,25 +11,19 @@
     "broken": false,
     "scoreEligible": false
   },
+  "POL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TAO": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "AR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ARB": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -42,12 +36,6 @@
     "scoreEligible": false
   },
   "OP": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "UNI": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -72,12 +60,6 @@
     "scoreEligible": false
   },
   "HBAR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -125,6 +107,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "AAVE": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "LTC": {
     "near": false,
     "respected": false,
@@ -144,6 +132,12 @@
     "scoreEligible": false
   },
   "XRP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ARB": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -173,13 +167,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "FET": {
-    "near": true,
+  "LINK": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "LINK": {
+  "UNI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -216,6 +210,12 @@
     "scoreEligible": false
   },
   "JUP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "FET": {
     "near": false,
     "respected": false,
     "broken": false,
