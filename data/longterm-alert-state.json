@@ -11,16 +11,16 @@
     "broken": false,
     "scoreEligible": false
   },
-  "DUSK": {
-    "near": true,
+  "NEAR": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "NEAR": {
+  "DUSK": {
     "near": true,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   },
   "BTC": {
@@ -30,12 +30,6 @@
     "scoreEligible": false
   },
   "SOL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ADA": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -61,6 +55,12 @@
   },
   "ETH": {
     "near": false,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "ADA": {
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
