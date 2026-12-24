@@ -17,12 +17,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "DUSK": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "BTC": {
     "near": false,
     "respected": false,
@@ -30,6 +24,12 @@
     "scoreEligible": false
   },
   "SOL": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ADA": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -55,12 +55,6 @@
   },
   "ETH": {
     "near": false,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "ADA": {
-    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -161,6 +155,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "DUSK": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "OP": {
     "near": false,
     "respected": false,
@@ -168,6 +168,12 @@
     "scoreEligible": false
   },
   "UNI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "SUI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -186,12 +192,6 @@
     "scoreEligible": false
   },
   "SEI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "SUI": {
     "near": true,
     "respected": false,
     "broken": true,
