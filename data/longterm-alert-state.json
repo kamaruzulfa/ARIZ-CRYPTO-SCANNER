@@ -17,6 +17,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "TIA": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AAVE": {
     "near": true,
     "respected": false,
@@ -31,6 +37,12 @@
   },
   "NEAR": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "DUSK": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -95,12 +107,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TIA": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "DOT": {
     "near": false,
     "respected": false,
@@ -156,12 +162,6 @@
     "scoreEligible": false
   },
   "BNB": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
