@@ -18,13 +18,7 @@
     "scoreEligible": false
   },
   "NEAR": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "LINK": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -168,6 +162,12 @@
     "scoreEligible": false
   },
   "OP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "LINK": {
     "near": false,
     "respected": false,
     "broken": false,
