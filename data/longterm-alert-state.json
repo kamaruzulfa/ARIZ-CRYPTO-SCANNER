@@ -12,16 +12,10 @@
     "scoreEligible": true
   },
   "PHA": {
-    "near": true,
+    "near": false,
     "respected": true,
     "broken": false,
     "scoreEligible": true
-  },
-  "HBAR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
   },
   "POL": {
     "near": true,
@@ -84,6 +78,12 @@
     "scoreEligible": false
   },
   "RENDER": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "HBAR": {
     "near": false,
     "respected": false,
     "broken": false,
