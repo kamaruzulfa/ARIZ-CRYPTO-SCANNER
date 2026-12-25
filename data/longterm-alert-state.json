@@ -17,6 +17,12 @@
     "broken": false,
     "scoreEligible": true
   },
+  "INJ": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "HBAR": {
     "near": true,
     "respected": false,
@@ -24,12 +30,6 @@
     "scoreEligible": false
   },
   "CGPT": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "INJ": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -48,12 +48,6 @@
     "scoreEligible": false
   },
   "DUSK": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "OP": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -125,12 +119,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "TIA": {
     "near": false,
     "respected": false,
@@ -138,12 +126,6 @@
     "scoreEligible": false
   },
   "DOT": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "NEAR": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -167,16 +149,28 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SEI": {
+  "AVAX": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "OP": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "UNI": {
-    "near": false,
+  "NEAR": {
+    "near": true,
     "respected": false,
-    "broken": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "SEI": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "BIO": {
@@ -195,6 +189,12 @@
     "near": false,
     "respected": false,
     "broken": false,
+    "scoreEligible": false
+  },
+  "UNI": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "SUI": {
