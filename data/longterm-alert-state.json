@@ -17,12 +17,6 @@
     "broken": false,
     "scoreEligible": true
   },
-  "INJ": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "HBAR": {
     "near": true,
     "respected": false,
@@ -30,6 +24,12 @@
     "scoreEligible": false
   },
   "CGPT": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "INJ": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -48,6 +48,12 @@
     "scoreEligible": false
   },
   "DUSK": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "OP": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -137,6 +143,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "NEAR": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TRX": {
     "near": false,
     "respected": false,
@@ -161,16 +173,10 @@
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
+  "UNI": {
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "NEAR": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "BIO": {
@@ -189,12 +195,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "UNI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "SUI": {
