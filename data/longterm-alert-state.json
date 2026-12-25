@@ -1,6 +1,6 @@
 {
   "ARB": {
-    "near": false,
+    "near": true,
     "respected": true,
     "broken": false,
     "scoreEligible": true
@@ -11,25 +11,25 @@
     "broken": false,
     "scoreEligible": true
   },
-  "CGPT": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "INJ": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
+    "scoreEligible": true
   },
-  "LINK": {
+  "SOL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
+  "POL": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "SOL": {
+  "CGPT": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -78,12 +78,6 @@
     "scoreEligible": false
   },
   "HBAR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -161,6 +155,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "LINK": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "SEI": {
     "near": false,
     "respected": false,
@@ -185,28 +185,28 @@
     "broken": false,
     "scoreEligible": false
   },
+  "SUI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TON": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "SUI": {
-    "near": true,
+  "JUP": {
+    "near": false,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   },
   "FIL": {
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "JUP": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "PARTI": {
