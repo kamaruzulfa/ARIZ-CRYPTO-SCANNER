@@ -59,12 +59,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TAO": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "BTC": {
     "near": false,
     "respected": false,
@@ -119,6 +113,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TIA": {
     "near": false,
     "respected": false,
@@ -149,12 +149,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
   "OP": {
     "near": false,
     "respected": false,
@@ -165,6 +159,12 @@
     "near": true,
     "respected": false,
     "broken": true,
+    "scoreEligible": false
+  },
+  "TAO": {
+    "near": false,
+    "respected": false,
+    "broken": false,
     "scoreEligible": false
   },
   "SEI": {
