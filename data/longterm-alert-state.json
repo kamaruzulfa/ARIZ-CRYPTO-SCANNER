@@ -47,12 +47,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TAO": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "ETH": {
     "near": true,
     "respected": false,
@@ -161,6 +155,12 @@
     "broken": true,
     "scoreEligible": false
   },
+  "TAO": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "LINK": {
     "near": true,
     "respected": false,
@@ -204,7 +204,7 @@
     "scoreEligible": false
   },
   "JUP": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
