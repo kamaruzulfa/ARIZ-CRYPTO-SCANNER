@@ -11,6 +11,12 @@
     "broken": false,
     "scoreEligible": true
   },
+  "INJ": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "SOL": {
     "near": true,
     "respected": false,
@@ -31,18 +37,6 @@
   },
   "CGPT": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "INJ": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "OP": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -174,6 +168,12 @@
     "scoreEligible": false
   },
   "DUSK": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "OP": {
     "near": false,
     "respected": false,
     "broken": false,
