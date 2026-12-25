@@ -6,13 +6,13 @@
     "scoreEligible": true
   },
   "ETH": {
-    "near": true,
+    "near": false,
     "respected": true,
     "broken": false,
     "scoreEligible": true
   },
   "PHA": {
-    "near": true,
+    "near": false,
     "respected": true,
     "broken": false,
     "scoreEligible": true
@@ -22,18 +22,6 @@
     "respected": false,
     "broken": false,
     "scoreEligible": true
-  },
-  "HBAR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "POL": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
   },
   "CGPT": {
     "near": false,
@@ -84,6 +72,18 @@
     "scoreEligible": false
   },
   "RENDER": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "HBAR": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
