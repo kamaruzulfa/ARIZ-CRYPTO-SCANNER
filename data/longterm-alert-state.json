@@ -12,18 +12,30 @@
     "scoreEligible": true
   },
   "PHA": {
-    "near": false,
+    "near": true,
     "respected": true,
     "broken": false,
     "scoreEligible": true
   },
-  "INJ": {
+  "HBAR": {
     "near": true,
     "respected": false,
     "broken": false,
-    "scoreEligible": true
+    "scoreEligible": false
+  },
+  "POL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
   },
   "CGPT": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "INJ": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -72,18 +84,6 @@
     "scoreEligible": false
   },
   "RENDER": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "HBAR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
