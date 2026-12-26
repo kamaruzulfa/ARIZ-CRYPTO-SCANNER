@@ -1,23 +1,23 @@
 {
+  "SOL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AR": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "POL": {
+  "INJ": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
   "ARB": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AVAX": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -41,12 +41,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SOL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "ADA": {
     "near": false,
     "respected": false,
@@ -59,10 +53,16 @@
     "broken": false,
     "scoreEligible": false
   },
-  "PHA": {
+  "TAO": {
     "near": false,
     "respected": false,
-    "broken": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "PHA": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "TIA": {
@@ -89,6 +89,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "POL": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "CGPT": {
     "near": false,
     "respected": false,
@@ -96,12 +102,6 @@
     "scoreEligible": false
   },
   "NEAR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "INJ": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -143,6 +143,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "LINK": {
     "near": false,
     "respected": false,
@@ -177,12 +183,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "OP": {
