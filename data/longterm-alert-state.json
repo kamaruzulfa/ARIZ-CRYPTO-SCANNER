@@ -149,8 +149,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TAO": {
-    "near": false,
+  "FET": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -185,6 +185,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "TAO": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
   "OP": {
     "near": false,
     "respected": false,
@@ -210,12 +216,6 @@
     "scoreEligible": false
   },
   "PARTI": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "FET": {
     "near": false,
     "respected": false,
     "broken": false,
