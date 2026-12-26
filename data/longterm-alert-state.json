@@ -1,22 +1,4 @@
 {
-  "SOL": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "POL": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "ARB": {
     "near": true,
     "respected": false,
@@ -41,6 +23,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "SOL": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "ADA": {
     "near": false,
     "respected": false,
@@ -53,7 +41,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "PHA": {
+  "AR": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -63,6 +51,12 @@
     "near": true,
     "respected": false,
     "broken": false,
+    "scoreEligible": false
+  },
+  "PHA": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "TIA": {
@@ -84,6 +78,12 @@
     "scoreEligible": false
   },
   "HBAR": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
