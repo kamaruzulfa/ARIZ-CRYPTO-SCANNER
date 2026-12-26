@@ -1,10 +1,4 @@
 {
-  "ETH": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "AR": {
     "near": true,
     "respected": false,
@@ -18,12 +12,6 @@
     "scoreEligible": false
   },
   "POL": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "INJ": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -48,6 +36,12 @@
     "scoreEligible": false
   },
   "BTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -102,6 +96,12 @@
     "scoreEligible": false
   },
   "NEAR": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "INJ": {
     "near": false,
     "respected": false,
     "broken": false,
