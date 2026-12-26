@@ -1,5 +1,11 @@
 {
-  "POL": {
+  "AR": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "NEAR": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -12,6 +18,12 @@
     "scoreEligible": false
   },
   "LINK": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "SEI": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -47,19 +59,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "PHA": {
-    "near": false,
+    "near": true,
     "respected": false,
-    "broken": false,
+    "broken": true,
     "scoreEligible": false
   },
-  "OP": {
+  "SUI": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -89,13 +95,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "CGPT": {
+  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "NEAR": {
+  "CGPT": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -155,19 +161,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TAO": {
-    "near": false,
+  "JUP": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
   "UNI": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SEI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -191,19 +191,19 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SUI": {
+  "TAO": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "OP": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
   "FIL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "JUP": {
     "near": false,
     "respected": false,
     "broken": false,
