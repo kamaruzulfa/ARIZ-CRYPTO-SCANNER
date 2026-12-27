@@ -11,6 +11,12 @@
     "broken": false,
     "scoreEligible": true
   },
+  "INJ": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "SOL": {
     "near": true,
     "respected": false,
@@ -23,7 +29,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
+  "DUSK": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -31,12 +37,6 @@
   },
   "UNI": {
     "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "INJ": {
-    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -143,7 +143,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "DUSK": {
+  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
