@@ -1,9 +1,9 @@
 {
-  "AR": {
+  "TAO": {
     "near": true,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
+    "scoreEligible": true
   },
   "INJ": {
     "near": true,
@@ -11,7 +11,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ARB": {
+  "PHA": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AR": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -24,6 +30,18 @@
     "scoreEligible": false
   },
   "DUSK": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ARB": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "UNI": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -51,24 +69,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "AAVE": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PHA": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "TIA": {
@@ -113,6 +113,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "AAVE": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "LTC": {
     "near": false,
     "respected": false,
@@ -137,7 +143,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "XRP": {
+  "CELR": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -155,6 +161,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "XRP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "LINK": {
     "near": false,
     "respected": false,
@@ -167,13 +179,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "CELR": {
+  "BIO": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "BIO": {
+  "SUI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -186,18 +198,6 @@
     "scoreEligible": false
   },
   "OP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "UNI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "SUI": {
     "near": false,
     "respected": false,
     "broken": false,
