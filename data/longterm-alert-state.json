@@ -11,7 +11,7 @@
     "broken": false,
     "scoreEligible": true
   },
-  "INJ": {
+  "SOL": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -35,19 +35,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ARB": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "BTC": {
+  "INJ": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "SOL": {
+  "BTC": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -155,13 +149,13 @@
     "broken": true,
     "scoreEligible": false
   },
-  "PARTI": {
-    "near": true,
+  "XRP": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "XRP": {
+  "ARB": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -210,6 +204,12 @@
     "scoreEligible": false
   },
   "JUP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
