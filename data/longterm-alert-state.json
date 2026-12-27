@@ -1,6 +1,6 @@
 {
   "TAO": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": true
@@ -101,12 +101,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "LTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "TRX": {
     "near": false,
     "respected": false,
@@ -153,6 +147,18 @@
     "near": true,
     "respected": false,
     "broken": true,
+    "scoreEligible": false
+  },
+  "LTC": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "PARTI": {
+    "near": true,
+    "respected": false,
+    "broken": false,
     "scoreEligible": false
   },
   "XRP": {
@@ -204,12 +210,6 @@
     "scoreEligible": false
   },
   "JUP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
