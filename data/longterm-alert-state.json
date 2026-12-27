@@ -5,20 +5,14 @@
     "broken": false,
     "scoreEligible": true
   },
-  "PHA": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "INJ": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "SOL": {
-    "near": true,
+  "PHA": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -35,7 +29,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "UNI": {
+  "LINK": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ARB": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -47,7 +47,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ETH": {
+  "SOL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -149,31 +149,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "FET": {
+  "ETH": {
     "near": true,
     "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PARTI": {
-    "near": true,
-    "respected": false,
-    "broken": false,
+    "broken": true,
     "scoreEligible": false
   },
   "XRP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LINK": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ARB": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -209,6 +191,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "UNI": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
   "FIL": {
     "near": false,
     "respected": false,
@@ -216,6 +204,18 @@
     "scoreEligible": false
   },
   "JUP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PARTI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "FET": {
     "near": false,
     "respected": false,
     "broken": false,
