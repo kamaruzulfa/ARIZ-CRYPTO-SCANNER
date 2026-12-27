@@ -1,6 +1,12 @@
 {
   "TAO": {
-    "near": false,
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
+  "PHA": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
@@ -11,8 +17,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "PHA": {
-    "near": false,
+  "SOL": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -54,12 +60,6 @@
     "scoreEligible": false
   },
   "ETH": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SOL": {
     "near": false,
     "respected": false,
     "broken": false,
