@@ -1,4 +1,10 @@
 {
+  "PHA": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "TAO": {
     "near": false,
     "respected": false,
@@ -7,12 +13,6 @@
   },
   "INJ": {
     "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PHA": {
-    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -101,6 +101,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "LTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "TRX": {
     "near": false,
     "respected": false,
@@ -144,12 +150,6 @@
     "scoreEligible": false
   },
   "ETH": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "LTC": {
     "near": true,
     "respected": false,
     "broken": true,
