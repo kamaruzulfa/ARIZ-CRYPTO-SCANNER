@@ -1,21 +1,15 @@
 {
+  "TAO": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": true
+  },
   "PHA": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
-  },
-  "TAO": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "INJ": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
   },
   "SOL": {
     "near": true,
@@ -29,8 +23,20 @@
     "broken": false,
     "scoreEligible": false
   },
-  "DUSK": {
+  "AVAX": {
     "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "UNI": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "INJ": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -113,6 +119,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "AR": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "HNT": {
     "near": false,
     "respected": false,
@@ -131,19 +143,19 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
+  "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "AR": {
+  "FET": {
     "near": true,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   },
-  "FET": {
+  "PARTI": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -197,12 +209,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "UNI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
   "FIL": {
     "near": false,
     "respected": false,
@@ -210,12 +216,6 @@
     "scoreEligible": false
   },
   "JUP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
