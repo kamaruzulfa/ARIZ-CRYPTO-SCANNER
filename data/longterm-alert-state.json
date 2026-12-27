@@ -5,14 +5,14 @@
     "broken": false,
     "scoreEligible": true
   },
-  "INJ": {
+  "PHA": {
     "near": true,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
+    "scoreEligible": true
   },
-  "PHA": {
-    "near": false,
+  "INJ": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -23,7 +23,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
+  "POL": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -78,12 +78,6 @@
     "scoreEligible": false
   },
   "HBAR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -144,6 +138,12 @@
     "scoreEligible": false
   },
   "BNB": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
