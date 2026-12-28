@@ -1,9 +1,9 @@
 {
-  "TAO": {
-    "near": false,
+  "CGPT": {
+    "near": true,
     "respected": false,
     "broken": false,
-    "scoreEligible": true
+    "scoreEligible": false
   },
   "AR": {
     "near": true,
@@ -41,19 +41,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "ARB": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "CGPT": {
+  "TAO": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -162,6 +156,12 @@
     "scoreEligible": false
   },
   "BNB": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
