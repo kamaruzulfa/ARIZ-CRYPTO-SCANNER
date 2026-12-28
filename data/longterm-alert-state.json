@@ -5,7 +5,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AR": {
+  "CGPT": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -13,6 +13,12 @@
   },
   "DUSK": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ETH": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -59,25 +65,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "CGPT": {
+  "AR": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "OP": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
   "BTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -192,6 +186,12 @@
     "scoreEligible": false
   },
   "TON": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "OP": {
     "near": false,
     "respected": false,
     "broken": false,
