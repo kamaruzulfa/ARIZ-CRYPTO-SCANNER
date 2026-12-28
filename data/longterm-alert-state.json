@@ -17,6 +17,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "ETH": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "ADA": {
     "near": true,
     "respected": false,
@@ -35,19 +41,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "UNI": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "BIO": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "ARB": {
+  "SEI": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -65,20 +65,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ETH": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "SOL": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SUI": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -149,6 +137,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "UNI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "CELR": {
     "near": false,
     "respected": false,
@@ -179,7 +173,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SEI": {
+  "ARB": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -192,6 +186,12 @@
     "scoreEligible": false
   },
   "OP": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "SUI": {
     "near": false,
     "respected": false,
     "broken": false,
