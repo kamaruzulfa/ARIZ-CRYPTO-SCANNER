@@ -1,23 +1,29 @@
 {
+  "RENDER": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "CGPT": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "ETH": {
+  "AAVE": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AR": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
   "ADA": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -35,20 +41,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "BIO": {
     "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LINK": {
-    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -65,25 +59,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "RENDER": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AAVE": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "LTC": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AR": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -107,7 +83,19 @@
     "broken": false,
     "scoreEligible": false
   },
+  "ETH": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "SOL": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TAO": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -179,10 +167,22 @@
     "broken": false,
     "scoreEligible": false
   },
+  "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "NEAR": {
     "near": true,
     "respected": false,
     "broken": true,
+    "scoreEligible": false
+  },
+  "LINK": {
+    "near": false,
+    "respected": false,
+    "broken": false,
     "scoreEligible": false
   },
   "TON": {
