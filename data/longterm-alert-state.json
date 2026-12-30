@@ -17,6 +17,18 @@
     "broken": false,
     "scoreEligible": false
   },
+  "TAO": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "UNI": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
   "ADA": {
     "near": false,
     "respected": false,
@@ -66,12 +78,6 @@
     "scoreEligible": false
   },
   "ETH": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -131,12 +137,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "UNI": {
-    "near": false,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
   "CELR": {
     "near": false,
     "respected": false,
@@ -179,6 +179,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "BIO": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AVAX": {
     "near": false,
     "respected": false,
@@ -186,7 +192,7 @@
     "scoreEligible": false
   },
   "OP": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -201,12 +207,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "BIO": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "PARTI": {
