@@ -5,18 +5,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "RENDER": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "DOT": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "HBAR": {
     "near": true,
     "respected": false,
@@ -24,12 +12,6 @@
     "scoreEligible": false
   },
   "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LTC": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -59,14 +41,32 @@
     "broken": false,
     "scoreEligible": false
   },
+  "CELR": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AVAX": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "SEI": {
-    "near": true,
+  "RENDER": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "DOT": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "LTC": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -155,12 +155,6 @@
     "broken": true,
     "scoreEligible": false
   },
-  "CELR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "DUSK": {
     "near": true,
     "respected": false,
@@ -183,6 +177,12 @@
     "near": true,
     "respected": false,
     "broken": true,
+    "scoreEligible": false
+  },
+  "SEI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
     "scoreEligible": false
   },
   "BIO": {
