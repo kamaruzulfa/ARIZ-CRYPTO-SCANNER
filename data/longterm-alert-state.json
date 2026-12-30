@@ -5,6 +5,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "UNI": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "PHA": {
     "near": false,
     "respected": false,
@@ -18,12 +24,6 @@
     "scoreEligible": false
   },
   "SOL": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -66,6 +66,12 @@
     "scoreEligible": false
   },
   "ETH": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TAO": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -125,12 +131,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "UNI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
   "CELR": {
     "near": false,
     "respected": false,
@@ -149,12 +149,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "POL": {
     "near": true,
     "respected": false,
@@ -162,7 +156,7 @@
     "scoreEligible": false
   },
   "AR": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -174,12 +168,6 @@
     "scoreEligible": false
   },
   "SEI": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "BIO": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -197,6 +185,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "OP": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
   "TON": {
     "near": false,
     "respected": false,
@@ -207,6 +201,12 @@
     "near": false,
     "respected": false,
     "broken": false,
+    "scoreEligible": false
+  },
+  "BIO": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "PARTI": {
