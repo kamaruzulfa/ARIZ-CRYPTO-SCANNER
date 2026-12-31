@@ -11,12 +11,6 @@
     "broken": false,
     "scoreEligible": true
   },
-  "NEAR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
   "AR": {
     "near": true,
     "respected": false,
@@ -31,6 +25,12 @@
   },
   "DOT": {
     "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "NEAR": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -191,12 +191,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "PARTI": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "SEI": {
     "near": false,
     "respected": false,
@@ -216,6 +210,12 @@
     "scoreEligible": false
   },
   "FET": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
