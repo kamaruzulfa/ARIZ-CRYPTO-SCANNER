@@ -1,29 +1,29 @@
 {
   "PHA": {
-    "near": true,
+    "near": false,
     "respected": true,
     "broken": false,
     "scoreEligible": true
   },
-  "INJ": {
+  "UNI": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
   },
-  "UNI": {
-    "near": false,
+  "NEAR": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": true
   },
-  "DUSK": {
+  "ETH": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
+  "HBAR": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -35,19 +35,31 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "NEAR": {
+  "AR": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "AR": {
+  "SOL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "BIO": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "INJ": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -59,19 +71,13 @@
     "broken": true,
     "scoreEligible": false
   },
-  "BIO": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
-  "BTC": {
+  "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "ETH": {
+  "BTC": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -101,7 +107,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "HBAR": {
+  "AAVE": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -113,13 +119,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "BNB": {
+  "OP": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "SOL": {
+  "BNB": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -168,12 +174,6 @@
     "scoreEligible": false
   },
   "SUI": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
