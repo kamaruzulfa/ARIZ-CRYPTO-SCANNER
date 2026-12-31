@@ -11,12 +11,6 @@
     "broken": false,
     "scoreEligible": true
   },
-  "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "NEAR": {
     "near": false,
     "respected": false,
@@ -102,6 +96,12 @@
     "scoreEligible": false
   },
   "POL": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AAVE": {
     "near": false,
     "respected": false,
     "broken": false,
