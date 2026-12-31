@@ -11,19 +11,13 @@
     "broken": false,
     "scoreEligible": true
   },
-  "DUSK": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "OP": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "AAVE": {
+  "POL": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -59,20 +53,20 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "INJ": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "BIO": {
+  "DUSK": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "BIO": {
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -119,7 +113,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "POL": {
+  "AAVE": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -167,7 +161,19 @@
     "broken": false,
     "scoreEligible": false
   },
+  "ARB": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "CELR": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -180,15 +186,15 @@
     "scoreEligible": false
   },
   "LTC": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
   },
-  "ARB": {
-    "near": true,
+  "SEI": {
+    "near": false,
     "respected": false,
-    "broken": true,
+    "broken": false,
     "scoreEligible": false
   },
   "TON": {
@@ -201,12 +207,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "SEI": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "FET": {
