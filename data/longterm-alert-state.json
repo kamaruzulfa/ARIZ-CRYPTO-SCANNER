@@ -1,13 +1,7 @@
 {
   "PHA": {
-    "near": false,
-    "respected": true,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "NEAR": {
     "near": true,
-    "respected": false,
+    "respected": true,
     "broken": false,
     "scoreEligible": true
   },
@@ -23,8 +17,8 @@
     "broken": false,
     "scoreEligible": true
   },
-  "ETH": {
-    "near": true,
+  "NEAR": {
+    "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -35,7 +29,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "BIO": {
+  "SOL": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TAO": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -47,25 +47,25 @@
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
   "DUSK": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
+  "BIO": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
   "BTC": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "ETH": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -131,19 +131,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "SOL": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "CGPT": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "LTC": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -173,13 +161,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "ARB": {
+  "CELR": {
     "near": false,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "CELR": {
+  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -189,6 +177,18 @@
     "near": false,
     "respected": false,
     "broken": false,
+    "scoreEligible": false
+  },
+  "LTC": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
+  "ARB": {
+    "near": true,
+    "respected": false,
+    "broken": true,
     "scoreEligible": false
   },
   "SEI": {
@@ -204,9 +204,9 @@
     "scoreEligible": false
   },
   "JUP": {
-    "near": false,
+    "near": true,
     "respected": false,
-    "broken": false,
+    "broken": true,
     "scoreEligible": false
   },
   "FET": {
