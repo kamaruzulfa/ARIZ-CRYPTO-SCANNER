@@ -1,7 +1,13 @@
 {
   "PHA": {
-    "near": false,
+    "near": true,
     "respected": true,
+    "broken": false,
+    "scoreEligible": true
+  },
+  "INJ": {
+    "near": true,
+    "respected": false,
     "broken": false,
     "scoreEligible": true
   },
@@ -18,6 +24,12 @@
     "scoreEligible": false
   },
   "OP": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "POL": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -42,21 +54,9 @@
     "scoreEligible": false
   },
   "TAO": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AVAX": {
     "near": true,
     "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "INJ": {
-    "near": false,
-    "respected": false,
-    "broken": false,
+    "broken": true,
     "scoreEligible": false
   },
   "BIO": {
@@ -102,12 +102,6 @@
     "scoreEligible": false
   },
   "HBAR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "POL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -174,6 +168,12 @@
     "scoreEligible": false
   },
   "SUI": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AVAX": {
     "near": false,
     "respected": false,
     "broken": false,
