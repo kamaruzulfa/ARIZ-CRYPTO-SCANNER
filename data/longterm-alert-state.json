@@ -23,6 +23,18 @@
     "broken": false,
     "scoreEligible": false
   },
+  "LTC": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "TAO": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "AVAX": {
     "near": true,
     "respected": false,
@@ -33,12 +45,6 @@
     "near": false,
     "respected": false,
     "broken": false,
-    "scoreEligible": false
-  },
-  "TAO": {
-    "near": true,
-    "respected": false,
-    "broken": true,
     "scoreEligible": false
   },
   "DUSK": {
@@ -179,14 +185,8 @@
     "broken": false,
     "scoreEligible": false
   },
-  "LTC": {
-    "near": true,
-    "respected": false,
-    "broken": true,
-    "scoreEligible": false
-  },
   "ARB": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
