@@ -5,42 +5,6 @@
     "broken": false,
     "scoreEligible": true
   },
-  "AVAX": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "DOT": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "NEAR": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "UNI": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": true
-  },
-  "RENDER": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "AAVE": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "ATOM": {
     "near": false,
     "respected": false,
@@ -48,6 +12,12 @@
     "scoreEligible": false
   },
   "PHA": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "UNI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -95,6 +65,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "AVAX": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "BIO": {
     "near": false,
     "respected": false,
@@ -102,6 +78,12 @@
     "scoreEligible": false
   },
   "SOL": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "DOT": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -131,6 +113,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "NEAR": {
+    "near": true,
+    "respected": false,
+    "broken": true,
+    "scoreEligible": false
+  },
   "BTC": {
     "near": false,
     "respected": false,
@@ -149,6 +137,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "RENDER": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "POL": {
     "near": false,
     "respected": false,
@@ -156,6 +150,12 @@
     "scoreEligible": false
   },
   "CGPT": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "AAVE": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -191,12 +191,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "PARTI": {
-    "near": true,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "JUP": {
     "near": false,
     "respected": false,
@@ -216,6 +210,12 @@
     "scoreEligible": false
   },
   "FET": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "PARTI": {
     "near": false,
     "respected": false,
     "broken": false,
