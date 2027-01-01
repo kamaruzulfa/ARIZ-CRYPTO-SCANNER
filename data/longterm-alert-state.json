@@ -1,5 +1,5 @@
 {
-  "SOL": {
+  "AVAX": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -53,13 +53,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TRX": {
+  "LTC": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "AVAX": {
+  "SOL": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -102,7 +102,7 @@
     "scoreEligible": false
   },
   "NEAR": {
-    "near": false,
+    "near": true,
     "respected": false,
     "broken": true,
     "scoreEligible": false
@@ -161,7 +161,7 @@
     "broken": true,
     "scoreEligible": false
   },
-  "LTC": {
+  "TRX": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -180,7 +180,7 @@
     "scoreEligible": false
   },
   "LINK": {
-    "near": true,
+    "near": false,
     "respected": false,
     "broken": true,
     "scoreEligible": false
