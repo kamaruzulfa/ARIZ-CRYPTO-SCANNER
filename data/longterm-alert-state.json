@@ -47,13 +47,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "CGPT": {
+  "LINK": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "LINK": {
+  "SEI": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -66,6 +66,12 @@
     "scoreEligible": false
   },
   "XRP": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "CELR": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -97,6 +103,12 @@
   },
   "PHA": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "OP": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -137,8 +149,20 @@
     "broken": false,
     "scoreEligible": false
   },
+  "CGPT": {
+    "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "LTC": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "FIL": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -150,12 +174,6 @@
     "scoreEligible": false
   },
   "ARB": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "SEI": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -173,12 +191,6 @@
     "broken": false,
     "scoreEligible": false
   },
-  "CELR": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "SUI": {
     "near": false,
     "respected": false,
@@ -191,19 +203,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "JUP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "FIL": {
     "near": false,
     "respected": false,
     "broken": false,
