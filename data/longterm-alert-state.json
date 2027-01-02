@@ -29,13 +29,13 @@
     "broken": false,
     "scoreEligible": false
   },
-  "RENDER": {
+  "TAO": {
     "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
   },
-  "CGPT": {
+  "RENDER": {
     "near": true,
     "respected": false,
     "broken": false,
@@ -125,6 +125,12 @@
     "broken": false,
     "scoreEligible": false
   },
+  "OP": {
+    "near": true,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
   "BIO": {
     "near": false,
     "respected": false,
@@ -155,7 +161,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "TAO": {
+  "CGPT": {
     "near": false,
     "respected": false,
     "broken": false,
@@ -163,6 +169,12 @@
   },
   "LTC": {
     "near": false,
+    "respected": false,
+    "broken": false,
+    "scoreEligible": false
+  },
+  "FIL": {
+    "near": true,
     "respected": false,
     "broken": false,
     "scoreEligible": false
@@ -191,19 +203,7 @@
     "broken": false,
     "scoreEligible": false
   },
-  "OP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
   "JUP": {
-    "near": false,
-    "respected": false,
-    "broken": false,
-    "scoreEligible": false
-  },
-  "FIL": {
     "near": false,
     "respected": false,
     "broken": false,
